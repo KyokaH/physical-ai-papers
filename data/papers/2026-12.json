@@ -984,11 +984,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 5,
-  "hf_comments": 2,
+  "hf_upvotes": 7,
+  "hf_comments": 4,
   "hf_summary_en": "A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost.",
   "github_repo": "https://github.com/phai-lab/ViewNext",
-  "github_stars": 58,
+  "github_stars": 88,
   "project_page": "https://phai-lab.github.io/ViewNext/",
   "llm": {
    "title_ja": "拡散ベースの視点合成の再検討",
@@ -1782,11 +1782,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 5,
-  "hf_comments": 1,
+  "hf_upvotes": 6,
+  "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
-  "github_stars": 581,
+  "github_stars": 584,
   "project_page": "https://sage-physicalai.github.io/sagevla-a2",
   "llm": {
    "title_ja": "SageVLA-A2: 統合型自己回帰推論によるゼロショット指示追従",
@@ -5929,7 +5929,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 38,
+  "hf_upvotes": 39,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -9126,11 +9126,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 0,
+  "hf_upvotes": 2,
   "hf_comments": 2,
   "hf_summary_en": "Nostos preserves scene permanence in streaming video diffusion transformers by using view-aligned projective memory to retrieve and warp past views, with causal reliability cues and selective denoising conditioning.",
   "github_repo": "https://github.com/BinCVER/nostos",
-  "github_stars": 2,
+  "github_stars": 3,
   "project_page": "https://bincver.github.io/nostos",
   "llm": {
    "title_ja": "Nostos: インタラクティブな世界生成における場所の永続性に向けて",
@@ -9925,7 +9925,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/MirroS-Lab/EmbodiVerse",
-  "github_stars": 99,
+  "github_stars": 107,
   "project_page": "https://embodiverse.github.io",
   "llm": {
    "title_ja": "EmbodiVerse: オープンワールドの身体性とタスクシナリオを対象とした汎用物理知能のベンチマーク",
@@ -11029,7 +11029,7 @@
   "pdf_url": "https://arxiv.org/pdf/2612.04188v1",
   "s2_id": "57c9db62da9085c745113d1bc96cf9846e693131",
   "tldr_en": "The findings indicate that modeling human risk-sensitivity can support more trustworthy autonomous partners without sacrificing performance in risky collaborative domains.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -13536,11 +13536,11 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-04T01:58:12+00:00",
-  "hf_upvotes": 1,
+  "hf_upvotes": 2,
   "hf_comments": 2,
   "hf_summary_en": "A lightweight learned comparator isolates geometric consistency cues from frozen VGGT-Ω features to measure physical scene changes and transfers zero-shot across robot recordings, viewpoints, and appearances.",
   "github_repo": "https://github.com/shamangary/lpegs",
-  "github_stars": 2,
+  "github_stars": 3,
   "project_page": "https://shamangary.github.io/lpegs/"
  },
  "2612.03691": {
@@ -14131,11 +14131,11 @@
    "real_robot": "unknown"
   },
   "fetched_at": "2026-12-04T01:58:12+00:00",
-  "hf_upvotes": 0,
+  "hf_upvotes": 2,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Ziruiwang409/Complete3D",
-  "github_stars": 3,
+  "github_stars": 11,
   "project_page": "https://complete-3d.github.io/"
  },
  "2612.03552": {
@@ -15033,11 +15033,11 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-04T01:58:12+00:00",
-  "hf_upvotes": 41,
+  "hf_upvotes": 46,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/NVlabs/USDCraft",
-  "github_stars": 106,
+  "github_stars": 196,
   "project_page": "https://nvlabs.github.io/USDCraft/v2/"
  },
  "2612.03394": {
@@ -15448,7 +15448,7 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-04T01:58:12+00:00",
-  "hf_upvotes": 27,
+  "hf_upvotes": 29,
   "hf_comments": 3,
   "hf_summary_en": "Pretrained vision-language models can actively explore to gather missing visual evidence, select actions, and decide when to answer, achieving near oracle-view accuracy without additional active perception training.",
   "github_repo": "https://github.com/Leesangoh/rethinking-active-perception-code",
@@ -15662,7 +15662,7 @@
    "real_robot": "unknown"
   },
   "fetched_at": "2026-12-04T01:58:12+00:00",
-  "hf_upvotes": 2,
+  "hf_upvotes": 3,
   "hf_comments": 2,
   "hf_summary_en": "EmbodiEvo uses execution feedback and a compositional experience graph to jointly evolve experiences and their relations, improving success on held-out embodied tasks.",
   "github_repo": "",
@@ -18592,11 +18592,11 @@
    "real_robot": "no"
   },
   "fetched_at": "2026-12-04T01:58:12+00:00",
-  "hf_upvotes": 25,
-  "hf_comments": 1,
+  "hf_upvotes": 26,
+  "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/allenai/dr-tulu2",
-  "github_stars": 78,
+  "github_stars": 80,
   "project_page": "https://allenai.org/blog/dr-tulu2"
  },
  "2612.02816": {
@@ -19758,11 +19758,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 48,
+  "hf_upvotes": 49,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/molinx-ai/Neso",
-  "github_stars": 117,
+  "github_stars": 122,
   "project_page": "https://molinx.com/research/neso/",
   "llm": {
    "title_ja": "Neso：強化学習によるLLMへのロボット利用能力の効率的な解放",
@@ -20443,7 +20443,7 @@
   "hf_comments": 2,
   "hf_summary_en": "SdLIP decouples visual representation into patch and composer tokens to combine semantic and spatial capabilities, improving spatial and robotic intelligence while matching general visual question answering.",
   "github_repo": "https://github.com/hku-sail/SdLIP",
-  "github_stars": 28,
+  "github_stars": 47,
   "project_page": "https://almoonysl.github.io/projects/sdlip"
  },
  "2612.02234": {
@@ -22331,7 +22331,7 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-02T22:41:46+00:00",
-  "hf_upvotes": 3,
+  "hf_upvotes": 4,
   "hf_comments": 2,
   "hf_summary_en": "A fixed vision-language model embodied agent controls bimanual robot arms through editable Python programs and local contact alignment, achieving high manipulation success without demonstrations or weight updates.",
   "github_repo": "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
@@ -29987,7 +29987,7 @@
    "real_robot": "no"
   },
   "fetched_at": "2026-12-02T22:41:46+00:00",
-  "hf_upvotes": 233,
+  "hf_upvotes": 234,
   "hf_comments": 3,
   "hf_summary_en": "PuzzleMixEscape is an interactive 3D escape-room benchmark that reveals frontier multimodal large language models struggle with long-horizon exploration and multi-stage reasoning, and CoordMem, an evidence-grounded memory architecture, improves performance by selectively surfacing task-relevant context.",
   "github_repo": "https://github.com/r1234chen/PuzzleMixEscape",
