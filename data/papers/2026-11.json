@@ -1966,7 +1966,7 @@
   "hf_comments": 1,
   "hf_summary_en": "Art2Sim is a video-to-physics pipeline that reconstructs contact-aware articulated interactions and refines them with a residual policy to enable successful humanoid execution.",
   "github_repo": "https://github.com/AlvinYH/Art2Sim",
-  "github_stars": 17,
+  "github_stars": 18,
   "project_page": "https://alvinyh.github.io/Art2Sim/",
   "llm": {
    "title_ja": "Art2Sim：ビデオ事前学習を用いた、関節オブジェクトとの物理的に実行可能な全身ヒューマノイドインタラクションの学習",
@@ -2078,11 +2078,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 13,
+  "hf_upvotes": 14,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/vlm-as-policy/RoMA",
-  "github_stars": 35,
+  "github_stars": 38,
   "project_page": "https://vlm-as-policy.github.io/RoMA/"
  },
  "2611.41794": {
@@ -2246,7 +2246,7 @@
   "hf_comments": 1,
   "hf_summary_en": "Terrain-grounded imagination enables faster reinforcement learning for legged locomotion by learning only robot responses to pre-generated terrain and computing rewards, terminations, and perception from differentiable terrain queries.",
   "github_repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-  "github_stars": 318,
+  "github_stars": 331,
   "project_page": "",
   "llm": {
    "title_ja": "地形基盤イマジネーション：世界モデルを通じた知覚的脚式ロコモーション訓練のレシピ",
@@ -2502,7 +2502,7 @@
   },
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "754a642bf98356424ccde509eaa5d80439e127e6",
-  "tldr_en": "NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots, and achieving state-of-the-art training-free performance and surpassing the fine-tuned reference.",
+  "tldr_en": "This work introduces Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code, and is believed to be the first code world model for navigation.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -4941,7 +4941,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 112,
+  "hf_upvotes": 114,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -8251,11 +8251,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 8,
+  "hf_upvotes": 9,
   "hf_comments": 3,
   "hf_summary_en": "An LLM-driven agent framework improves its assembly skill through nested runtime and self-improvement loops, using a new benchmark of articulated objects, to raise kinematic assembly fitness on held-out categories without human edits.",
   "github_repo": "https://github.com/AlayaLab/AgentAssemble",
-  "github_stars": 10,
+  "github_stars": 12,
   "project_page": "https://alaya-lab.github.io/AgentAssemble/"
  },
  "2611.40796": {
@@ -8687,7 +8687,7 @@
    "venue_status": "",
    "venue_evidence": "",
    "code_url": "",
-   "project_url": "",
+   "project_url": "https://open-gigaai.github.io/giga-world-policy/",
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-01T17:21:28+00:00",
@@ -8695,7 +8695,13 @@
   "tldr_en": "This work curates a large-scale egocentric dataset with arm end-effector and dexterous-hand joint trajectories and combines it with real-robot demonstrations for hybrid training, translating diverse human interaction experience into executable robot skills.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "hf_upvotes": 10,
+  "hf_comments": 1,
+  "hf_summary_en": "GigaWorld-Policy-0.6 is a world-action model that combines unified human-robot action representations with temporally compressed policy learning to improve dexterous manipulation using human videos and robot demonstrations.",
+  "github_repo": "",
+  "github_stars": 0,
+  "project_page": "https://open-gigaai.github.io/giga-world-policy/"
  },
  "2611.40737": {
   "id": "2611.40737",
@@ -9116,7 +9122,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/SHAILAB-IPEC/EZCAM",
-  "github_stars": 64,
+  "github_stars": 77,
   "project_page": "https://openfly.art/"
  },
  "2611.40697": {
@@ -15628,7 +15634,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Celveen/SE-JEPA",
-  "github_stars": 34,
+  "github_stars": 35,
   "project_page": "https://celveen.github.io/SE-JEPA-Page/",
   "llm": {
    "title_ja": "SE-JEPA: 自己進化型潜在世界モデル",
@@ -15807,7 +15813,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A taxonomy and open research platform organize coding agents in robotics into actor, infrastructure, and evolver roles, highlighting design trade-offs and future directions for agentic robotics.",
   "github_repo": "https://github.com/RoboAgentLab/awesome-agentic-robotics",
-  "github_stars": 17,
+  "github_stars": 20,
   "project_page": "https://roboagentlab.github.io/",
   "llm": {
    "title_ja": "RoboAgentLab: 動作、構築、進化にわたるエージェント型ロボティクスのための分類法とオープン研究プラットフォーム",
@@ -23317,7 +23323,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Real2SimHub/Real2SimLab",
-  "github_stars": 47,
+  "github_stars": 48,
   "project_page": "https://real2simhub.github.io",
   "llm": {
    "title_ja": "Real2SimLab：現実からシミュレーションへの転移のための統一プラットフォーム",
@@ -23573,11 +23579,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 8,
-  "hf_comments": 2,
+  "hf_upvotes": 10,
+  "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/google-research/x-as-policies",
-  "github_stars": 69,
+  "github_stars": 81,
   "project_page": "https://google-research.github.io/x-as-policies/"
  },
  "2611.34764": {
@@ -31069,7 +31075,7 @@
   "pdf_url": "https://arxiv.org/pdf/2611.33467v1",
   "s2_id": "3dad1fd4f3ed8127d721d0e73f862dad5ba985f9",
   "tldr_en": "SplatWAM (Splatting World Action Model), a generative world model that learns action-conditioned dynamics directly over compact 3D Gaussian primitives, and a lightweight flow-matching policy head jointly trained with the dynamics model are introduced.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -38850,7 +38856,7 @@
   "hf_comments": 2,
   "hf_summary_en": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising success rates on manipulation benchmarks.",
   "github_repo": "https://github.com/aim-uofa/RoboHarness-RL",
-  "github_stars": 28,
+  "github_stars": 29,
   "project_page": "https://aim-uofa.github.io/RoboHarness-RL/"
  },
  "2611.31976": {
@@ -42187,7 +42193,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A systematic framework shows that frontier multimodal models can serve as robot policies when harnessed with interfaces favoring native visual reasoning and tool use, achieving high success in simulated and real manipulation tasks.",
   "github_repo": "https://github.com/DravenALG/Embo-Harness",
-  "github_stars": 84,
+  "github_stars": 86,
   "project_page": "https://dravenalg.github.io/projects/Embo-Harness/",
   "llm": {
    "title_ja": "Embo-Harness：フロンティアモデル・アス・ポリシー・ハーネスの理解に向けて",
@@ -42887,11 +42893,11 @@
   "citations": 1,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 28,
+  "hf_upvotes": 29,
   "hf_comments": 2,
   "hf_summary_en": "Real2Worlds2Real is a self-improving agentic framework that constructs scalable simulation worlds and develops robot policies to improve real-world manipulation transfer.",
   "github_repo": "https://github.com/real2worlds2real/real2worlds2real",
-  "github_stars": 244,
+  "github_stars": 259,
   "project_page": "https://real2worlds2real.github.io"
  },
  "2611.31341": {
@@ -47268,7 +47274,7 @@
    "venue": "",
    "venue_status": "",
    "venue_evidence": "",
-   "code_url": "",
+   "code_url": "https://github.com/baai-eai/innata-framework-inference",
    "project_url": "https://baai-eai.github.io/innata-0/",
    "real_robot": "yes"
   },
@@ -47281,8 +47287,8 @@
   "hf_upvotes": 45,
   "hf_comments": 3,
   "hf_summary_en": "Innata-0 is a native embodied world system that co-designs a world-action model and an agent to enable reliable long-horizon physical behaviors through integrated understanding, prediction, action generation, memory, verification, and recovery.",
-  "github_repo": "",
-  "github_stars": 0,
+  "github_repo": "https://github.com/baai-eai/innata-framework-inference",
+  "github_stars": 13,
   "project_page": "https://baai-eai.github.io/innata-0/"
  },
  "2611.30226": {
@@ -49666,7 +49672,7 @@
   "hf_comments": 3,
   "hf_summary_en": "CARE-3D is a reinforcement post-training framework that combines supervised fine-tuning, Group Relative Policy Optimization, counterfactual evidence attribution, and group coverage sampling to improve adaptive grounded 3D reasoning and tool use.",
   "github_repo": "https://github.com/xiaoqian-UQ/CARE-3D",
-  "github_stars": 2,
+  "github_stars": 3,
   "project_page": ""
  },
  "2611.29947": {
@@ -65164,7 +65170,7 @@
   "fetched_at": "2026-11-20T08:30:25+00:00",
   "s2_id": "e258776cd0186574581cec48b3cfd702c991f88b",
   "tldr_en": "The UniIML framework is proposed, a teacher-student framework that maps diverse weak annotations into a unified representation to guide the Segment Anything Model in generating multiple candidate masks, and achieves superior average performance compared with state-of-the-art IML methods.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -65763,7 +65769,7 @@
   "tldr_en": "ROAM (Robust Open-world Autonomous Mobility), a system that enables legged robots to perform kilometer-scale navigation in complex alpine and urban settings, and underscores the challenges that remain in VLM reliability and spatial reasoning.",
   "citations": 1,
   "influential_citations": 0,
-  "venue": "Science Robotics"
+  "venue": "Sci. Robotics"
  },
  "2611.25202": {
   "id": "2611.25202",
@@ -72741,7 +72747,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/ghadinehme/RoboBuilder",
-  "github_stars": 7,
+  "github_stars": 10,
   "project_page": "https://ghadinehme.com/robobuilder.github.io/"
  },
  "2611.23843": {
@@ -92292,7 +92298,7 @@
   "tldr_en": "Reinforcement learning in simulation, followed by transfer of the learned policies from simulation to reality, can successfully automate acrobatic maneuvers that push a heavy construction machine to the limits of its actuation and have only previously been accomplished by a small number of elite human operators in official world-record performances.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "Science Robotics"
+  "venue": "Sci. Robotics"
  },
  "2611.18359": {
   "id": "2611.18359",
@@ -110729,7 +110735,7 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "9fe39cb2163c8020bcfb1207fe0a15036bc976f1",
   "tldr_en": "APS-VLA is introduced, a framework that learns visual token selection from robot demonstrations while keeping the pretrained VLA backbone frozen, preserving the underlying policy parameters and native action-generation procedure.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -113221,7 +113227,7 @@
   "tldr_en": "This work designs a unified framework for surgical 3D point tracking that converts uncalibrated monocular surgical videos into structured 4D annotations through contact-region prompting, active-tool segmentation, dynamic bundle adjustment, and global 4D refinement, and establishes a comprehensive benchmark on SurgPose, SurgT, and STIR, covering both instrument and tissue tracking.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "IEEE Transactions on robotics"
  },
  "2611.11690": {
   "id": "2611.11690",
@@ -115361,7 +115367,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "0e65fbd94b3f034cff48adc873486c4d4fac5b00",
   "tldr_en": "MOSU2 is presented, a long-range navigation system with two-stage trajectory selection, in which first-stage contextual reasoning determines when additional evidence is needed and what to retrieve, and only when an interaction remains unresolved does the first stage trigger the second stage to retrieve geometric and dynamic information.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -121723,8 +121729,8 @@
    "real_robot": "no"
   },
   "fetched_at": "2026-11-06T07:54:44+00:00",
-  "s2_id": "aa80c3bdc782644bf161e5cb5ec192b26ea814f4",
-  "tldr_en": "Conclusions: Combining untuned published methods with the authors' did not guide the probe near the target view; the task remains under-explored.",
+  "s2_id": "00f178caa36852765144c3a559260401679d937a",
+  "tldr_en": "This work built USB Gym, a testbed with six replaceable parts in two groups, and built a guide with an image-similarity reward, structural similarity, the only published method that was slightly but detectably better among the results known when the combination was fixed.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -126258,7 +126264,7 @@
   },
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "8189b95020b0c6923aa0f3cc01c045e7692c2bf6",
-  "tldr_en": "It is proved that history-only and global-pose conditioning with a limited receptive field cannot access this information under large motion, and that coding gains become task gains at the policy's success cliff, and that coding gains become task gains at the policy's success cliff.",
+  "tldr_en": "A robot sends camera observations to a remote policy while also reporting the motion that produced them to reduce the cost of the former, and a batched implementation halves dual-camera transmit latency in a matched profile.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -128639,7 +128645,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "e572789da50f58ad6bc1cbc998a1a31c38c361b8",
   "tldr_en": "A shared framework that adapts Cosmos world foundation models for real-time interactive world simulation in Physical AI that supports both predicting the visual consequences of actions and generating observations from physical state maintained by an external simulator is presented.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 3,
   "venue": "",
   "llm": {
@@ -140484,7 +140490,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "d0219f3e52dfa22ec0d5f41f6c0ecc190543db85",
   "tldr_en": "A novel semi-supervised learning framework called deep Self-Training Graph Partition Aggregation (ST-GPA) is proposed, which enriches each graph partition with informative pseudo-labels and synthetic edges, enabling effective certification against node-label and graph-structure poisoning under sparse conditions.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
