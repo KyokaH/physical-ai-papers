@@ -2078,11 +2078,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 14,
+  "hf_upvotes": 15,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/vlm-as-policy/RoMA",
-  "github_stars": 38,
+  "github_stars": 53,
   "project_page": "https://vlm-as-policy.github.io/RoMA/"
  },
  "2611.41794": {
@@ -2246,7 +2246,7 @@
   "hf_comments": 1,
   "hf_summary_en": "Terrain-grounded imagination enables faster reinforcement learning for legged locomotion by learning only robot responses to pre-generated terrain and computing rewards, terminations, and perception from differentiable terrain queries.",
   "github_repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-  "github_stars": 331,
+  "github_stars": 339,
   "project_page": "",
   "llm": {
    "title_ja": "地形基盤イマジネーション：世界モデルを通じた知覚的脚式ロコモーション訓練のレシピ",
@@ -5771,7 +5771,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "ebe74aaf50c9efaac48e679b87c4d891f47b3a24",
   "tldr_en": "AnyAmber, a generalist neural network for versatile anonymous bearing and range based position tracking, is introduced, jointly pretrained on a large-scale multi-task dataset encompassing diverse simulated and real-world environments.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "Robotics"
  },
@@ -8696,8 +8696,8 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 10,
-  "hf_comments": 1,
+  "hf_upvotes": 14,
+  "hf_comments": 2,
   "hf_summary_en": "GigaWorld-Policy-0.6 is a world-action model that combines unified human-robot action representations with temporally compressed policy learning to improve dexterous manipulation using human videos and robot demonstrations.",
   "github_repo": "",
   "github_stars": 0,
@@ -9122,7 +9122,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/SHAILAB-IPEC/EZCAM",
-  "github_stars": 77,
+  "github_stars": 91,
   "project_page": "https://openfly.art/"
  },
  "2611.40697": {
@@ -13232,7 +13232,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "2e5cf1648e1bb01f98739b10e9271382ab8e7250",
   "tldr_en": "HardwareRSI is introduced, to the authors' knowledge the first framework for recursive self-improvement (RSI) of robot hardware in which a closed-loop manipulation agent can redesign its own hardware, including its mechanisms and sensors.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -13318,9 +13318,15 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "b5250885bb61c8fe72f98dcd88ebc49bfee0c0c9",
   "tldr_en": "This work introduces Embodied Virtual-to-Real Agents (EVA), a conceptual framework for a progressive transition from virtual agency to physical intelligence and outlines a potential pathway toward general-purpose physical intelligence and identifies open challenges in sustaining self-improvement across simulated and real environments.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "hf_upvotes": 14,
+  "hf_comments": 1,
+  "hf_summary_en": "A conceptual framework called EVA proposes a progressive transition from virtual agents to physical intelligence through recursive self-improvement in increasingly realistic environments, while surveying existing research and open challenges.",
+  "github_repo": "",
+  "github_stars": 0,
+  "project_page": ""
  },
  "2611.39803": {
   "id": "2611.39803",
@@ -14413,8 +14419,8 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "f408d50b1bb0e415088335439248f5b088201e4f",
   "tldr_en": "This work asks how far a robot agent can go toward recursive self-improvement when the only thing it may change is its own harness, the text its frozen language model reads, and grades the answer on a recent six-level scale of physical recursive self-improvement.",
-  "citations": 0,
-  "influential_citations": 0,
+  "citations": 1,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.39594": {
@@ -15634,7 +15640,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Celveen/SE-JEPA",
-  "github_stars": 35,
+  "github_stars": 43,
   "project_page": "https://celveen.github.io/SE-JEPA-Page/",
   "llm": {
    "title_ja": "SE-JEPA: 自己進化型潜在世界モデル",
@@ -15813,7 +15819,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A taxonomy and open research platform organize coding agents in robotics into actor, infrastructure, and evolver roles, highlighting design trade-offs and future directions for agentic robotics.",
   "github_repo": "https://github.com/RoboAgentLab/awesome-agentic-robotics",
-  "github_stars": 20,
+  "github_stars": 21,
   "project_page": "https://roboagentlab.github.io/",
   "llm": {
    "title_ja": "RoboAgentLab: 動作、構築、進化にわたるエージェント型ロボティクスのための分類法とオープン研究プラットフォーム",
@@ -17377,7 +17383,7 @@
    "venue": "",
    "venue_status": "",
    "venue_evidence": "",
-   "code_url": "",
+   "code_url": "https://github.com/berkegokmen1/contrastive-direction-steering",
    "project_url": "https://berkegokmen1.github.io/contrastive-direction-steering/",
    "real_robot": "yes"
   },
@@ -17386,7 +17392,13 @@
   "tldr_en": "This work introduces Contrastive Direction Steering (CDS), an unsupervised method that learns reusable steering directions in the flow matching space from existing training data, without labels or weight updates, and achieves 3.7 to 7.8 times the base-policy success rate on held-out LIBERO tasks.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "hf_upvotes": 0,
+  "hf_comments": 2,
+  "hf_summary_en": "",
+  "github_repo": "https://github.com/berkegokmen1/contrastive-direction-steering",
+  "github_stars": 6,
+  "project_page": "https://berkegokmen1.github.io/contrastive-direction-steering/"
  },
  "2611.39243": {
   "id": "2611.39243",
@@ -18903,7 +18915,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/ethz-vlg/jojo4d",
-  "github_stars": 49,
+  "github_stars": 51,
   "project_page": "https://ethz-vlg.github.io/jojo4d/"
  },
  "2611.37941": {
@@ -20402,7 +20414,7 @@
    "venue": "",
    "venue_status": "",
    "venue_evidence": "",
-   "code_url": "",
+   "code_url": "https://github.com/rally-robot/rally",
    "project_url": "https://rally-robot.github.io/",
    "real_robot": "yes"
   },
@@ -20411,7 +20423,13 @@
   "tldr_en": "It is argued that refining a code policy only on the given task and scenes leaves failures in new scenes or tasks undetected until deployment, and RALLY, a harness-agnostic framework that structures policy refinement as a two-player game, is introduced.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "hf_upvotes": 3,
+  "hf_comments": 1,
+  "hf_summary_en": "",
+  "github_repo": "https://github.com/rally-robot/rally",
+  "github_stars": 6,
+  "project_page": "https://rally-robot.github.io/"
  },
  "2611.37674": {
   "id": "2611.37674",
@@ -23323,7 +23341,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Real2SimHub/Real2SimLab",
-  "github_stars": 48,
+  "github_stars": 50,
   "project_page": "https://real2simhub.github.io",
   "llm": {
    "title_ja": "Real2SimLab：現実からシミュレーションへの転移のための統一プラットフォーム",
@@ -23395,11 +23413,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2611.34811",
   "pdf_url": "https://arxiv.org/pdf/2611.34811v1",
-  "hf_upvotes": 23,
+  "hf_upvotes": 22,
   "hf_comments": 2,
   "hf_summary_en": "HOG-WAM improves visually robust control in world-action models by adding future Histograms of Oriented Gradients as auxiliary structural supervision through a training-only HOG diffusion transformer, yielding higher success under observation corruptions while preserving the original RGB-to-action inference architecture.",
   "github_repo": "https://github.com/iPPLab/HOG-WAM",
-  "github_stars": 7,
+  "github_stars": 8,
   "project_page": "",
   "llm": {
    "title_ja": "HOG-WAM：将来の勾配予測を通じた視覚的頑健性の向上",
@@ -23579,11 +23597,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 10,
+  "hf_upvotes": 11,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/google-research/x-as-policies",
-  "github_stars": 81,
+  "github_stars": 93,
   "project_page": "https://google-research.github.io/x-as-policies/"
  },
  "2611.34764": {
@@ -24020,7 +24038,7 @@
   "hf_comments": 2,
   "hf_summary_en": "RoboEvo$^2$ recursively co-evolves a coding-agent harness and a vision-language-action policy, using policy failures to discover reusable skills and preference distillation to improve motor control, yielding large success gains without extra human demonstrations.",
   "github_repo": "https://github.com/kaiknower/RoboEvo2",
-  "github_stars": 18,
+  "github_stars": 19,
   "project_page": "https://kaiknower.github.io/RoboEvo2/",
   "llm": {
    "title_ja": "RoboEvo$^2$：ハーネスとポリシーの共進化による再帰的ロボット自己改善",
@@ -24094,7 +24112,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/RobbinW/DemoFoundry",
-  "github_stars": 17,
+  "github_stars": 18,
   "project_page": "https://robbinw.github.io/DemoFoundry-Web/",
   "llm": {
    "title_ja": "DemoFoundry：コーディングエージェントと生成的レンダリングによるスケーラブルなフォトリアルロボットデータに向けて",
@@ -26259,7 +26277,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/AIRIS-bench/AIRIS",
-  "github_stars": 25,
+  "github_stars": 26,
   "project_page": "https://airis-bench.github.io/",
   "llm": {
    "title_ja": "AIRIS: 視点ストリーミング動画における社会的身体化知能のベンチマーク",
@@ -27247,7 +27265,7 @@
   "hf_comments": 4,
   "hf_summary_en": "A generalizable pipeline reconstructs continuous, high-fidelity 3D surfaces from unposed images by integrating pointmap and ray-based representations, achieving strong zero-shot generalization.",
   "github_repo": "https://github.com/vLAR-group/FoundSurface",
-  "github_stars": 9,
+  "github_stars": 11,
   "project_page": "https://vlar-group.github.io/FoundSurface.html",
   "llm": {
    "title_ja": "FoundSurface：ポーズなし画像からのフィードフォワード型レイベース3Dシーン表面再構成",
@@ -27503,11 +27521,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 23,
+  "hf_upvotes": 24,
   "hf_comments": 2,
   "hf_summary_en": "A training-free aerial search agent built on a frozen vision-language model combines current-view target assessment, history-conditioned action selection, local geometry, and execution feedback to outperform prior baselines and transfer to aerial vision-and-language navigation.",
   "github_repo": "https://github.com/beilu-zhuma/SimpleUAV",
-  "github_stars": 14,
+  "github_stars": 15,
   "project_page": ""
  },
  "2611.34054": {
@@ -32700,7 +32718,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2611.33010",
   "pdf_url": "https://arxiv.org/pdf/2611.33010v1",
-  "hf_upvotes": 34,
+  "hf_upvotes": 33,
   "hf_comments": 2,
   "hf_summary_en": "A new benchmark shows that many robot manipulation policies perform worse when mirrors are present, often because they confuse reflections with real objects rather than simply colliding with the mirror.",
   "github_repo": "https://github.com/iPPLab/robodojo-mirror",
@@ -33824,7 +33842,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 2,
+  "hf_upvotes": 3,
   "hf_comments": 2,
   "hf_summary_en": "SimPWM uses a parameter-free simulator as a proxy to generate robot videos and simulated states, revealing that video models follow arm motion more reliably than object dynamics and often ignore simulated object state.",
   "github_repo": "https://github.com/TingtingLiao/SimPWM",
@@ -35017,7 +35035,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/zju3dv/RoboRecast",
-  "github_stars": 12,
+  "github_stars": 13,
   "project_page": "https://zju3dv.github.io/RoboRecast/"
  },
  "2611.32584": {
@@ -38856,7 +38874,7 @@
   "hf_comments": 2,
   "hf_summary_en": "RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising success rates on manipulation benchmarks.",
   "github_repo": "https://github.com/aim-uofa/RoboHarness-RL",
-  "github_stars": 29,
+  "github_stars": 30,
   "project_page": "https://aim-uofa.github.io/RoboHarness-RL/"
  },
  "2611.31976": {
@@ -39603,7 +39621,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "8293d2473f0f9e9c85af1980b0b24c5446ad3a6c",
   "tldr_en": "The key observation is that a single real demonstration simultaneously specifies scene geometry, defines the terminal success criterion, and serves as a physical reference trajectory for verifying world fidelity---all decoupled from the source robot's kinematics.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -42193,7 +42211,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A systematic framework shows that frontier multimodal models can serve as robot policies when harnessed with interfaces favoring native visual reasoning and tool use, achieving high success in simulated and real manipulation tasks.",
   "github_repo": "https://github.com/DravenALG/Embo-Harness",
-  "github_stars": 86,
+  "github_stars": 89,
   "project_page": "https://dravenalg.github.io/projects/Embo-Harness/",
   "llm": {
    "title_ja": "Embo-Harness：フロンティアモデル・アス・ポリシー・ハーネスの理解に向けて",
@@ -42443,8 +42461,8 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 4,
-  "hf_comments": 2,
+  "hf_upvotes": 5,
+  "hf_comments": 6,
   "hf_summary_en": "",
   "github_repo": "",
   "github_stars": 0,
@@ -42670,7 +42688,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "b4003b1d8579a26490801b80e291ed06333b2915",
   "tldr_en": "This work introduces the self-upgrading embodied agent, to the knowledge the first that learns from its own experience by upgrading its own weights on the job, between its tasks, with no training, no gradient, no reward model, no second model, no test-time scaling and no harness or prompt engineering.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -42897,7 +42915,7 @@
   "hf_comments": 2,
   "hf_summary_en": "Real2Worlds2Real is a self-improving agentic framework that constructs scalable simulation worlds and develops robot policies to improve real-world manipulation transfer.",
   "github_repo": "https://github.com/real2worlds2real/real2worlds2real",
-  "github_stars": 259,
+  "github_stars": 279,
   "project_page": "https://real2worlds2real.github.io"
  },
  "2611.31341": {
@@ -44126,7 +44144,7 @@
   "hf_comments": 2,
   "hf_summary_en": "GlanceNav is a streaming multimodal navigator that maintains constant per-step memory through recurrent and attention mechanisms and uses a reinforcement learning correction method to improve vision-and-language navigation.",
   "github_repo": "https://github.com/GlanceNav/GlanceNav",
-  "github_stars": 5,
+  "github_stars": 6,
   "project_page": "https://glancenav.github.io/"
  },
  "2611.30898": {
@@ -45423,7 +45441,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2611.30597",
   "pdf_url": "https://arxiv.org/pdf/2611.30597v2",
-  "hf_upvotes": 19,
+  "hf_upvotes": 17,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -52774,7 +52792,7 @@
   "hf_comments": 2,
   "hf_summary_en": "nanoAstra combines semantic action modeling with capability-preserving supervised fine-tuning to train vision-language models for generalizable robot manipulation, achieving strong zero-shot success and faster streaming execution.",
   "github_repo": "https://github.com/Hugo-AGI/nanoAstra",
-  "github_stars": 45,
+  "github_stars": 46,
   "project_page": "https://nanoastra.github.io",
   "badges": {
    "venue": "",
@@ -54764,7 +54782,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "e0c6cce3831c9392f539943f48d640fc22527983",
   "tldr_en": "This work introduces Neural Action Tokenizer (NAT), a causal tokenizer whose decoder lets actions be executed as their tokens are generated, and finds that robot data may not be necessary to learn an effective action space: a NAT trained only on human hand motion performs close to tokenizers trained on robot data.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -56425,7 +56443,7 @@
   "fetched_at": "2026-11-23T08:58:46+00:00",
   "s2_id": "25a3924fe458559eab1991f1a55150feffd5e4d7",
   "tldr_en": "Embodied-Harness is proposed, a dual-agent framework that improves manipulation by refining the execution harness without updating model parameters that achieves success rates of 82.4%, 76.7%, and 94.4% on the three benchmarks, respectively.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 8,
@@ -67670,7 +67688,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "5d61c45c14456aeb9689ec80aeae5152931387b1",
   "tldr_en": "It is proved that world models trained on factual transitions cannot answer the counterfactual question \"what would have happened under a different action, subject to the same disturbance\" on their own, whatever their data or capacity.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -72740,7 +72758,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "8116c3234efc135a92da78da0947199a51854b3a",
   "tldr_en": "This work introduces RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in simulation is built and tested on a physical course.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 0,
@@ -76278,7 +76296,7 @@
   "fetched_at": "2026-11-18T08:30:44+00:00",
   "s2_id": "757e417ea394a289f825410b0749606948425950",
   "tldr_en": "This work proposes, to the best of its knowledge, the first generative drift trajectory planner explicitly conditioned on a requested peak sideslip angle, and shows that reinforcement fine-tuning improves conditioning accuracy, while CBF correction substantially reduces off-road and spin events.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -82642,7 +82660,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "f16144755fd4ae049c6535166fdf00e7bae23b5f",
   "tldr_en": "Results show that matching the representation differences a regularizer demands with the differences the encoder can supply leads to faster and more stable representation learning in control and image classification.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -92381,8 +92399,8 @@
   "fetched_at": "2026-11-16T07:57:30+00:00",
   "s2_id": "ec8eaa8a00d691fca4fe13abeb141b4606b0c160",
   "tldr_en": "It is argued that Embodied System 2, realized by a foundation model together with an embodied harness, forms the decision-making core of agentic robotics and an evaluation framework that measures both model capabilities and closed-loop system performance is proposed.",
-  "citations": 2,
-  "influential_citations": 1,
+  "citations": 3,
+  "influential_citations": 2,
   "venue": ""
  },
  "2611.18346": {
@@ -92583,7 +92601,7 @@
   "fetched_at": "2026-11-16T07:57:30+00:00",
   "s2_id": "b38ea900392c44bca49039507221cc57de2fba72",
   "tldr_en": "Objectives as Policies (OaP) is introduced, a framework that connects a pretrained VLM to a shared sampling-based MPC through an editable objective program that is executed by the MPC in the simulation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -93868,7 +93886,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "790968d3b88429192a469f45731a88ae5e546173",
   "tldr_en": "Without requiring paired data, the language descriptions of unpaired human and robot clips are used to estimate semantic similarities and supervise cross-embodiment correspondence, which translates into soft neighborhood structures that guide human latent actions toward semantically related robot latents while robot action reconstruction grounds the latent space in control.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 15,
@@ -97523,7 +97541,7 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-11-13T07:53:42+00:00",
-  "s2_id": "df3e8b8c8ada93f5f6a644f87038bc7c36b0001b",
+  "s2_id": "d9c21d232d2ab163da29414c891beb3729dca3d5",
   "tldr_en": "",
   "citations": 0,
   "influential_citations": 0,
@@ -102940,7 +102958,7 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "bf152921d057ca823af5b2c8dcdd1388339769e6",
   "tldr_en": "Evaluations across diverse simulation benchmarks and real-world long-horizon manipulation demonstrate state-of-the-art control performance with reduced inference latency in Elastic-WAM, which adaptively allocates world refinement computation across temporal denoising time and spatial future space.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -103493,7 +103511,7 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "984428a4efe401dcf181858720845bdb7fa83e89",
   "tldr_en": "",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -103702,7 +103720,7 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "3dfadb1509dd336af9c06a997048cf206d77cdec",
   "tldr_en": "This work proposes LaST0.5, a novel WAM that introduces an interaction-centric physical representation between world modeling and action generation, and pretrain LaST0.5 on a large-scale robotic data corpus comprising over 14k hours of data, establishing interaction-centric physical reasoning as a scalable and effective paradigm.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -107414,8 +107432,8 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "0c9858a786b99982223249bb2f59898ac930df4d",
   "tldr_en": "World In-Context Learning (WICL), a paradigm in which a frozen model starts from a demonstration, rehearses the task in a world such as a simulator, and writes the feedback into its context rather than its weights, is proposed.",
-  "citations": 6,
-  "influential_citations": 3,
+  "citations": 7,
+  "influential_citations": 4,
   "venue": "",
   "hf_upvotes": 55,
   "hf_comments": 4,
@@ -107562,7 +107580,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "bdf5d4ca89b6bf9711926d087f20e23cb173a47e",
   "tldr_en": "This work systematically study how language-video supervision, language-video-action supervision, and the joint use of these two forms affect WAM performance, and examines how language annotation quality affects pretrained language-video capabilities.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 23,
@@ -107786,7 +107804,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "b5f322d330ee7d1a8fafb3f96d248d7bf39f1b0e",
   "tldr_en": "The findings in this work demonstrate the potential of leveraging cross-sensor data to scale tactile learning, and offer encouraging insights for the design of future hardware and embodied models.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -110094,7 +110112,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "7099fd08d4d448fc5b222655675dbf8ea6579072",
   "tldr_en": "The Embodied First Exam is introduced, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 31,
@@ -116389,7 +116407,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "d0fa6f3eb0552442aa1e0e730c1fa225d22864f5",
   "tldr_en": "Joint modeling of visual context, hand state, and touch as a representation approach for multimodal WAMs is supported and BAT-WAM is introduced, a framework that bridges visual, joint-state, and tactile representations for WAMs.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -118117,7 +118135,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "70fc98b8239106f76513f4d2002e9678d3e70224",
   "tldr_en": "This work systematically analyze agentic manipulation policies (AMPs), in which a generalist AI model commands the manipulator directly, adapting its actions as the task unfolds, providing a promising foundation for robot manipulation.",
-  "citations": 7,
+  "citations": 8,
   "influential_citations": 0,
   "venue": ""
  },
@@ -119996,7 +120014,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "6db84ca0764289a5c3ffab3eaa175cfdaa756bae",
   "tldr_en": "This paper proposes MDF++, a visuo-tactile world-action model that learns latent representations of multisensory observations end-to-end with a diffusion backbone and introduces a multi-task learning strategy that leverages cross-modal correlations to learn task-relevant representations.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -120670,7 +120688,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "4911eb8f625389053b061c8968e23bf97868761d",
   "tldr_en": "TouchAnnotator, an ego-only bimanual tactile annotator trained with multi-source tactile supervision and privileged-view distillation, shows that heterogeneous human--robot supervision and privileged training views can turn egocentric video into dense tactile annotations.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -122368,7 +122386,7 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "121e4b758ee65178c218c771f95546eccd04b148",
   "tldr_en": "This work introduces Latent Action JEPA (La-JEPA), a compact world-action model whose policy transformer is trained from scratch in the feature space of a pretrained V-JEPA 2.1 encoder, suggesting that robot foundation models may benefit from architectures designed for control rather than inherited from generation.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 1,
   "venue": ""
  },
@@ -123996,7 +124014,7 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "80d71cb27e4e8c71152b9b39c3102ed5ef103d51",
   "tldr_en": "A flexible, distributed piezoelectric tactile sensing system designed for early-stage and real-time object recognition in robotic grasping and demonstrated that increasing the number of sensing elements substantially enhances the recognition performance of all approaches.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "IEEE Sensors Journal"
  },
@@ -125734,7 +125752,7 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "bc7ef0f4e67a23d500fd515252a0b3d80783a98e",
   "tldr_en": "This work introduces Concertina, an eVLM that places continuous trajectory representation, blockwise generation, and physical-coordinate supervision directly on the computation and parameter path of a shared diffusion VLM backbone, and confirms that cross-time trajectory coupling emerges in the middle and late layers of the shared backbone rather than at the action interfaces.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -126855,7 +126873,7 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "6599fd8b00d242ef960b29a263899ca3464f3be3",
   "tldr_en": "RoboTwin-UMI, a twenty-task simulation benchmark built on RoboTwin with UMI wrist-mounted fisheye observations, enabling controlled, repeatable evaluation of UMI policies under environment and embodiment changes separately and jointly without additional fine-tuning is introduced.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -127712,7 +127730,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "620e949366c872a661216b247ed7069eff8298e3",
   "tldr_en": "Open-HumanWAM is introduced, the first fully open recipe for scaling egocentric pretraining to 50,000 hours, anchored by Open-HumanWAM-50K---a curated egocentric video corpus densely annotated with hand motion and natural language, to support reproducible scaling research in embodied AI.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 36,
@@ -127858,8 +127876,8 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "3aceea8bec22ee7bd89fabc75b66c9fe6981edb2",
   "tldr_en": "This work studies embodied recursive self-improvement through real-world exploration, code refinement, and deployment using PyRUA-REAL, a framework in which coding agents retain interaction experience as persistent memory and reusable executable skills that inform subsequent exploration and improvement.",
-  "citations": 5,
-  "influential_citations": 1,
+  "citations": 6,
+  "influential_citations": 2,
   "venue": "",
   "hf_upvotes": 11,
   "hf_comments": 4,
@@ -130650,8 +130668,8 @@
    "real_robot": "no"
   },
   "fetched_at": "2026-11-05T07:53:40+00:00",
-  "s2_id": "2ee868cc8ac60c1edbc6469eace7558d25c2c8a2",
-  "tldr_en": "The results show that the effect of a robot on perceived safety depends on when it appears, and that persona-conditioned MLLMs capture only part of human judgments.",
+  "s2_id": "eec67b69362615d39095053b1a522eeb912f68f8",
+  "tldr_en": "Operators deploying robots in public spaces should align them not only with their users but also with the pedestrians around them, and decide which robot to run when and where accordingly.",
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
@@ -135256,7 +135274,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "c6f4130aec6f04958e0e71c504038967c6e26efd",
   "tldr_en": "",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 1,
   "venue": ""
  },
@@ -138812,14 +138830,14 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "9c31212ef746681cbe6c1a61931213d8867f24e7",
   "tldr_en": "RoboScope Kit is presented, an evaluation toolkit that integrates each model and benchmark once through a unified interface, keeping each benchmark's native evaluator and scoring, and accelerates evaluation through two mechanisms.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 0,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/MINT-SJTU/RoboScope-Kit",
-  "github_stars": 105,
+  "github_stars": 107,
   "project_page": "https://mint-sjtu.github.io/RoboScope-Kit/"
  },
  "2611.03825": {
@@ -139620,7 +139638,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "1edc43748c46a0ec18d9d9d5df14818929100c8a",
   "tldr_en": "WISE is introduced, a pre-execution selector that scores each sampled rollout on action validity and temporal regularity, inverse-dynamics consistency between the proposed action and the imagined motion, and instruction-conditioned task progress, and executes the highest-scoring candidate while keeping the WAM frozen.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -143697,7 +143715,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "01fa16afc8f5f8611479a2e44ca779944135a41b",
   "tldr_en": "W2A is proposed, a two-stage distillation framework for real-time robotic manipulation that distills intermediate denoising representations from a video diffusion model into an action model during training, while entirely discarding the video model at test time.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -144389,7 +144407,7 @@
   "project_page": "https://robocolosseum.ai/",
   "s2_id": "0ba9df3a8a78062b5deb535c35444c4da3469df4",
   "tldr_en": "RoboColosseum is introduced, a distributed evaluation framework that combines unified policy serving and standardized protocols across a network of locally operated robots in diverse environments to reveal where robot policies generalize, how well they adapt to new tasks, and how far they progress on tasks they fail to complete.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
