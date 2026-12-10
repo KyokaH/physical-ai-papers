@@ -2088,7 +2088,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/vlm-as-policy/RoMA",
-  "github_stars": 69,
+  "github_stars": 80,
   "project_page": "https://vlm-as-policy.github.io/RoMA/"
  },
  "2611.41794": {
@@ -2252,7 +2252,7 @@
   "hf_comments": 1,
   "hf_summary_en": "Terrain-grounded imagination enables faster reinforcement learning for legged locomotion by learning only robot responses to pre-generated terrain and computing rewards, terminations, and perception from differentiable terrain queries.",
   "github_repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-  "github_stars": 347,
+  "github_stars": 354,
   "project_page": "",
   "llm": {
    "title_ja": "地形基盤イマジネーション：世界モデルを通じた知覚的脚式ロコモーション訓練のレシピ",
@@ -8708,7 +8708,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 14,
+  "hf_upvotes": 16,
   "hf_comments": 2,
   "hf_summary_en": "GigaWorld-Policy-0.6 is a world-action model that combines unified human-robot action representations with temporally compressed policy learning to improve dexterous manipulation using human videos and robot demonstrations.",
   "github_repo": "",
@@ -9130,11 +9130,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 33,
+  "hf_upvotes": 26,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/SHAILAB-IPEC/EZCAM",
-  "github_stars": 104,
+  "github_stars": 118,
   "project_page": "https://openfly.art/"
  },
  "2611.40697": {
@@ -11171,7 +11171,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "f2c28d004bebdc17aa9a33f1a79b69b97ccf56bf",
   "tldr_en": "",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 1,
   "venue": ""
  },
@@ -13333,7 +13333,7 @@
   "citations": 3,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 17,
+  "hf_upvotes": 20,
   "hf_comments": 2,
   "hf_summary_en": "A conceptual framework called EVA proposes a progressive transition from virtual agents to physical intelligence through recursive self-improvement in increasingly realistic environments, while surveying existing research and open challenges.",
   "github_repo": "",
@@ -14431,7 +14431,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "f408d50b1bb0e415088335439248f5b088201e4f",
   "tldr_en": "This work asks how far a robot agent can go toward recursive self-improvement when the only thing it may change is its own harness, the text its frozen language model reads, and grades the answer on a recent six-level scale of physical recursive self-improvement.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 1,
   "venue": ""
  },
@@ -15135,7 +15135,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "7a22098f9060bc6e003d3a73020743708e7a5a09",
   "tldr_en": "NablaPO, a first-order policy optimization framework built on three pillars: per-sample gradient clipping relative to the batch median, multi-step action-target regression that forms an automatic action-space trust region, and ultrafast exact adjoints in NablaEngine, the authors' GPU physics engine that computes exact MuJoCo contact adjoints 8-12x faster and forward dynamics 5x faster than MuJoCo Warp on current GPUs.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -15652,7 +15652,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Celveen/SE-JEPA",
-  "github_stars": 50,
+  "github_stars": 55,
   "project_page": "https://celveen.github.io/SE-JEPA-Page/",
   "llm": {
    "title_ja": "SE-JEPA: 自己進化型潜在世界モデル",
@@ -15831,7 +15831,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A taxonomy and open research platform organize coding agents in robotics into actor, infrastructure, and evolver roles, highlighting design trade-offs and future directions for agentic robotics.",
   "github_repo": "https://github.com/RoboAgentLab/awesome-agentic-robotics",
-  "github_stars": 22,
+  "github_stars": 23,
   "project_page": "https://roboagentlab.github.io/",
   "llm": {
    "title_ja": "RoboAgentLab: 動作、構築、進化にわたるエージェント型ロボティクスのための分類法とオープン研究プラットフォーム",
@@ -18927,7 +18927,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/ethz-vlg/jojo4d",
-  "github_stars": 52,
+  "github_stars": 53,
   "project_page": "https://ethz-vlg.github.io/jojo4d/"
  },
  "2611.37941": {
@@ -19379,7 +19379,7 @@
   "hf_comments": 3,
   "hf_summary_en": "ALV is a progressive framework that learns action, language, and vision in sequence, using tracker-verified motion, a language-conditioned flow policy, and visual post-training to enable robust humanoid whole-body control and improve VLA training.",
   "github_repo": "https://github.com/GalaxyGeneralRobotics/ALV",
-  "github_stars": 14,
+  "github_stars": 15,
   "project_page": "https://galaxygeneralrobotics.github.io/alv/",
   "llm": {
    "title_ja": "ALV：逆順のアクション、言語、ビジョンによる全身知能の高度化",
@@ -19622,7 +19622,7 @@
    "venue": "",
    "venue_status": "",
    "venue_evidence": "",
-   "code_url": "",
+   "code_url": "https://github.com/colin-de/Metric-VLA",
    "project_url": "https://colin-de.github.io/Metric-VLA/",
    "real_robot": "yes"
   },
@@ -19631,7 +19631,13 @@
   "tldr_en": "Metric-VLA is presented, which closes the loop directly between 3D object pose and action and outperforms the strongest of seven learned baselines, and evaluates metric instructions, spatial relations, and their compositions using the achieved object pose.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "hf_upvotes": 0,
+  "hf_comments": 1,
+  "hf_summary_en": "Metric-VLA closes the loop between 3D object pose and action by converting metric instructions into a goal pose, tracking object motion, and feeding current and residual pose to an action expert, achieving large gains on simulated and real robot benchmarks.",
+  "github_repo": "https://github.com/colin-de/Metric-VLA",
+  "github_stars": 3,
+  "project_page": "https://colin-de.github.io/Metric-VLA/"
  },
  "2611.37799": {
   "id": "2611.37799",
@@ -23353,7 +23359,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Real2SimHub/Real2SimLab",
-  "github_stars": 50,
+  "github_stars": 51,
   "project_page": "https://real2simhub.github.io",
   "llm": {
    "title_ja": "Real2SimLab：現実からシミュレーションへの転移のための統一プラットフォーム",
@@ -23606,14 +23612,14 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "b91e333fa258c1a889234322f31492b10b7d0a0a",
   "tldr_en": "Seven controlled studies show effective harnesses must adapt to both VLM and VLA/WAM capabilities, and the findings specify what structure the VLM's policy code needs, where VLA manipulation needs help from tools and policy code, and when to involve the VLM at test time.",
-  "citations": 1,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 11,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/google-research/x-as-policies",
-  "github_stars": 96,
+  "github_stars": 101,
   "project_page": "https://google-research.github.io/x-as-policies/"
  },
  "2611.34764": {
@@ -30943,7 +30949,7 @@
   "hf_comments": 1,
   "hf_summary_en": "",
   "github_repo": "https://github.com/lmsdss/Skeptic",
-  "github_stars": 8,
+  "github_stars": 9,
   "project_page": "https://wenfangsun.cn/Skeptic/"
  },
  "2611.33514": {
@@ -31910,7 +31916,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A new benchmark evaluates embodied spatial reasoning in real-world outdoor 3D environments reconstructed with 3D Gaussian Splatting, revealing that current vision-language models struggle with fine-grained spatial foresight and ego-allocentric localization.",
   "github_repo": "https://github.com/dyfcalid/Lost-on-Campus",
-  "github_stars": 2,
+  "github_stars": 3,
   "project_page": "https://dyfcalid.github.io/Lost-on-Campus/"
  },
  "2611.33144": {
@@ -42920,14 +42926,14 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "27cddc23f87707c1ac37180b24ad6cb96223db95",
   "tldr_en": "This work introduces Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development, and demonstrates improved world fidelity and successful real-world policy transfer.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 29,
   "hf_comments": 2,
   "hf_summary_en": "Real2Worlds2Real is a self-improving agentic framework that constructs scalable simulation worlds and develops robot policies to improve real-world manipulation transfer.",
   "github_repo": "https://github.com/real2worlds2real/real2worlds2real",
-  "github_stars": 290,
+  "github_stars": 305,
   "project_page": "https://real2worlds2real.github.io"
  },
  "2611.31341": {
@@ -43591,7 +43597,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "47d3a0fcd69b7aac416b0cd44e403778ba0e0a85",
   "tldr_en": "This work introduces RoboUniverse-10K, 10,807 interactive, resettable, and verifiable physics environments built from real-world videos via an automated Real2Sim and quality assurance pipeline, and open-source the RL-ready environments and model to lay the foundation for large-scale reinforcement learning in Agentic Robotics.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 1,
   "venue": ""
  },
@@ -46077,7 +46083,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "777a3fca24da1a6adfc13e82f22a58ebfc0c4acd",
   "tldr_en": "EgoStudy, a systematic, controlled study of egocentric data for robot learning, provides practical guidance on processing and using egocentric data to train VLAs and WAMs, while clarifying the benefits and limitations of scaling these data.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -59795,7 +59801,7 @@
   "fetched_at": "2026-11-20T08:30:25+00:00",
   "s2_id": "ba78c0be6ffcc5d9a9f890247d68bc8b3c76db9d",
   "tldr_en": "TacInno is introduced, which isolates the contact dynamics that vision and executed actions cannot explain, termed tactile innovation, and uses tactile innovation only as a training target, and demonstrates the effectiveness of tactile innovation as a supervision signal for contact-rich manipulation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -64648,7 +64654,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 3,
+  "hf_upvotes": 4,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -97480,7 +97486,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "5baab0e81aae7d61e63738f68df6b9a012469dca",
   "tldr_en": "Even with no learned policy, self-improvement loop or task-specific tuning, this simple harness raises the score on the RoboDojo simulation benchmark substantially, from 29.7 to 50.3.",
-  "citations": 5,
+  "citations": 7,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 6,
@@ -100750,7 +100756,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "0eb310b6bf528a9087897f6bff0a74896d80a3db",
   "tldr_en": "These results support task-specific simulation evaluation through joint assessment of task outcomes and physical-response consistency through joint assessment of task outcomes and physical-response consistency.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -104325,7 +104331,7 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "a094ec78c9ca1b97da4108bd7ea84281f47b4fd8",
   "tldr_en": "URDF2Ontology, an automated, taxonomy-agnostic neurosymbolic framework that transforms raw URDF files into populated, grounded OWL ontologies, leverages a Large Language Model for targeted semantic reasoning, coupled with an iterative sequential graph-purging mechanism to prevent context window saturation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "Proceedings of the AAAI Symposium Series"
  },
@@ -107592,7 +107598,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "bdf5d4ca89b6bf9711926d087f20e23cb173a47e",
   "tldr_en": "This work systematically study how language-video supervision, language-video-action supervision, and the joint use of these two forms affect WAM performance, and examines how language annotation quality affects pretrained language-video capabilities.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 23,
@@ -119822,7 +119828,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "a1460d80b049c7afee11a66f01f2d05c2e7dff98",
   "tldr_en": "",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -120294,7 +120300,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "c1c2aa1c30348a305f2ae52d4cc910c4a0b9ff18",
   "tldr_en": "Experiments show that SpaRE can generate chemically desirable molecules under complex constraints in real-world scenarios, while offering mechanistic insights for quantitative structure-property analysis.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -120490,7 +120496,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "a581fc404b0c0744bb5e4ee94b9ea22fdedc9df5",
   "tldr_en": "InstantHMR, a family of open-source single-image regressors suited for mobile inference, based on the Momentum Human Rig (MHR) parametric model and trained exclusively on publicly available annotations from the SAM 3D Body dataset, is presented.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 2,
@@ -125349,7 +125355,7 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "860e99403b7f85f5360616ca669ac1e386fc27a7",
   "tldr_en": "",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -127133,7 +127139,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "a43381f1272aca47736d5328e528c5d944c9084e",
   "tldr_en": "cRoboV2-Fast is presented, a GPU-accelerated planner that reduces both planning latency and execution time for collision-free, payload-aware, torque-limited motions, and TimeOpt optimizes traversal speed along the fixed path under sampled velocity, acceleration, jerk, and torque constraints.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -127286,7 +127292,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "823a885b89a73a0f980bc98a6e74c5971249f941",
   "tldr_en": "HALO is presented, a humanoid autonomy system powered by a pipeline that synthesizes vision-language-motion data across a thousand procedurally generated homes and orchestrates these skills to solve composite, long-horizon tasks.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -132363,7 +132369,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "c281e190866d4335e24eb8c2cf8da2c0733a272d",
   "tldr_en": "DreamX is introduced, which repurposes a pretrained video diffusion model as a universal latent action learner, and enables policy learning in a compact latent action space, reducing the computational cost of video-diffusion-based policies.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -140049,7 +140055,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "358f3ef2ca5393c7a9308c78c6da3476d7c7004d",
   "tldr_en": "ToFTouch, a multimodal tactile sensor combining three multizone time-of-flight sensors with an optics-based pressure sensing array, is introduced and its utility on three distinct tasks is demonstrated: pre-grasp adjustment, item extraction from clutter, and item insertion into tight spaces.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -141994,7 +142000,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "517475e421bcdb45e87599007b35115a30050fcc",
   "tldr_en": "ReContact is proposed, which reconstructs and retargets human-object interactions through an object-centric contact plan, which specifies contact phases, contact pairs, anchors, pressing directions, and sticking or sliding modes.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -146506,7 +146512,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "a2536dd0ed66ff8a357a09ab5cadb87f723ada00",
   "tldr_en": "Route-Guided CBF-QP Repair is proposed, a post-hoc repair module that uses the short-horizon action chunk predicted by the VLA to detect blocked nominal trajectories and generate entry-exit-rejoin guidance around obstacles.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -147146,7 +147152,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "b2626800b91d890fc5b28e8a6ef69f4bc40c0bf3",
   "tldr_en": "Uni-robot-agent is introduced, a unified harness for competitive open-weight robot use that supports further training and links effective robot use to four general capabilities, suggesting that future RUA training should develop them jointly.",
-  "citations": 26,
+  "citations": 28,
   "influential_citations": 6,
   "venue": ""
  },
