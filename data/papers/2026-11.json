@@ -409,7 +409,7 @@
   "pdf_url": "https://arxiv.org/pdf/2612.00510v1",
   "s2_id": "6e20a8101560f121b4785667d932b7d7a0db4145",
   "tldr_en": "A precision-aware framework, termed TIERFLOW (Twin-Informed Execution-aware Reinforcement learning with Frozen-grid Low-bit Online Weight delivery), to keep the policy that every tier executes close to the learner, which stabilizes online learning and reduces delivery time and traffic.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -1743,7 +1743,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2611.41879",
   "pdf_url": "https://arxiv.org/pdf/2611.41879v1",
-  "hf_upvotes": 33,
+  "hf_upvotes": 34,
   "hf_comments": 2,
   "hf_summary_en": "A survey categorizes visual agents by depth of experience-driven change—within-task adaptation, self-evolution, and recursive self-improvement—and reviews methods, benchmarks, and evaluation protocols across visual understanding, generation, computer use, and embodied interaction.",
   "github_repo": "https://github.com/heshuting555/Awesome-Visual-Agent",
@@ -2088,7 +2088,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/vlm-as-policy/RoMA",
-  "github_stars": 80,
+  "github_stars": 89,
   "project_page": "https://vlm-as-policy.github.io/RoMA/"
  },
  "2611.41794": {
@@ -4947,7 +4947,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 114,
+  "hf_upvotes": 116,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -7451,7 +7451,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "ed5c93658feb1e8fce60a0876c2f6fb78ad7054d",
   "tldr_en": "This work proposes RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling, a framework that coordinates perception, planning, motion, and recovery under a shared wall-clock budget that improves completion over sequential execution across all three benchmarks within reasonable time budgets.",
-  "citations": 0,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -7775,7 +7775,7 @@
   },
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "1b878ba4992c120ea39c15c868fe233929ba3884",
-  "tldr_en": "This work asks where symmetry breaks for a grasp-carry-insert policy trained in simulation for a real cell, at a vertical hole and with a load on its hand, and plans experiments to predict, before retraining, what redesigned policies lose at a tilt, and test the drops and the fine-tuning gain on a real arm.",
+  "tldr_en": "This work asks where this symmetry breaks for a grasp-carry-insert policy trained in simulation for a real cell, at a vertical hole and with a load on its hand, and adjusts the corrections to predict, before retraining, what redesigned policies lose at a tilt.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -8261,7 +8261,7 @@
   "hf_comments": 3,
   "hf_summary_en": "An LLM-driven agent framework improves its assembly skill through nested runtime and self-improvement loops, using a new benchmark of articulated objects, to raise kinematic assembly fitness on held-out categories without human edits.",
   "github_repo": "https://github.com/AlayaLab/AgentAssemble",
-  "github_stars": 14,
+  "github_stars": 15,
   "project_page": "https://alaya-lab.github.io/AgentAssemble/"
  },
  "2611.40796": {
@@ -9127,14 +9127,14 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "36279265f2a3a247a6555290751e32d63b886be2",
   "tldr_en": "Embodied Photography, which delegates this decision-making processto AI, is introduced, which delegates this decision-making processtoAI anagentobservesego-centricRGBviews andExecutescontinuous6-DoFactions in3Dspacetoseek stronger compositions.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 26,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/SHAILAB-IPEC/EZCAM",
-  "github_stars": 118,
+  "github_stars": 123,
   "project_page": "https://openfly.art/"
  },
  "2611.40697": {
@@ -14857,7 +14857,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "3a34b989f404a7c5c80d84a678fd5a9972caa34a",
   "tldr_en": "FoLaSim, the first form-law twin simulator, making physical law controllable across visible forms and measurable from predicted motion, is presented, making physical law controllable across visible forms and measurable from predicted motion.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -15135,7 +15135,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "7a22098f9060bc6e003d3a73020743708e7a5a09",
   "tldr_en": "NablaPO, a first-order policy optimization framework built on three pillars: per-sample gradient clipping relative to the batch median, multi-step action-target regression that forms an automatic action-space trust region, and ultrafast exact adjoints in NablaEngine, the authors' GPU physics engine that computes exact MuJoCo contact adjoints 8-12x faster and forward dynamics 5x faster than MuJoCo Warp on current GPUs.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -15648,7 +15648,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2611.39434",
   "pdf_url": "https://arxiv.org/pdf/2611.39434v1",
-  "hf_upvotes": 13,
+  "hf_upvotes": 14,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/Celveen/SE-JEPA",
@@ -15827,7 +15827,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2611.39431",
   "pdf_url": "https://arxiv.org/pdf/2611.39431v1",
-  "hf_upvotes": 12,
+  "hf_upvotes": 13,
   "hf_comments": 2,
   "hf_summary_en": "A taxonomy and open research platform organize coding agents in robotics into actor, infrastructure, and evolver roles, highlighting design trade-offs and future directions for agentic robotics.",
   "github_repo": "https://github.com/RoboAgentLab/awesome-agentic-robotics",
@@ -16254,7 +16254,7 @@
   },
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "c089dad3a0e675b2ae94a3258482fe32eb5429aa",
-  "tldr_en": "",
+  "tldr_en": "This work presents neural differential flatness (NDF), which represents a learned inverse map as a differentiable neural decoder from a flat-output jet to planning-relevant states and inputs and bound reconstructed dynamics errors and establish constraint preservation and convergence toward exact-map plans.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -17402,14 +17402,14 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "ab60c7d5e985216d555fb5b5e0b1ee10b6fdbee4",
   "tldr_en": "This work introduces Contrastive Direction Steering (CDS), an unsupervised method that learns reusable steering directions in the flow matching space from existing training data, without labels or weight updates, and achieves 3.7 to 7.8 times the base-policy success rate on held-out LIBERO tasks.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 0,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/berkegokmen1/contrastive-direction-steering",
-  "github_stars": 6,
+  "github_stars": 7,
   "project_page": "https://berkegokmen1.github.io/contrastive-direction-steering/"
  },
  "2611.39243": {
@@ -19135,7 +19135,7 @@
   },
   "fetched_at": "2026-11-30T09:49:55+00:00",
   "s2_id": "24c321b25ff96ab334a6d6c5d73b3783a46f3671",
-  "tldr_en": "A post-training recipe for end-to-end driving models that mixes on-policy distillation of a student policy from a privileged RL teacher (Pisco) with human demonstrations (Sour), which reduces undesired behaviors that the student would otherwise inherit from the teacher's limited observation space and reward function.",
+  "tldr_en": "This work proposes Pisco Sour, a post-training recipe for end-to-end driving models that mixes on-policy distillation of a student policy from a privileged RL teacher (Pisco) with human demonstrations (Sour), which reduces undesired behaviors that the student would otherwise inherit from the teacher's limited observation space and reward function.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -19633,10 +19633,10 @@
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 0,
-  "hf_comments": 1,
+  "hf_comments": 2,
   "hf_summary_en": "Metric-VLA closes the loop between 3D object pose and action by converting metric instructions into a goal pose, tracking object motion, and feeding current and residual pose to an action expert, achieving large gains on simulated and real robot benchmarks.",
   "github_repo": "https://github.com/colin-de/Metric-VLA",
-  "github_stars": 3,
+  "github_stars": 4,
   "project_page": "https://colin-de.github.io/Metric-VLA/"
  },
  "2611.37799": {
@@ -20446,7 +20446,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/rally-robot/rally",
-  "github_stars": 7,
+  "github_stars": 8,
   "project_page": "https://rally-robot.github.io/"
  },
  "2611.37674": {
@@ -22714,7 +22714,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 5,
+  "hf_upvotes": 6,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -23619,7 +23619,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/google-research/x-as-policies",
-  "github_stars": 101,
+  "github_stars": 106,
   "project_page": "https://google-research.github.io/x-as-policies/"
  },
  "2611.34764": {
@@ -29731,7 +29731,7 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "101d69005567f6b6c32fc14c7179b6a879b4e7cf",
   "tldr_en": "FailPoint-X, a benchmark for offline VLA post-training with human takeovers, is introduced and behavior cloning of recoveries, value-based offline learning on recoveries and failed rollouts, and continued training on existing demonstrations are compared.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -31995,7 +31995,7 @@
   },
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "f3a66b9b33a6173d7bc81d88aedb1d81c3874640",
-  "tldr_en": "PyRUA-Dex is a framework that enables coding agents to develop dexterous manipulation through programmatic policy, without the need of demonstrations, and learns to play piano, write calligraphy, and other tasks efficiently.",
+  "tldr_en": "PyRUA-Dex is a framework that enables coding agents to develop dexterous manipulation through programmatic policy, without the need of demonstrations, and suggests that PyRUA-Dex is an effective framework for developing dexterous manipulation policies with coding agents in the absence of high quality dexterous manipulation demonstrations.",
   "citations": 2,
   "influential_citations": 1,
   "venue": "",
@@ -32213,7 +32213,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "18e9fa8fe6c22abbb27276f5c59e63b71ef031b9",
   "tldr_en": "A mobile manipulation benchmark is introduced, evaluating vision-language-action models performing physical pick and place in diverse 3D scenes with realistic layouts, and using part annotations to also score where each object is grasped.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -33382,7 +33382,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "386595471aabf1fed6beb10935bc14013c229332",
   "tldr_en": "Across benchmarks featuring severe occlusions and frequent out-of-sight intervals, MemHand achieves state-of-the-art accuracy and generalizes well to unseen domains, benefiting from the synergy of both memories.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -34603,7 +34603,7 @@
   },
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "1d6da367c61ee4c64ac8c6bdd673e559b27801ae",
-  "tldr_en": "DiffGR00T is proposed, an end-to-end differentiable training framework that couples GR00T N1.7 with SONIC, a pretrained whole-body behavior foundation model, allowing multi-step body-execution losses to backpropagate through the frozen whole-body controller and the flow-matching sampler directly into the VLA action head.",
+  "tldr_en": "DiffGR00T, an end-to-end differentiable training framework that couples GR00T N1.7 with SONIC, a pretrained whole-body behavior foundation model, is proposed, demonstrating that execution-aware gradients effectively align high-level motion generation with closed-loop whole-body dynamics.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -35665,7 +35665,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "266ea68889f019d6f0ed370bc1c2df9b8392964c",
   "tldr_en": "ContinualDrive is presented, a deployment-anchored benchmark for post-deployment continual learning of driving planners and makes four measurement axes explicit (evaluation loop, reference checkpoint, temporal aggregation and stream protocol), and anchors a three-valued release verdict to the deployed checkpoint.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -36404,7 +36404,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "80d656d8f72727c16368530cb6e65ecb8f39fe84",
   "tldr_en": "ObsBridge, a flow-based trajectory forecasting framework with observation-grounded historical bridging, is proposed, which introduces an agent-wise curriculum that gradually replaces clean teacher histories with complete estimated histories before context encoding and designs a residual geometry adapter to fuse the encoded motion with original observation evidence.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -36664,7 +36664,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "0d55d8b089650c924746c4a6ec445d3ee4a5780f",
   "tldr_en": "CriticJEPA is introduced, which learns goal-conditioned flow proposals from reward-free trajectories and uses frozen rollouts to select among them at every hierarchy level, and increases success at a fraction of the planning compute.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -37851,8 +37851,8 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "c0419f7b45eb0783fba34cb72e7409ef7b1700f8",
   "tldr_en": "Pathway-Separated Guidance (PSG) is introduced, which amplifies grounding and suppresses the shortcut without training or external target locations, and raises the target-reaching rate and task success on LIBERO-PRO Object under Position perturbations.",
-  "citations": 0,
-  "influential_citations": 0,
+  "citations": 1,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.32186": {
@@ -40690,7 +40690,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "e214854d8e63c00005545096e36216c8b047231a",
   "tldr_en": "Weight-space programming (WSP), in which a language-model agent directly reads and writes a neural network's parameters, is applied to a large, pre-trained vision-language-action policy to improve success on recurring failures, including for a policy that was already fine-tuned on its task.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -42183,7 +42183,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "58ea1ad4568f6ef51140a810de19800584b3ac9b",
   "tldr_en": "Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot as a team of persistent agents, and a real-world rollout dataset containing observations, generated programs, actions, and feedback to support research on how coding agents reason and act in the physical world.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 70,
@@ -42933,7 +42933,7 @@
   "hf_comments": 2,
   "hf_summary_en": "Real2Worlds2Real is a self-improving agentic framework that constructs scalable simulation worlds and develops robot policies to improve real-world manipulation transfer.",
   "github_repo": "https://github.com/real2worlds2real/real2worlds2real",
-  "github_stars": 305,
+  "github_stars": 312,
   "project_page": "https://real2worlds2real.github.io"
  },
  "2611.31341": {
@@ -46423,7 +46423,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "80e97912e9cccec692e3a63de3d12fca4960f032",
   "tldr_en": "ROSE-Drive is introduced, a model-agnostic framework that jointly orchestrates driving execution and computation that combines model and skill outputs across control channels, and uses execution feedback to select controllers, reuse valid motion references, and schedule model inference.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -48278,7 +48278,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "10b33577e06e7035dc01d3b3a129ce7042ef3a99",
   "tldr_en": "Recurrent Memory Reasoning is introduced, an explicit reasoning step that connects memory to action inside a vision-language-action model (VLA) with no external reasoning model, doubling RoboMME success over an otherwise identical model without recurrence.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -49978,7 +49978,7 @@
    "model": "gemini-3.5-flash-lite",
    "tldr_source": "s2"
   },
-  "hf_upvotes": 28,
+  "hf_upvotes": 29,
   "hf_comments": 3,
   "hf_summary_en": "SuperNav-1.5 uses an agent-built spatial memory and agent-guided relocalization to enable efficient multi-session robot navigation to successive object goals.",
   "github_repo": "",
@@ -52008,7 +52008,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "56144e345b02800dda3a704aceb6945f1de02cbf",
   "tldr_en": "MAWAM is presented, a multi-agent world action model that jointly predicts the future observations of multiple embodiments and decodes each agent's actions from them for collaborative manipulation and develops MA-Task Harness, a coding-agent pipeline where mutually constraining generators and evaluators co-evolve customizable simulation-data and evaluation packages.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -54800,7 +54800,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "e0c6cce3831c9392f539943f48d640fc22527983",
   "tldr_en": "This work introduces Neural Action Tokenizer (NAT), a causal tokenizer whose decoder lets actions be executed as their tokens are generated, and finds that robot data may not be necessary to learn an effective action space: a NAT trained only on human hand motion performs close to tokenizers trained on robot data.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -55077,7 +55077,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "259ede39f84db6a6e0e0f6f1974c6d6d98e8305c",
   "tldr_en": "This work proposes Counterfactual Action Steering (CAS), a training-free, model-agnostic inference-time method that identifies interfering non-target tasks, queries the same policy with corresponding counterfactual instructions, and uses target--counterfactual action differences to steer execution away from interfering trajectory priors.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -55986,7 +55986,7 @@
   "fetched_at": "2026-11-23T08:58:46+00:00",
   "s2_id": "d5befb7e89e4cff7ec58c24c31b7b2d06d47d2a5",
   "tldr_en": "StereoVLM, the first geometry-aware binocular VLM for metric 3D spatial reasoning, is introduced and intervention results indicate that the model's performance on Stereo3D-Bench benefits from valid cross-view geometry and cannot be explained solely by additional visual tokens or semantic priors.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -58156,7 +58156,7 @@
   "fetched_at": "2026-11-23T08:58:46+00:00",
   "s2_id": "25534edb7359d62b5a5f53284110a73b3fdb9bb0",
   "tldr_en": "A prior-instruction competition mechanism is proposed, which explains NF and IF behavior as arising from the dominance of prior and instruction signals, respectively, and is reinterpreted through this mechanism, showing that it acts as a form of instruction signal enhancement.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -67503,7 +67503,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "481103297fd5f31a079d9e571d71ce3c1e4af78d",
   "tldr_en": "RoboMorpher, a morphology-conditioned action tokenizer that jointly reconstructs joint angles and link poses to associate control coordinates with their kinematic effects, and EmbodiBench, a ten-task benchmark with 30 generated URDFs per task, supporting morphology-aware geometric supervision for joint-action representation learning.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -67706,7 +67706,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "5d61c45c14456aeb9689ec80aeae5152931387b1",
   "tldr_en": "It is proved that world models trained on factual transitions cannot answer the counterfactual question \"what would have happened under a different action, subject to the same disturbance\" on their own, whatever their data or capacity.",
-  "citations": 8,
+  "citations": 9,
   "influential_citations": 2,
   "venue": ""
  },
@@ -67847,7 +67847,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "aec1531693f9942ce97e32b65ba40173573710d0",
   "tldr_en": "This work introduces HandWorldBench, a unified benchmark that systematically evaluates hand-centric world models across human hands, simulated dexterous hands, and real dexterous hands along six dimensions: visual quality, hand fidelity, appearance consistency, instruction following, physical consistency, and temporal coherence.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -71200,7 +71200,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "84bfcba2c5e9099ef931ad91789b85021e750ff4",
   "tldr_en": "For now, robustness to rewording should be judged in closed loop, with actions executed, intervening on both sides of the connector, scoring choice and completion separately.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -71686,7 +71686,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "97e78b64c807b8f3ac1dc24a604a65f5366d4f6b",
   "tldr_en": "This work reformulates world modeling for manipulation as control-centric future prediction in latent space, and presents LaST1.0, a unified latent World-Action Model that achieves state-of-the-art success rates and generalizes to novel scenarios.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -72850,7 +72850,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "7a171158494e739842c86ddc4b42ba4f88cfdf07",
   "tldr_en": "RePlan-VLA is introduced, a VLA-agnostic framework that translates a VLA's short-horizon capabilities into reliable long-horizon execution and preserves the underlying VLA policy entirely.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -75913,7 +75913,7 @@
   "tldr_en": "Magflow, a fully differentiable, GPU-parallel simulator for 6D magnetic levitation, is introduced and used to train the first neural controller for an industrial-grade 6D magnetic levitation system that is learned purely from simulated physics.",
   "citations": 1,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "IEEE Robotics and Automation Letters"
  },
  "2611.23021": {
   "id": "2611.23021",
@@ -76983,7 +76983,7 @@
   "fetched_at": "2026-11-18T08:30:44+00:00",
   "s2_id": "b30927f6a761adf540cb522e1452b14af5575da8",
   "tldr_en": "This is the first systematic study of these phenomena in purely pixel-space generative models free of text tokens, and sharing one canvas allows the same model to reason across modalities, a capability that text-only language models lack.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -77788,7 +77788,7 @@
   "fetched_at": "2026-11-18T08:30:44+00:00",
   "s2_id": "caddd3e785c2e77ce98e9e558756565b605f32ab",
   "tldr_en": "The aim is to accelerate autoregressive vision-language-action models (VLAs), which generate robot actions one token at a time, by building upon three design choices: rollouts collected with calibrated action noise, feature alignment, and continuation reuse, which keeps the predictions the VLA has already computed along rejected drafts as candidates for the next verification step, instead of discarding them.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 8,
@@ -81434,7 +81434,7 @@
   "fetched_at": "2026-11-18T08:30:44+00:00",
   "s2_id": "58cee47e8939ce9c35916c1a785c3ad9d2bfb8f2",
   "tldr_en": "Weight-space programming is applied to automatic tractor guidance, where a 253-parameter neural network steers along paths of lines and arcs and must be adapted when the machine changes, such as a slower steering actuator.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": ""
  },
@@ -81824,7 +81824,7 @@
   "pdf_url": "https://arxiv.org/pdf/2611.21885v2",
   "s2_id": "2d6353979388163ef8aa7a5d6966df8790c54d3f",
   "tldr_en": "Self-rewriting is a necessary step toward recursive self-improvement: a model that, like a human, does not separate training from inference could keep upgrading itself for life, with no larger model, no harness or prompt engineering, and no pre- or post-training.",
-  "citations": 8,
+  "citations": 9,
   "influential_citations": 3,
   "venue": "",
   "llm": {
@@ -87101,7 +87101,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "7b3154da5e8f0a779424b6ffae2deddd8155b27b",
   "tldr_en": "",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 1,
   "venue": ""
  },
@@ -88493,7 +88493,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "77baad3439fc4ee572c13782243ca33dfb5337c3",
   "tldr_en": "",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -89315,7 +89315,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "7238f5cd87bf3db8a74d2a3dab8c917a7a3f3ec0",
   "tldr_en": "This work builds FlipTest, a three-level hierarchy of increasingly strict tests over 1,680 initial frames from 10 simulated and 15 real-world tasks, and urges the community to rethink world modeling as pure video prediction.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -89947,7 +89947,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "a5895aba47a7d3311cb1eddb892259ef14dbc119",
   "tldr_en": "",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -91594,7 +91594,7 @@
   "fetched_at": "2026-11-16T07:57:30+00:00",
   "s2_id": "70d0feae86b84027c2975e73ed66b38854f5a424",
   "tldr_en": "It is shown that an open-weight 27B reasoning model can be trained to use real robots natively through reinforcement learning, entirely in simulation and without demonstrations, and finds that the skills acquired in simulation generalize well beyond the training tasks.",
-  "citations": 14,
+  "citations": 16,
   "influential_citations": 1,
   "venue": ""
  },
@@ -91658,7 +91658,7 @@
   "fetched_at": "2026-11-16T07:57:30+00:00",
   "s2_id": "33fbc81c35c4db2aa5dad137cff1de2406971abb",
   "tldr_en": "",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "The international journal of robotics research"
  },
@@ -91957,9 +91957,9 @@
   "abs_url": "https://arxiv.org/abs/2611.18484",
   "pdf_url": "https://arxiv.org/pdf/2611.18484v1",
   "badges": {
-   "venue": "",
-   "venue_status": "",
-   "venue_evidence": "",
+   "venue": "Annual Review of Control Robotics and Au 2027",
+   "venue_status": "accepted",
+   "venue_evidence": "semantic_scholar",
    "code_url": "",
    "project_url": "",
    "real_robot": "unknown"
@@ -91969,7 +91969,7 @@
   "tldr_en": "This paper proposes agentic robotics as a future direction for supervised systems embedded in the care ecosystem, connecting AI agents and robots with clinicians, caregivers, and patients through auditable workflows that can be interrupted and remain subject to human oversight and explicit AI governance.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "Annual Review of Control Robotics and Autonomous Systems"
  },
  "2611.18422": {
   "id": "2611.18422",
@@ -92814,7 +92814,7 @@
   "fetched_at": "2026-11-16T07:57:30+00:00",
   "s2_id": "2a02f90c8985046b0cdb4ade173197769bf0020e",
   "tldr_en": "This work introduces ESI (Embodied Self-Improvement), an automated flywheel that uses environmental interaction to align reasoning and action and outperforms the published reference results of all hybrid embodied agents.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -94411,7 +94411,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "2a878d625579e85e4e2f96d46e5f9294bbcac75a",
   "tldr_en": "This work investigates human guidance as a source of priors for feasible actions and simulation as an auxiliary environment for exploring and testing candidate policies to highlight CaP's potential to turn experience into reliable, reusable physical skills.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": ""
  },
@@ -100234,7 +100234,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "fb55fd9bf102f999ecd77c3cb7a0d5a5342567ec",
   "tldr_en": "PolyMorphWBC is presented, a hierarchical controller that takes an EE trajectory as the sole task-level motion command and generates coordinated arm--base motions across four families of 6-DoF mounted arms, with extended-reach trajectories beyond the initial fixed-base reach.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -100490,7 +100490,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "ace580144c1b64135ec729eb4fa9825334916da5",
   "tldr_en": "Pretrained video world models are compared and chosen as components for robot learning largely by future-prediction scores, and persistence alone recovers the encoder ordering expected from pretraining, a sign that the probe tracks real signal.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -101963,7 +101963,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "d08faa0e2b83968ae2e795d8416a66a40378e909",
   "tldr_en": "This work finds thatArena-style rankings of language models are highly vulnerable to several manipulation strategies that unscrupulous providers could use to boost a model's rank: strategic voting, strategic prompting, strategic prompting, and strategic nomination.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -102767,7 +102767,7 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "3fe4eeadd29e66c1978c09a94c00a593888c9fc4",
   "tldr_en": "MetaWAM is proposed, which folds all robot signals into a single unified meta-frame, yielding a decodable interface aligned with the pretrained VDM prior without any added module or architectural change.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -104001,8 +104001,8 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-11-11T07:43:32+00:00",
-  "s2_id": "7b359b85142f8263ec987fa2a330bbe9fd4bae11",
-  "tldr_en": "TransGHOST, a causal reference-guided reconstruction pipeline whose non-generative safe mode operates in real time, is presented and evaluated on a new veterinary clinical corpus of canine cataract surgery with pixel-level instrument and anatomy labels.",
+  "s2_id": "b2cc723e2ab19494940801a7e1f308f37e42804d",
+  "tldr_en": "Observation-grounded reconstruction with pixel-level provenance and explicit abstention operates within surgical latency in robot-assisted microsurgery.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -104501,8 +104501,8 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "bf55b74319efeb555b7b5d5eb5b80e05805e0b9c",
   "tldr_en": "This work presents the 2nd-place solution to the 2026 BEHAVIOR Challenge, which evaluates mobile manipulation across 100 household tasks, built on a powerful world action model, Cosmos 3, and improves Cosmos 3 by using richer visual history, task-progress conditioning, and task-group and skill-specific LoRA adapters.",
-  "citations": 0,
-  "influential_citations": 0,
+  "citations": 1,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.13810": {
@@ -109571,7 +109571,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "25d59bfdb8795e06f73275fd533bac0fcc974fee",
   "tldr_en": "This work introduces VLA Multi-teacher On-Policy Distillation (VLA-MOPD), a protocol for consolidating flow-matching VLA specialists and describes how an optional reference-policy term supports retention on other tasks.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -110130,7 +110130,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "7099fd08d4d448fc5b222655675dbf8ea6579072",
   "tldr_en": "The Embodied First Exam is introduced, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 31,
@@ -110290,8 +110290,8 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "0ea482590f1b3f3755bbdf249495af5cf706e781",
   "tldr_en": "The evidence that zeroth-order methods can outperform simulator gradients in the regimes where those mechanisms act is reviewed, and the evidence that zeroth-order methods can outperform simulator gradients in the regimes where those mechanisms act is reviewed.",
-  "citations": 1,
-  "influential_citations": 0,
+  "citations": 2,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.12149": {
@@ -111912,7 +111912,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "1b21e0344dafde28f3a78b36885636838f123864",
   "tldr_en": "Results suggest that weight edits work best when a known-good input already exists to distil, and because reruns with unchanged weights flip about a third of paired outcomes, evaluations should pair seeds, rerun the unedited policy, and confirm gains on held-out seeds.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -114802,7 +114802,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "15fd386defb1a7dd0d05489587ab6e6450890b9e",
   "tldr_en": "ArmedAgent is introduced, the first systematic benchmark to evaluate both risks for coding agents performing zero-shot robot control and robustness, malicious use, and indirect injection across 36 tasks in 5 scenarios, evaluated in simulation and validated on a physical robot arm.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -118153,7 +118153,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "70fc98b8239106f76513f4d2002e9678d3e70224",
   "tldr_en": "This work systematically analyze agentic manipulation policies (AMPs), in which a generalist AI model commands the manipulator directly, adapting its actions as the task unfolds, providing a promising foundation for robot manipulation.",
-  "citations": 11,
+  "citations": 12,
   "influential_citations": 1,
   "venue": ""
  },
@@ -118744,7 +118744,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "4536ff11b19231b39753b377aafc31575fb9650f",
   "tldr_en": "On long-context serving workloads, FOSCAR increases peak aggregate throughput by up to 170% and 341% over 2-bit and 16-bit baselines, respectively, and integrates FOSCAR into SGLang to benchmark serving efficiency.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 1,
   "venue": ""
  },
@@ -119032,7 +119032,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "2c7f3c33259c5b453ce4e54338594d3ece5f9974",
   "tldr_en": "ODEAction is a chunk-free action generation paradigm that replaces action chunk prediction with Continuous Action Evolution, and is implemented as a modular action head that can be integrated with different vision-language backbones.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -119701,7 +119701,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "4aaa8b0a7f2b3fec4f44cc04471b3a233383793c",
   "tldr_en": "A language model can repair a robot policy's lexical instruction grounding by editing just 65 token-embedding rows, and evidence supports precise lexical repair, not general acquisition of missing robot capabilities.",
-  "citations": 14,
+  "citations": 15,
   "influential_citations": 1,
   "venue": ""
  },
@@ -120778,8 +120778,8 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "96a082560318804d362df51604130ab2ac9f603a",
   "tldr_en": "This work introduces A2-MEAS, an embodied multi-agent framework built around code as a scaling interface that combines corrective language, spatial evidence, execution history, and action proposals to support efficient embodied learning.",
-  "citations": 1,
-  "influential_citations": 0,
+  "citations": 2,
+  "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 54,
   "hf_comments": 4,
@@ -121005,8 +121005,8 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "0087267ec97a4c9599089519f3cd5cfceaa82bd6",
   "tldr_en": "VFlash, a method for fast, accurate visual planning through Flash Primitive Decoding, which trains on annotated primitives and directly accepts structurally valid predictions without target-token agreement, and consistently reduces prediction errors relative to autoregressive decoding.",
-  "citations": 4,
-  "influential_citations": 0,
+  "citations": 5,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.08425": {
@@ -121431,8 +121431,8 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "065455236da35905fc0bd70190d0e88e25a67c9e",
   "tldr_en": "This work presents SLA, a Spatial-Language-Action Model that scales implicit spatial alignment to continual pre-training and maintains it during downstream post-training and curate and unify heterogeneous robot datasets to support spatial learning across diverse embodiments, tasks, and scenes.",
-  "citations": 4,
-  "influential_citations": 0,
+  "citations": 5,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.08372": {
@@ -121911,7 +121911,7 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "0253728c09dade4926ad92b337e630b24ba82338",
   "tldr_en": "This work conducts controlled experiments with a self-improving agent with and without Criteria Exposure (CE), and finds that with CE the agent quickly produces code with a higher success rate under the given criteria, but this advantage disappears when the criteria are changed slightly without departing from the original instructions.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 21,
@@ -122126,7 +122126,7 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "6f0f401747f9d884d23e3944c581aff542dbe286",
   "tldr_en": "Interactive Visual Gym is introduced, a framework for closed-loop evaluation and training of visual interaction models through joint simulation of executable task environments and human users, and shows that the environments provide useful learning signals.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 14,
@@ -127748,7 +127748,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "620e949366c872a661216b247ed7069eff8298e3",
   "tldr_en": "Open-HumanWAM is introduced, the first fully open recipe for scaling egocentric pretraining to 50,000 hours, anchored by Open-HumanWAM-50K---a curated egocentric video corpus densely annotated with hand motion and natural language, to support reproducible scaling research in embodied AI.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 36,
@@ -133403,7 +133403,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "997e39354687024b604a0dce6271ca2ec76bf437",
   "tldr_en": "Across RoboLab-120 and RoboLab-Long, asynchronous orchestration reduces planning expenditure while yielding lower success than blocking execution, exposing a trade-off between planning resources and task completion.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -138855,7 +138855,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/MINT-SJTU/RoboScope-Kit",
-  "github_stars": 109,
+  "github_stars": 110,
   "project_page": "https://mint-sjtu.github.io/RoboScope-Kit/"
  },
  "2611.03825": {
@@ -139390,7 +139390,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 2,
+  "hf_upvotes": 3,
   "hf_comments": 2,
   "hf_summary_en": "Monofact rate in training data is identified as a key factor governing scientific discovery capacity in large language models.",
   "github_repo": "https://github.com/ardauzunoglu/tracing-discovery-capacity-of-llms",
@@ -139656,7 +139656,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "1edc43748c46a0ec18d9d9d5df14818929100c8a",
   "tldr_en": "WISE is introduced, a pre-execution selector that scores each sampled rollout on action validity and temporal regularity, inverse-dynamics consistency between the proposed action and the imagined motion, and instruction-conditioned task progress, and executes the highest-scoring candidate while keeping the WAM frozen.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -142999,7 +142999,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "15bee9ce363a6984e6891864c20e041d705d2e69",
   "tldr_en": "REPAIR, a value-guided distillation framework that combines offline initialization with on-policy refinement with on-policy refinement, is introduced, and achieves 100% success on all six tasks, with lower mean end-effector jerk than specialist-assisted execution on every task.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -146437,8 +146437,8 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "c518a8e336d736de1cfa06384eccaf35715f820c",
   "tldr_en": "ODE policy is evaluated as a visuomotor policy, as the action head of vision-language-action and world action models, and as the actor of model-based RL against 14 baselines on unimanual, bimanual, dexterous, locomotion, and loco-manipulation tasks.",
-  "citations": 6,
-  "influential_citations": 0,
+  "citations": 9,
+  "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 1,
   "hf_comments": 3,
@@ -147152,7 +147152,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "b2626800b91d890fc5b28e8a6ef69f4bc40c0bf3",
   "tldr_en": "Uni-robot-agent is introduced, a unified harness for competitive open-weight robot use that supports further training and links effective robot use to four general capabilities, suggesting that future RUA training should develop them jointly.",
-  "citations": 28,
+  "citations": 30,
   "influential_citations": 6,
   "venue": ""
  },
@@ -147413,7 +147413,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "a0e1da8bbdcca6395ab9e12c3a98ac17155b3d29",
   "tldr_en": "The measurements expose the workload-dependent shift between action deadlines and brain KV residency, and establish practical principles for capacity planning and admission in sustained agentic robot fleets.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
