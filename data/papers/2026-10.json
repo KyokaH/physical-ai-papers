@@ -2718,7 +2718,7 @@
   "tldr_en": "Sensorium, an open-source Python library for recording, processing, annotating, and curating multimodal surgical data from configurable robot and sensor streams using the Robot Operating System (ROS) and ROS2 middleware is presented.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2610.41936": {
   "id": "2610.41936",
@@ -46959,7 +46959,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29568v1",
   "s2_id": "6a2deaacd36ac7fffb2a3957ca2267f02c8c4a0d",
   "tldr_en": "A novel approach for contact estimation that determines the number of active contacts, their locations, and the associated force vectors using a generative model into the PF framework, which achieves the lowest dissimilarity from the target distribution.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "IEEE Transactions on robotics",
   "badges": {

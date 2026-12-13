@@ -2088,7 +2088,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/vlm-as-policy/RoMA",
-  "github_stars": 104,
+  "github_stars": 125,
   "project_page": "https://vlm-as-policy.github.io/RoMA/"
  },
  "2611.41794": {
@@ -2252,7 +2252,7 @@
   "hf_comments": 1,
   "hf_summary_en": "Terrain-grounded imagination enables faster reinforcement learning for legged locomotion by learning only robot responses to pre-generated terrain and computing rewards, terminations, and perception from differentiable terrain queries.",
   "github_repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-  "github_stars": 358,
+  "github_stars": 359,
   "project_page": "",
   "llm": {
    "title_ja": "地形基盤イマジネーション：世界モデルを通じた知覚的脚式ロコモーション訓練のレシピ",
@@ -9134,7 +9134,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/SHAILAB-IPEC/EZCAM",
-  "github_stars": 126,
+  "github_stars": 132,
   "project_page": "https://openfly.art/"
  },
  "2611.40697": {
@@ -10901,9 +10901,9 @@
    "tldr_source": "ai"
   },
   "badges": {
-   "venue": "",
-   "venue_status": "",
-   "venue_evidence": "",
+   "venue": "International Conference on Control, Aut 2026",
+   "venue_status": "accepted",
+   "venue_evidence": "semantic_scholar",
    "code_url": "",
    "project_url": "",
    "real_robot": "yes"
@@ -10913,7 +10913,7 @@
   "tldr_en": "ELite++ is presented, an efficient extension of ELite that combines automatic window-based registration, aligned-session dynamic object removal, and compact Voxel Ratio Map integration and shows improved dynamic object removal over existing DOR methods, preserved multi-session alignment quality, and runtime reduced to 11% of the original pipeline.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "International Conference on Control, Automation and Systems"
  },
  "2611.40348": {
   "id": "2611.40348",
@@ -19636,7 +19636,7 @@
   "hf_comments": 2,
   "hf_summary_en": "Metric-VLA closes the loop between 3D object pose and action by converting metric instructions into a goal pose, tracking object motion, and feeding current and residual pose to an action expert, achieving large gains on simulated and real robot benchmarks.",
   "github_repo": "https://github.com/colin-de/Metric-VLA",
-  "github_stars": 4,
+  "github_stars": 5,
   "project_page": "https://colin-de.github.io/Metric-VLA/"
  },
  "2611.37799": {
@@ -23612,14 +23612,14 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "b91e333fa258c1a889234322f31492b10b7d0a0a",
   "tldr_en": "Seven controlled studies show effective harnesses must adapt to both VLM and VLA/WAM capabilities, and the findings specify what structure the VLM's policy code needs, where VLA manipulation needs help from tools and policy code, and when to involve the VLM at test time.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 11,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/google-research/x-as-policies",
-  "github_stars": 109,
+  "github_stars": 111,
   "project_page": "https://google-research.github.io/x-as-policies/"
  },
  "2611.34764": {
@@ -25194,8 +25194,8 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "c4e67ee4e3ba97b2343a8096503cd540ba22ac30",
   "tldr_en": "Graph Anchors, a training-free planner for frozen latent world models, builds a sparse graph once over the model's own training frames and aims each planning step at a node a few moves ahead along the shortest path to the goal, keeping paths on recorded transitions wherever contact matters.",
-  "citations": 0,
-  "influential_citations": 0,
+  "citations": 1,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.34490": {
@@ -29731,7 +29731,7 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "101d69005567f6b6c32fc14c7179b6a879b4e7cf",
   "tldr_en": "FailPoint-X, a benchmark for offline VLA post-training with human takeovers, is introduced and behavior cloning of recoveries, value-based offline learning on recoveries and failed rollouts, and continued training on existing demonstrations are compared.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 0,
   "venue": ""
  },
@@ -30260,7 +30260,7 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-11-26T09:29:33+00:00",
-  "s2_id": "cab2e6372e4bb0bdee88390a4cc7bee27243a8f2",
+  "s2_id": "9f10b4c1b46c2857bd5b78d0d668698144b52e8a",
   "tldr_en": "The proposed WAM model preserves recent visual observations in dense short-term memory while consolidating entries evicted from this window into fixed-size associative long-term memory through gated delta updates, and offers a promising approach to efficient memory-augmented world-action modeling.",
   "citations": 0,
   "influential_citations": 0,
@@ -31996,7 +31996,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "f3a66b9b33a6173d7bc81d88aedb1d81c3874640",
   "tldr_en": "PyRUA-Dex is a framework that enables coding agents to develop dexterous manipulation through programmatic policy, without the need of demonstrations, and suggests that PyRUA-Dex is an effective framework for developing dexterous manipulation policies with coding agents in the absence of high quality dexterous manipulation demonstrations.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 44,
@@ -35665,7 +35665,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "266ea68889f019d6f0ed370bc1c2df9b8392964c",
   "tldr_en": "ContinualDrive is presented, a deployment-anchored benchmark for post-deployment continual learning of driving planners and makes four measurement axes explicit (evaluation loop, reference checkpoint, temporal aggregation and stream protocol), and anchors a three-valued release verdict to the deployed checkpoint.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -102421,9 +102421,9 @@
    "tldr_source": "ai"
   },
   "badges": {
-   "venue": "",
-   "venue_status": "",
-   "venue_evidence": "",
+   "venue": "Proceedings of the 4th International Wor 2026",
+   "venue_status": "accepted",
+   "venue_evidence": "semantic_scholar",
    "code_url": "",
    "project_url": "",
    "real_robot": "no"
@@ -102433,7 +102433,7 @@
   "tldr_en": "A decoupled predict-then-explain pipeline is proposed as a submission to the ACM Multimedia 2026 Explainable Deepfake Detection Challenge, with methods trained and evaluated on the XPlainVerse benchmark.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "Proceedings of the 4th International Workshop on Multimodal, Generative and Responsible Affective Computing"
  },
  "2611.14432": {
   "id": "2611.14432",
@@ -130487,9 +130487,9 @@
   "abs_url": "https://arxiv.org/abs/2611.06028",
   "pdf_url": "https://arxiv.org/pdf/2611.06028v1",
   "badges": {
-   "venue": "",
-   "venue_status": "",
-   "venue_evidence": "",
+   "venue": "International Conference on Control, Aut",
+   "venue_status": "accepted",
+   "venue_evidence": "semantic_scholar",
    "code_url": "",
    "project_url": "",
    "real_robot": "yes"
@@ -130499,7 +130499,7 @@
   "tldr_en": "",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "International Conference on Control, Automation and Systems",
   "llm": {
    "title_ja": "プラント拘束条件下における頑健なビジョン安定化のためのスライディングモード制御の有効性",
    "tldr_ja": "ビジョンベースの安定化における境界層スライディングモード制御（SMC）の適用条件をプラント拘束（Plant-Binding）の観点から検証し、有効性を示した。",
@@ -130742,9 +130742,9 @@
   "abs_url": "https://arxiv.org/abs/2611.05938",
   "pdf_url": "https://arxiv.org/pdf/2611.05938v1",
   "badges": {
-   "venue": "",
-   "venue_status": "",
-   "venue_evidence": "",
+   "venue": "International Conference on Control, Aut 2026",
+   "venue_status": "accepted",
+   "venue_evidence": "semantic_scholar",
    "code_url": "",
    "project_url": "",
    "real_robot": "yes"
@@ -130754,7 +130754,7 @@
   "tldr_en": "A lightweight reflection-aware front-end for feature-based stereo VIO that improves trajectory accuracy in reflection-dominant environments while maintaining accurate ground-height estimates and recovering from actual ground-height changes.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "International Conference on Control, Automation and Systems",
   "llm": {
    "title_ja": "カルマンフィルタを用いた地面高さ推定による反射にロバストなステレオ視覚慣性オドメトリ",
    "tldr_ja": "反射の多い屋内環境におけるステレオ視覚慣性オドメトリ（VIO）の軌跡精度を向上させるため、リアルタイムの地面高さ推定とカルマンフィルタに基づく軽量な反射認識型フロントエンドを提案した。",
@@ -139394,7 +139394,7 @@
   "hf_comments": 2,
   "hf_summary_en": "Monofact rate in training data is identified as a key factor governing scientific discovery capacity in large language models.",
   "github_repo": "https://github.com/ardauzunoglu/tracing-discovery-capacity-of-llms",
-  "github_stars": 5,
+  "github_stars": 6,
   "project_page": ""
  },
  "2611.03595": {

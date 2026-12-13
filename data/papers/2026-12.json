@@ -26,11 +26,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.17346",
   "pdf_url": "https://arxiv.org/pdf/2612.17346v1",
-  "hf_upvotes": 36,
-  "hf_comments": 2,
+  "hf_upvotes": 38,
+  "hf_comments": 3,
   "hf_summary_en": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
   "github_repo": "https://github.com/Hongyang-Du/code_as_pixels",
-  "github_stars": 229,
+  "github_stars": 258,
   "project_page": "https://hongyang-du.github.io/code_as_pixels/",
   "llm": {
    "title_ja": "Code as Pixels：画像拡散モデルを高度化する言語モデルプログラム",
@@ -912,7 +912,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.17172",
   "pdf_url": "https://arxiv.org/pdf/2612.17172v1",
-  "hf_upvotes": 51,
+  "hf_upvotes": 93,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "",
@@ -1133,11 +1133,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.17132",
   "pdf_url": "https://arxiv.org/pdf/2612.17132v1",
-  "hf_upvotes": 20,
-  "hf_comments": 2,
+  "hf_upvotes": 22,
+  "hf_comments": 3,
   "hf_summary_en": "WM4VLA forecasts execution-time observations with a horizon-conditioned world model to align asynchronous VLA inference and robot execution, enabling real-time control with lower latency.",
   "github_repo": "https://github.com/ky-ji/WM4VLA",
-  "github_stars": 17,
+  "github_stars": 19,
   "project_page": "https://wm4vla.github.io/",
   "llm": {
    "title_ja": "世界モデルの先読み機能を持つリアルタイムVLA",
@@ -2041,11 +2041,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.16918",
   "pdf_url": "https://arxiv.org/pdf/2612.16918v1",
-  "hf_upvotes": 36,
+  "hf_upvotes": 37,
   "hf_comments": 2,
   "hf_summary_en": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
   "github_repo": "https://github.com/Weiyu0726/MiDiVLA",
-  "github_stars": 26,
+  "github_stars": 28,
   "project_page": "https://weiyu0726.github.io/midivla/",
   "llm": {
    "title_ja": "MiDiVLA：マルチスケール分離型潜在アクションを用いたインターネット動画からのビジョン・言語・アクションモデルの事前学習",
@@ -7379,7 +7379,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.15683",
   "pdf_url": "https://arxiv.org/pdf/2612.15683v1",
-  "hf_upvotes": 8,
+  "hf_upvotes": 9,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -8403,7 +8403,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 0,
+  "hf_upvotes": 1,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/hanyangyu1021/Steer-S1",
@@ -11391,11 +11391,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.14607",
   "pdf_url": "https://arxiv.org/pdf/2612.14607v2",
-  "hf_upvotes": 10,
+  "hf_upvotes": 11,
   "hf_comments": 6,
   "hf_summary_en": "SpatialRT decouples physics from rendering to enable massive concurrent photorealistic embodied simulation, accelerating reinforcement learning, imitation, and world-action model training with zero-shot transfer to Unreal Engine.",
   "github_repo": "https://github.com/xkqin/SpatialRT",
-  "github_stars": 73,
+  "github_stars": 83,
   "project_page": "https://www.spatialrt.com/",
   "badges": {
    "venue": "",
@@ -13045,11 +13045,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 30,
+  "hf_upvotes": 32,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/kaname-madoka18/MobileRUA",
-  "github_stars": 41,
+  "github_stars": 44,
   "project_page": "https://kaname-madoka18.github.io/mobilerua-page/",
   "llm": {
    "title_ja": "MobileRUA: 家庭用モバイルマニピュレーションのためのエージェントフレームワーク",
@@ -15511,7 +15511,7 @@
   "hf_comments": 2,
   "hf_summary_en": "RobotDLSS uses one-step diffusion rendering with simulated images and a few real references to generate photorealistic, pixel-aligned video for robot learning and policy evaluation.",
   "github_repo": "https://github.com/allenai/RobotDLSS",
-  "github_stars": 46,
+  "github_stars": 49,
   "project_page": "https://allenai.github.io/RobotDLSS/",
   "badges": {
    "venue": "",
@@ -16576,7 +16576,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 2,
+  "hf_upvotes": 3,
   "hf_comments": 2,
   "hf_summary_en": "A method uses visual changes in individual robot body-part motion to detect action boundaries and guide a vision-language model in annotating subtasks, improving temporal annotation and supervision for high-level policies, vision-language-action models, and world models.",
   "github_repo": "https://github.com/hu-zijing/VAGA",
@@ -17031,14 +17031,43 @@
    "venue_evidence": "",
    "code_url": "",
    "project_url": "",
-   "real_robot": "unknown"
+   "real_robot": "yes"
   },
   "fetched_at": "2026-12-09T12:43:26+00:00",
   "s2_id": "279c4ab5d787b5f4fa793ce42b14a7e74592450d",
   "tldr_en": "",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "llm": {
+   "title_ja": "柔らかい静電人工筋肉における機能分担",
+   "tldr_ja": "電油圧パウチと静電クラッチを組み合わせることで、軟体アクチュエータにおいて荷重の保持・解放・力制御の機能を分離し、長いストロークと選択的な相互作用を両立できることを示した。",
+   "problem": "従来の軟体ロボットではアクチュエータ内で駆動と保持が結合し、ストロークや力制御が制限される課題がある。",
+   "method": "駆動用の電油圧パウチと、荷重を保持・ラチェット・解放する静電クラッチを組み合わせたアーキテクチャを提案する。",
+   "result": "腱駆動肘やクローラー等で動作を確認し、長ストロークと調整可能な力相互作用を同時に実現することに成功した。",
+   "limitation": "要旨に記載なし",
+   "tags": [
+    "hardware",
+    "manipulation",
+    "other"
+   ],
+   "keywords_ja": [
+    "軟体ロボット",
+    "人工筋肉",
+    "静電クラッチ",
+    "電油圧アクチュエータ",
+    "機能分担"
+   ],
+   "keywords_en": [
+    "soft robots",
+    "artificial muscles",
+    "electrostatic clutch",
+    "electrohydraulic pouches"
+   ],
+   "real_robot": "yes",
+   "model": "gemini-3.5-flash-lite",
+   "tldr_source": "ai"
+  }
  },
  "2612.13404": {
   "id": "2612.13404",
@@ -17083,14 +17112,43 @@
    "venue_evidence": "",
    "code_url": "",
    "project_url": "https://pbench-team.github.io/PrototypeBench/",
-   "real_robot": "unknown"
+   "real_robot": "yes"
   },
   "fetched_at": "2026-12-09T12:43:26+00:00",
   "s2_id": "b8fad79e74774e3b0ee25fb07e0d3fca82f4be37",
   "tldr_en": "",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "llm": {
+   "title_ja": "PrototypeBench：再現可能なシーン、自動シーン切り替え、プロセス理解を備えた実世界ロボット評価",
+   "tldr_ja": "モジュール式の3Dプリント治具や自動トレイ交換機構を備えたマニピュレーション評価プラットフォーム「PrototypeBench」を提案し、実世界のVLAポリシーとVLMによる動作評価のギャップを検証した。",
+   "problem": "VLAポリシーの信頼性の高い実世界ベンチマークには、標準化されたシーン、物理的遷移の再現性、検証済みの評価が必要だが不足している。",
+   "method": "モジュール式3Dプリント治具、自動シーン切り替え機構、ルールに基づくプロセス評価を統合したベンチマークを構築した。",
+   "result": "5つのVLAポリシーの実機評価を通じてタスク依存の性能差や制約違反を明らかにするとともに、シミュレーションとの相関やVLMによる動画評価の課題を示した。",
+   "limitation": "要旨に記載なし",
+   "tags": [
+    "vla",
+    "dataset",
+    "manipulation"
+   ],
+   "keywords_ja": [
+    "ベンチマーク",
+    "視覚言語行動モデル",
+    "実世界評価",
+    "マニピュレーション",
+    "ロボット評価"
+   ],
+   "keywords_en": [
+    "PrototypeBench",
+    "vision-language-action",
+    "robot evaluation",
+    "manipulation benchmarking"
+   ],
+   "real_robot": "yes",
+   "model": "gemini-3.5-flash-lite",
+   "tldr_source": "ai"
+  }
  },
  "2612.13398": {
   "id": "2612.13398",
@@ -17118,14 +17176,43 @@
    "venue_evidence": "",
    "code_url": "",
    "project_url": "",
-   "real_robot": "unknown"
+   "real_robot": "yes"
   },
   "fetched_at": "2026-12-09T12:43:26+00:00",
   "s2_id": "33370ef404b62e165e1a92974fc209dffdd65f56",
   "tldr_en": "A geometric optimization framework is formulated that models potential motion conflicts over motion primitives via an interference graph and embeds OD demand to prioritize high-load corridors and develops two complementary solvers that refine route geometry iteratively, targeting computational efficiency and solution quality, respectively.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "llm": {
+   "title_ja": "マルチロボットの運動干渉と変動するOD需要を考慮したロードマップネットワークの生涯幾何学的最適化",
+   "tldr_ja": "干渉グラフを用いて潜在的な運動競合をモデル化し、OD需要を組み込んで高負荷回廊を優先する幾何学的最適化フレームワークを提案し、産業用倉庫でのスループット向上を確認した。",
+   "problem": "既存のロードマップ設計は専門家のヒューリスティクスや接続性に依存しており、ロボット間の運動干渉や時間的・空間的に変動するOD需要を十分に考慮していない。",
+   "method": "運動プリミティブ上の干渉グラフで動的競合をモデル化し、ルート幾何学を反復的に洗練する2つの補完的なソルバーを開発した。",
+   "result": "産業用倉庫での配備により、運動干渉の大幅な削減とシステムスループットの大幅な向上が確認された。",
+   "limitation": "要旨に記載なし",
+   "tags": [
+    "navigation",
+    "planning",
+    "other"
+   ],
+   "keywords_ja": [
+    "マルチロボット",
+    "経路計画",
+    "ロードマップ最適化",
+    "交通流",
+    "倉庫自動化"
+   ],
+   "keywords_en": [
+    "multi-robot systems",
+    "roadmap networks",
+    "geometric optimization",
+    "motion interference"
+   ],
+   "real_robot": "yes",
+   "model": "gemini-3.5-flash-lite",
+   "tldr_source": "s2"
+  }
  },
  "2612.13380": {
   "id": "2612.13380",
@@ -24794,7 +24881,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 1,
+  "hf_upvotes": 0,
   "hf_comments": 1,
   "hf_summary_en": "",
   "github_repo": "https://github.com/shantanuj/tts-visgen",
@@ -24831,7 +24918,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/PolyU-VCLab/WorldGround3D",
-  "github_stars": 32,
+  "github_stars": 33,
   "project_page": "https://polyu-vclab.github.io/WorldGround3D-page/",
   "badges": {
    "venue": "",
@@ -26442,7 +26529,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/om-ai-lab/VLX-Decide",
-  "github_stars": 223,
+  "github_stars": 226,
   "project_page": "http://platform.om-ai.com"
  },
  "2612.11385": {
@@ -33640,7 +33727,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 1,
+  "hf_upvotes": 2,
   "hf_comments": 2,
   "hf_summary_en": "A vision-language reward model with coarse-to-fine visual grounding improves robot progress estimation and failure detection, supported by a new benchmark and training data, enhancing policy learning in simulation and on real robots.",
   "github_repo": "https://github.com/paulpacaud/roboprogress",
@@ -34858,7 +34945,7 @@
   "hf_comments": 3,
   "hf_summary_en": "A data curation pipeline and a general world action model pretrained on large-scale egocentric human demonstrations enable generalist dexterous robot control with improved real-time execution and generalization.",
   "github_repo": "https://github.com/zhaorw02/DexWAM",
-  "github_stars": 33,
+  "github_stars": 36,
   "project_page": "https://zhaorw02.github.io/DexWAM/",
   "llm": {
    "title_ja": "DexWAM：エゴセントリックな人間データからの汎用器用世界行動モデルの学習",
@@ -40248,7 +40335,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A simple feature-to-action regression method regresses action chunks directly from frozen pretrained visual features with an L1 loss, achieving competitive robot manipulation success and low latency without future imagination or iterative denoising.",
   "github_repo": "https://github.com/adobe-research/ASimpleWAM",
-  "github_stars": 43,
+  "github_stars": 44,
   "project_page": "https://haodong2000.github.io/FAR/"
  },
  "2612.07941": {
@@ -41338,7 +41425,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A compact task-conditioned vision-action policy with a pretrained ConvNeXt V2 Atto encoder, mixture-of-transformers fusion, flow-matching action chunks, and a proprioceptive prior surpasses a larger VLA baseline in simulated and real manipulation while meeting embedded latency constraints.",
   "github_repo": "https://github.com/aitu-tech/LiteVA",
-  "github_stars": 13,
+  "github_stars": 15,
   "project_page": ""
  },
  "2612.07733": {
@@ -43627,7 +43714,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 8,
+  "hf_upvotes": 9,
   "hf_comments": 4,
   "hf_summary_en": "A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost.",
   "github_repo": "https://github.com/phai-lab/ViewNext",
@@ -48327,7 +48414,7 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-05T08:59:38+00:00",
-  "hf_upvotes": 17,
+  "hf_upvotes": 18,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/robbyant-research/Agentic-SnowBall",
@@ -52381,7 +52468,7 @@
   "hf_comments": 3,
   "hf_summary_en": "Nostos preserves scene permanence in streaming video diffusion transformers by using view-aligned projective memory to retrieve and warp past views, with causal reliability cues and selective denoising conditioning.",
   "github_repo": "https://github.com/BinCVER/nostos",
-  "github_stars": 64,
+  "github_stars": 111,
   "project_page": "https://bincver.github.io/nostos",
   "llm": {
    "title_ja": "Nostos: インタラクティブな世界生成における場所の永続性に向けて",
@@ -53176,7 +53263,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/MirroS-Lab/EmbodiVerse",
-  "github_stars": 248,
+  "github_stars": 257,
   "project_page": "https://embodiverse.github.io",
   "llm": {
    "title_ja": "EmbodiVerse: オープンワールドの身体性とタスクシナリオを対象とした汎用物理知能のベンチマーク",
@@ -58300,7 +58387,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/NVlabs/USDCraft",
-  "github_stars": 318,
+  "github_stars": 331,
   "project_page": "https://nvlabs.github.io/USDCraft/v2/"
  },
  "2612.03394": {
@@ -58711,7 +58798,7 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-04T01:58:12+00:00",
-  "hf_upvotes": 34,
+  "hf_upvotes": 35,
   "hf_comments": 3,
   "hf_summary_en": "Pretrained vision-language models can actively explore to gather missing visual evidence, select actions, and decide when to answer, achieving near oracle-view accuracy without additional active perception training.",
   "github_repo": "https://github.com/Leesangoh/rethinking-active-perception-code",
@@ -61859,7 +61946,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/allenai/dr-tulu2",
-  "github_stars": 109,
+  "github_stars": 111,
   "project_page": "https://allenai.org/blog/dr-tulu2"
  },
  "2612.02816": {
@@ -63025,7 +63112,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/molinx-ai/Neso",
-  "github_stars": 150,
+  "github_stars": 152,
   "project_page": "https://molinx.com/research/neso/",
   "llm": {
    "title_ja": "Neso：強化学習によるLLMへのロボット利用能力の効率的な解放",
@@ -71792,7 +71879,7 @@
   "hf_comments": 2,
   "hf_summary_en": "Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and a nested mixture-of-transformers architecture to improve cross-embodiment physical task performance and agentic control.",
   "github_repo": "https://github.com/kairos-agi/kairos32",
-  "github_stars": 62,
+  "github_stars": 64,
   "project_page": "https://kairos-agi.github.io/kairos32_website/"
  },
  "2612.00972": {
@@ -72071,7 +72158,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/RoboSimReady/code",
-  "github_stars": 4,
+  "github_stars": 5,
   "project_page": "https://robosimready.github.io"
  },
  "2612.00948": {
