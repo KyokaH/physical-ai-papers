@@ -2088,7 +2088,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/vlm-as-policy/RoMA",
-  "github_stars": 125,
+  "github_stars": 151,
   "project_page": "https://vlm-as-policy.github.io/RoMA/"
  },
  "2611.41794": {
@@ -2252,7 +2252,7 @@
   "hf_comments": 1,
   "hf_summary_en": "Terrain-grounded imagination enables faster reinforcement learning for legged locomotion by learning only robot responses to pre-generated terrain and computing rewards, terminations, and perception from differentiable terrain queries.",
   "github_repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-  "github_stars": 359,
+  "github_stars": 363,
   "project_page": "",
   "llm": {
    "title_ja": "地形基盤イマジネーション：世界モデルを通じた知覚的脚式ロコモーション訓練のレシピ",
@@ -2372,7 +2372,7 @@
   "hf_comments": 2,
   "hf_summary_en": "WorldOlympiad 2.0 combines a self-evolving evaluation harness with Continuous Action Evaluation to assess embodied world models across simulators and embodiments, revealing that visual ratings can obscure trajectory errors.",
   "github_repo": "https://github.com/alibaba-damo-academy/WorldOlympiad",
-  "github_stars": 70,
+  "github_stars": 71,
   "project_page": "https://alibaba-damo-academy.github.io/WorldOlympiad/#v2"
  },
  "2611.41730": {
@@ -3982,8 +3982,8 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-01T17:21:28+00:00",
-  "s2_id": "6fd58608c3fc5e83268e35dc1933533c68953f08",
-  "tldr_en": "A one-sided directional kinetic-energy limit that isolates the approach component through a dynamically consistent decomposition of the robot's kinetic energy is introduced using a control barrier function in a quadratic program that computes the smallest admissible correction to the nominal joint torques.",
+  "s2_id": "d9ef7b9eba2164bd02e63144c844caa6c77de412",
+  "tldr_en": "A unilateral directional kinetic-energy limit that isolates the approach component through a dynamically consistent energy decomposition is introduced that admits a wider range of robot velocities while preserving the prescribed limit on approach energy.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -4947,7 +4947,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 116,
+  "hf_upvotes": 117,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -8467,8 +8467,8 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-01T17:21:28+00:00",
-  "s2_id": "a066220b7f0172a73efb93b95d255761185c94ff",
-  "tldr_en": "RoboVerify is introduced, a model-agnostic, training-free self-verification framework that samples several candidate actions per decision and lets the same model verify them and choose one, suggesting that, on some tasks, cheaper models can replace frontier models in robot control at much lower cost.",
+  "s2_id": "1ce5635c006bff18102d7dbb90f3dfd516d41101",
+  "tldr_en": "RoboVerify is introduced, a model-agnostic, training-free self-verification harness that samples several candidate actions per decision and lets the same model verify them and choose one, suggesting that, on some tasks, cheaper models can replace frontier models in robot control at much lower cost.",
   "citations": 0,
   "influential_citations": 0,
   "venue": ""
@@ -9134,7 +9134,7 @@
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/SHAILAB-IPEC/EZCAM",
-  "github_stars": 132,
+  "github_stars": 142,
   "project_page": "https://openfly.art/"
  },
  "2611.40697": {
@@ -12061,8 +12061,8 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "3e4bd220291bd454c3ce32e76986773de6f754ef",
   "tldr_en": "Video models can leverage in-context examples to beat zero-shot performance across a wide variety of spatiotemporal prompt formats and reveal a deep parallel between frontier language and video models: the ability to infer patterns from in-context examples.",
-  "citations": 0,
-  "influential_citations": 0,
+  "citations": 1,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.40112": {
@@ -17886,7 +17886,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "702b740f140bb452682c96e9f457da8d3a1f75e6",
   "tldr_en": "This work presents ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from one human video demonstration and one prompt, and is the first agentic whole-body intelligence system to achieve this without task-specific robot demonstrations, VLA or WAM training, or task-specific simulation training.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -23615,11 +23615,11 @@
   "citations": 5,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 11,
+  "hf_upvotes": 12,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "https://github.com/google-research/x-as-policies",
-  "github_stars": 111,
+  "github_stars": 117,
   "project_page": "https://google-research.github.io/x-as-policies/"
  },
  "2611.34764": {
@@ -24172,7 +24172,7 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "edec6c7284ee844e468aab931ef3c140e906b05c",
   "tldr_en": "DemoFoundry is an automated framework that couples coding agents with generative rendering to synthesize photorealistic and physically grounded robot demonstrations that outperform raw-simulation training and approach the performance of training on an equal number of real demonstrations.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -25795,7 +25795,7 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "3087cad16cd09a2e636fb0ee7d0db70ff53b8205",
   "tldr_en": "Dianjing is introduced, a minimal recipe that preserves and unlocks the capabilities of strong video priors through unified physical action conditioning, training concentrated at the high noise levels where motion and layout, and thus the consequences of actions, are decided, and native history conditioning.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -37094,7 +37094,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "847b71076198629df141061f0200e500b8d34c78",
   "tldr_en": "This work proposes EgoLoAF, the first paradigm to derive all training data for humanoid loco-manipulation directly from egocentric demonstrations without wearable motion trackers, and uses explicit hand-object interaction cues to guide action generation.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -39228,7 +39228,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "ebfa25811695895d658086a18c70218879386bbf",
   "tldr_en": "An algorithm for learning to generate adaptive human intervention requests during human-robot teaming is proposed and demonstrates that the learned policy improves exploration efficiency, reduces unnecessary alerts, and enhances novice user support without compromising expert performance in real-time human-robot teaming missions.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "IEEE Robotics and Automation Letters"
  },
@@ -42706,7 +42706,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "b4003b1d8579a26490801b80e291ed06333b2915",
   "tldr_en": "This work introduces the self-upgrading embodied agent, to the knowledge the first that learns from its own experience by upgrading its own weights on the job, between its tasks, with no training, no gradient, no reward model, no second model, no test-time scaling and no harness or prompt engineering.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": ""
  },
@@ -42933,7 +42933,7 @@
   "hf_comments": 2,
   "hf_summary_en": "Real2Worlds2Real is a self-improving agentic framework that constructs scalable simulation worlds and develops robot policies to improve real-world manipulation transfer.",
   "github_repo": "https://github.com/real2worlds2real/real2worlds2real",
-  "github_stars": 318,
+  "github_stars": 326,
   "project_page": "https://real2worlds2real.github.io"
  },
  "2611.31341": {
@@ -43597,7 +43597,7 @@
   "fetched_at": "2026-11-24T10:53:22+00:00",
   "s2_id": "47d3a0fcd69b7aac416b0cd44e403778ba0e0a85",
   "tldr_en": "This work introduces RoboUniverse-10K, 10,807 interactive, resettable, and verifiable physics environments built from real-world videos via an automated Real2Sim and quality assurance pipeline, and open-source the RL-ready environments and model to lay the foundation for large-scale reinforcement learning in Agentic Robotics.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 1,
   "venue": ""
  },
@@ -60214,7 +60214,7 @@
   "fetched_at": "2026-11-20T08:30:25+00:00",
   "s2_id": "fd4cfb5bc5135ee55a68066ecf7a9beaaff2cf4d",
   "tldr_en": "RoC (Reasoning on Call), an efficient framework that coordinates a low-level policy and a high-level reasoning agent through an online task-state monitor, supports efficient agent intervention and coordinated recovery across execution and planning for long-horizon robot manipulation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -64654,7 +64654,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 4,
+  "hf_upvotes": 3,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -66748,7 +66748,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "22136aeb8370c645931844b40e12e0455da43f30",
   "tldr_en": "Phoenix Encoder enriches DINOv3's general visual semantics through dual-teacher distillation of geometric and spatiotemporal semantic knowledge and compresses Phoenix Encoder features into generative latents while preserving scene information and spatial layout, and demonstrates strong robustness to perturbations.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 1,
   "venue": ""
  },
@@ -72783,7 +72783,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/ghadinehme/RoboBuilder",
-  "github_stars": 12,
+  "github_stars": 13,
   "project_page": "https://ghadinehme.com/robobuilder.github.io/"
  },
  "2611.23843": {
@@ -81434,7 +81434,7 @@
   "fetched_at": "2026-11-18T08:30:44+00:00",
   "s2_id": "58cee47e8939ce9c35916c1a785c3ad9d2bfb8f2",
   "tldr_en": "Weight-space programming is applied to automatic tractor guidance, where a 253-parameter neural network steers along paths of lines and arcs and must be adapted when the machine changes, such as a slower steering actuator.",
-  "citations": 5,
+  "citations": 6,
   "influential_citations": 0,
   "venue": ""
  },
@@ -86136,7 +86136,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "9217dfbeccec4d5a5b614197294e87757685d6c1",
   "tldr_en": "This work introduces Learning and Verifying Progress for VLN (LeaP-VLN), an agentic VLN system that couples progress-aware execution with independent progress verification through plan--execute--verify--recover cycles and proposes a two-stage progress-enhanced curriculum.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -91594,7 +91594,7 @@
   "fetched_at": "2026-11-16T07:57:30+00:00",
   "s2_id": "70d0feae86b84027c2975e73ed66b38854f5a424",
   "tldr_en": "It is shown that an open-weight 27B reasoning model can be trained to use real robots natively through reinforcement learning, entirely in simulation and without demonstrations, and finds that the skills acquired in simulation generalize well beyond the training tasks.",
-  "citations": 18,
+  "citations": 19,
   "influential_citations": 2,
   "venue": ""
  },
@@ -100756,7 +100756,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "0eb310b6bf528a9087897f6bff0a74896d80a3db",
   "tldr_en": "These results support task-specific simulation evaluation through joint assessment of task outcomes and physical-response consistency through joint assessment of task outcomes and physical-response consistency.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -105453,7 +105453,7 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "b15e5b75fe27ca05d110138fdef9a2e3bfe3aea0",
   "tldr_en": "FlashMotion is presented, a co-designed framework for high-quality long-horizon 3D motion generation under a strict inference budget, covering text-to-motion, music-to-dance, and speech-to-gesture tasks, and a lightweight non-autoregressive BiMamba architecture with condition-guided state selection and AdaIN-based condition fusion mechanism, enhancing cross-modal alignment and generalization to longer motion sequences.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -110037,7 +110037,7 @@
   "fetched_at": "2026-11-11T07:43:32+00:00",
   "s2_id": "f863e133cbfe9440850b06063364449acc97ea11",
   "tldr_en": "This work presents RoboACE (Robot Adversarial Co-Evolution), a framework that jointly evolves curriculum and execution harnesses around frozen foundation models that outperforms the evaluated controllers and agent systems across four LIBERO-family panels.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -110130,7 +110130,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "7099fd08d4d448fc5b222655675dbf8ea6579072",
   "tldr_en": "The Embodied First Exam is introduced, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control.",
-  "citations": 8,
+  "citations": 9,
   "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 31,
@@ -119701,7 +119701,7 @@
   "fetched_at": "2026-11-09T07:55:05+00:00",
   "s2_id": "4aaa8b0a7f2b3fec4f44cc04471b3a233383793c",
   "tldr_en": "A language model can repair a robot policy's lexical instruction grounding by editing just 65 token-embedding rows, and evidence supports precise lexical repair, not general acquisition of missing robot capabilities.",
-  "citations": 17,
+  "citations": 18,
   "influential_citations": 1,
   "venue": ""
  },
@@ -127139,7 +127139,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "a43381f1272aca47736d5328e528c5d944c9084e",
   "tldr_en": "cRoboV2-Fast is presented, a GPU-accelerated planner that reduces both planning latency and execution time for collision-free, payload-aware, torque-limited motions, and TimeOpt optimizes traversal speed along the fixed path under sampled velocity, acceleration, jerk, and torque constraints.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -132715,7 +132715,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "8fc7172dc514e7004fd14bca5029e231d0a18ae8",
   "tldr_en": "The DataFarm asks whether a coding agent can take over the teleoperator's job, and in the authors' DataFarm, the agent receives a data request and one calibration episode of the robot in the target scene and rebuilds the task in simulation: it writes the scene, an expert controller, and a success judge.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 27,
@@ -137245,7 +137245,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "79e35ecefd8156aba7d2271c6f62cbd80b2cac5f",
   "tldr_en": "DiMuRe (diagnosis-guided multilevel recovery), a framework for robot-use agents that uses phase-specific evidence and method preconditions to select program reuse or predefined recovery skills, including bounded vision-language-action (VLA) grasping, is presented.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -138855,7 +138855,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/MINT-SJTU/RoboScope-Kit",
-  "github_stars": 110,
+  "github_stars": 112,
   "project_page": "https://mint-sjtu.github.io/RoboScope-Kit/"
  },
  "2611.03825": {
@@ -146436,7 +146436,7 @@
   },
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "c518a8e336d736de1cfa06384eccaf35715f820c",
-  "tldr_en": "ODE policy is evaluated as a visuomotor policy, as the action head of vision-language-action and world action models, and as the actor of model-based RL against 14 baselines on unimanual, bimanual, dexterous, locomotion, and loco-manipulation tasks.",
+  "tldr_en": "The ordinary differential equation (ODE) policy, which learns how actions change over time rather than the actions themselves, is introduced, which offers a path toward efficient and scalable robot learning.",
   "citations": 9,
   "influential_citations": 1,
   "venue": "",
