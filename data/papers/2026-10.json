@@ -1666,7 +1666,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "bddb8ee086e19e98108d762603701b51e838e89c",
   "tldr_en": "Memory of Object States and Task Progress (MOST), a policy-internal memory framework that compresses multi-view observations into temporal tokens, is proposed, and RoboCasa-Long, a benchmark of multi-minute, multi-stage mobile manipulation tasks, is introduced, showing that effective long-horizon memory depends not only on how much experience is retained, but on whether it preserves decision-relevant progress and world-state changes.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -2118,7 +2118,7 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "b8b550b3f273feb365dd3b94f5d1564b068bd0d7",
   "tldr_en": "REA (Routed Embodied Agent) is proposed, a unified runtime where a deliberative System 2, an embodied router System 1 and reactive System 0 policies cooperate under a single golden rule - no running policy waits on the brain.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 18,
@@ -15122,7 +15122,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.37799v1",
   "s2_id": "0e3934b509d6042d4634356217a7beff89be2a7f",
   "tldr_en": "This work presents DexSuite, an all-in-one simulation framework for dexterous manipulation built on the Genesis simulator, and defines a benchmark of 16 task-embodiment pairs spanning diverse contact complexities and horizons, and releases a dataset of 4,700 successful episodes in simulation.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -19085,7 +19085,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.36791v1",
   "s2_id": "917758178c8c2b1443ddcb8e2c6f2a3f674ca0ba",
   "tldr_en": "RynnWorld-Latent is presented, a cross-embodiment video world model that uses the 3D-grounded latent actions introduced by RynnLAM as a shared conditioning interface that enables joint pretraining on human interaction videos, robot demonstrations, and simulation rollouts without requiring a common native action space.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "hf_upvotes": 10,
@@ -22501,7 +22501,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35817v2",
   "s2_id": "ce0da30900611260a674451830e545393221d53c",
   "tldr_en": "This work introduces Zero-real Agent Policy (ZAP), a recipe that teaches this missing motion skill, entirely in simulation on simple primitive tasks and from the model's own successes, with no frontier teacher or distillation and no real-world robot data.",
-  "citations": 7,
+  "citations": 8,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -22596,7 +22596,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.36013v1",
   "s2_id": "c6582b2ef34150f9230cfad9ec7bbc0ba598637b",
   "tldr_en": "OmniBrain-0 is introduced, a lightweight unified embodied agent that coordinates manipulation and navigation through a shared high-level decision model, integrating task understanding, planning, progress tracking, and feedback-driven recovery.",
-  "citations": 5,
+  "citations": 6,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -23286,7 +23286,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35636v1",
   "s2_id": "5124614af8a17d7aca0e6a7e05c259ea1c978f67",
   "tldr_en": "Optimistic Test-time adaptation of world models for planning benefits from an optimistic, task-aware term in addition to the prediction loss, which is inspired by reward-biased maximum likelihood from adaptive control.",
-  "citations": 7,
+  "citations": 8,
   "influential_citations": 2,
   "venue": "arXiv.org",
   "llm": {
@@ -23821,7 +23821,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35576v1",
   "s2_id": "0d6ae5df3cc1a2c1965dcf91d497f3c4d914af82",
   "tldr_en": "PIFR benchmark, a novel task for runtime task preemption and resumption in embodied navigation, and a lightweight candidate-ranking baseline to improve target re-grounding after interruption provide a systematic framework for studying interruption handling and task recovery in long-horizon embodied navigation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -54773,7 +54773,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27877v1",
   "s2_id": "ea76ed3cf43684084b8d29fa2b31b61c5d264de9",
   "tldr_en": "Gaze2HOI is proposed, a gaze-aware framework that formulates hand-object interaction forecasting as a hierarchical problem comprising intention inference, contact grounding, and coupled hand-object motion generation and achieves state-of-the-art performance in both intention inference and motion forecasting.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -54910,7 +54910,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27865v1",
   "s2_id": "1fd8bc769981856e8186d097687bcb7560102ffc",
   "tldr_en": "A multidimensional comparative evaluation on RoboColiseum across four tracks reveals complementary strengths across models and a persistent gap between task understanding and reliable physical execution.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -61141,7 +61141,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.26507v1",
   "s2_id": "f6b686ed73cfee48b37434753afcdfc231c44bd5",
   "tldr_en": "Constraint-preserving Temporal Recombination (CTR), a training-time data intervention that preserves recorded arm-local sensorimotor content while retiming the corresponding segments to realize admissible schedules that preserve task-required cross-arm constraints is introduced.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -65899,7 +65899,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.25287v2",
   "s2_id": "cb14056a74d2284fc27a97595aabde0473d43adf",
   "tldr_en": "It is found that current frontier models can directly control real robotic arms to perform a variety of manipulation tasks but are not yet precise or efficient enough to complete them within a practical action budget.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
