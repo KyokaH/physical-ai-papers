@@ -22463,7 +22463,35 @@
    "project_url": "https://internrobotics.github.io/EBench-Astra-Tech-Report/",
    "real_robot": "unknown"
   },
-  "fetched_at": "2026-11-01T06:22:14+00:00"
+  "fetched_at": "2026-11-01T06:22:14+00:00",
+  "llm": {
+   "title_ja": "EBenchによるフロンティア・エージェントのプロファイリング：直接制御からポリシー付きハーネスへ",
+   "tldr_ja": "フロンティアMLLMエージェントの能力境界を特徴付け、今後のエージェントハーネス設計を改善する方向性を提案した。",
+   "problem": "フロンティアMLLMのロボット制御能力や、事前学習済みVLA・WAMポリシーとの相互作用が十分に評価されていないこと。",
+   "method": "EBench上でGPT-6-Astraを用い、直接制御とポリシー付きハーネスの2つの設定でロボット制御性能を評価した。",
+   "result": "直接制御では短期タスクで優れた性能を示すが長期や高精度タスクで劣り、ポリシーとの組み合わせで成功率が向上しトークン費用が削減された。",
+   "limitation": "最適でないポリシー呼び出しや subgoal のない固定命令実行により、単体コンポーネントの性能上限を下回る。",
+   "tags": [
+    "vla",
+    "manipulation"
+   ],
+   "keywords_ja": [
+    "マルチモーダル大規模言語モデル",
+    "ロボット制御",
+    "タスク計画",
+    "実機実験",
+    "ベンチマーク"
+   ],
+   "keywords_en": [
+    "multimodal large language models",
+    "robot control",
+    "agent harness",
+    "manipulation"
+   ],
+   "real_robot": "unknown",
+   "model": "gemini-3.5-flash-lite",
+   "tldr_source": "s2"
+  }
  },
  "2610.35817": {
   "id": "2610.35817",
@@ -33638,7 +33666,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.32969v1",
   "s2_id": "57658da8a0736aa4e245f836516a96eb8233288e",
   "tldr_en": "",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -34319,7 +34347,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.32776v1",
   "s2_id": "86dbaddb8a071a7953ec6da23e9084d6386ee550",
   "tldr_en": "NimCritic, a predictive progress critic trained via Joint Video-Progress Learning, is introduced and action-aware quantification is proposed, a unified progress specification that decomposes long-horizon trajectories into object-level subtasks via a vision-language model and assigns weighted action credits to capture fine-grained execution dynamics.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -37441,7 +37469,7 @@
   "abs_url": "https://arxiv.org/abs/2610.31920",
   "pdf_url": "https://arxiv.org/pdf/2610.31920v1",
   "s2_id": "ff82d7a9492fa3aad8460bc9394c1f02e41d5fcd",
-  "tldr_en": "Ba-GP improves predictive accuracy and uncertainty calibration relative to noisy-input GP baselines, with an order-of-magnitude reduction in computational cost relative to full GP retraining.",
+  "tldr_en": "A simulation study and an indoor light-intensity mapping experiment show that Ba-GP improves predictive accuracy and uncertainty calibration relative to noisy-input GP baselines with an order-of-magnitude reduction in computational cost relative to full GP retraining.",
   "citations": 0,
   "influential_citations": 0,
   "venue": "IEEE Robotics and Automation Letters",
@@ -39663,7 +39691,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31474v1",
   "s2_id": "f13e5c551f97f733cb08ef60b4eddc4e0b95460c",
   "tldr_en": "SkeLAM is proposed, a skeleton-guided latent action model for controllable robot world modeling that decomposes latent actions into a kinematic component grounded by robot skeleton supervision and a residual component retaining complementary visual dynamics.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 2,
@@ -41151,7 +41179,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31080v1",
   "s2_id": "83527d22ac768f8a532ec3d7a0aa019e7a583d42",
   "tldr_en": "The open-source nninteractive-agent provides nnInteractive as tools over the Model Context Protocol (MCP), together with a skill that encodes how experienced users prompt it, together with a skill that encodes how experienced users prompt it.",
-  "citations": 8,
+  "citations": 9,
   "influential_citations": 4,
   "venue": "arXiv.org",
   "badges": {
@@ -42175,7 +42203,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30876v4",
   "s2_id": "86abab68501999a370084bb7da7f0778c27d7f62",
   "tldr_en": "LocoManiLab provides an integrated testbed spanning data collection and generation, policy training, evaluation, and physical deployment, and a humanoid motion generation model is fine-tuned for loco-manipulation to study the alignment of its outputs with task execution requirements and its integration into the data generation pipeline.",
-  "citations": 7,
+  "citations": 8,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -42518,7 +42546,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30814v1",
   "s2_id": "c42bcba7b4335689f2b68e5fa82f843cf945eff7",
   "tldr_en": "This work proposes the Downstream-Return Imagination Learning Loop (DRILL), a bilevel framework that updates the world model to maximize the policy's return after an inner GRPO update on imagined rollouts, and believes video world models for VLA reinforcement learning can be productively trained by the policy gradients they produce, not only by pixel-level prediction.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -43596,7 +43624,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30500v1",
   "s2_id": "cabd5fcdb8881fa1fe66e5ac0cd1b59fdd97ab53",
   "tldr_en": "PhysibleMDM is presented, a framework that promotes physical feasibility of MDM output by optimizing at inference time the diffusion noise without retraining the generative model, and introduces a set of surrogate feasibility constraints that can be evaluated without full trajectory simulation.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -47148,7 +47176,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29555v1",
   "s2_id": "b0400c7f92c7e250cfaae3ea0e9e65031714cd89",
   "tldr_en": "This work proposes Weighted Refusal Direction Optimization (WRDO), a procedure that constructs a composite refusal direction from a bank of per-prompt directions using learned aggregation weights and shows that weighted aggregation provides a more effective and flexible mechanism for manipulating refusal representations.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "Conference on Empirical Methods in Natural Language Processing",
   "badges": {
@@ -52002,8 +52030,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28480v1",
   "s2_id": "251172bb9753a85caaffee850f2c1281848f9606",
   "tldr_en": "SuperMimic removes compute as the bottleneck to scaling humanoid whole-body control, making it practical to measure motion-tracking scaling laws, and transfers to a physical Unitree G1 across diverse and acrobatic motions.",
-  "citations": 92,
-  "influential_citations": 32,
+  "citations": 95,
+  "influential_citations": 33,
   "venue": "arXiv.org",
   "badges": {
    "venue": "CoRL 2026",
