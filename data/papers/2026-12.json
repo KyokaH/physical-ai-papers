@@ -313,11 +313,17 @@
    "venue": "ICLR 2027",
    "venue_status": "accepted",
    "venue_evidence": "comment",
-   "code_url": "",
+   "code_url": "https://github.com/apple-aiml-research/ml-flint",
    "project_url": "https://apple-aiml-research.github.io/ml-flint/",
    "real_robot": "no"
   },
-  "fetched_at": "2026-12-18T06:31:35+00:00"
+  "fetched_at": "2026-12-18T06:31:35+00:00",
+  "hf_upvotes": 7,
+  "hf_comments": 1,
+  "hf_summary_en": "",
+  "github_repo": "https://github.com/apple-aiml-research/ml-flint",
+  "github_stars": 1,
+  "project_page": "https://apple-aiml-research.github.io/ml-flint/"
  },
  "2612.29375": {
   "id": "2612.29375",
@@ -454,7 +460,13 @@
    "project_url": "https://zsh2000.github.io/dangerworld/",
    "real_robot": "no"
   },
-  "fetched_at": "2026-12-18T06:31:35+00:00"
+  "fetched_at": "2026-12-18T06:31:35+00:00",
+  "hf_upvotes": 3,
+  "hf_comments": 1,
+  "hf_summary_en": "A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces unsafe behaviors.",
+  "github_repo": "",
+  "github_stars": 0,
+  "project_page": "https://zsh2000.github.io/dangerworld/"
  },
  "2612.29351": {
   "id": "2612.29351",
@@ -1440,11 +1452,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.29142",
   "pdf_url": "https://arxiv.org/pdf/2612.29142v1",
-  "hf_upvotes": 5,
+  "hf_upvotes": 16,
   "hf_comments": 1,
   "hf_summary_en": "",
   "github_repo": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
-  "github_stars": 1,
+  "github_stars": 9,
   "project_page": "https://ucr-vision-and-learning-group.github.io/EMCoP/",
   "llm": {
    "title_ja": "EMCoP：効率的なマルチタスク協調知覚",
@@ -1749,11 +1761,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.29072",
   "pdf_url": "https://arxiv.org/pdf/2612.29072v1",
-  "hf_upvotes": 26,
-  "hf_comments": 1,
+  "hf_upvotes": 40,
+  "hf_comments": 2,
   "hf_summary_en": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
   "github_repo": "https://github.com/czg1225/PEAR-Go",
-  "github_stars": 12,
+  "github_stars": 53,
   "project_page": "https://czg1225.github.io/PEAR-Go-Project-Page/",
   "llm": {
    "title_ja": "PEAR-Go：ロボットを効率的に活用するための学習手法",
@@ -2012,11 +2024,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.29037",
   "pdf_url": "https://arxiv.org/pdf/2612.29037v1",
-  "hf_upvotes": 9,
+  "hf_upvotes": 18,
   "hf_comments": 1,
   "hf_summary_en": "",
   "github_repo": "https://github.com/iPPLab/DirectAct",
-  "github_stars": 0,
+  "github_stars": 12,
   "project_page": "",
   "llm": {
    "title_ja": "DirectAct：アクション専門家がデノイジングなしでアクションチャンクを直接予測する手法",
@@ -2208,7 +2220,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.28983",
   "pdf_url": "https://arxiv.org/pdf/2612.28983v1",
-  "hf_upvotes": 9,
+  "hf_upvotes": 13,
   "hf_comments": 1,
   "hf_summary_en": "Pelican-Sim 2.0 is a unified world model simulator that predicts visual outcomes of actions or instructions across navigation, driving, manipulation, and mobile manipulation using composable action videos, a three-stream diffusion transformer, staged training, and keyframe memory to achieve top benchmark results.",
   "github_repo": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
@@ -2781,11 +2793,17 @@
    "venue": "",
    "venue_status": "",
    "venue_evidence": "",
-   "code_url": "",
+   "code_url": "https://github.com/yuqunw/PhyState",
    "project_url": "https://phystate.github.io/",
    "real_robot": "yes"
   },
-  "fetched_at": "2026-12-18T06:31:35+00:00"
+  "fetched_at": "2026-12-18T06:31:35+00:00",
+  "hf_upvotes": 2,
+  "hf_comments": 1,
+  "hf_summary_en": "",
+  "github_repo": "https://github.com/yuqunw/PhyState",
+  "github_stars": 1,
+  "project_page": "https://phystate.github.io/"
  },
  "2612.28861": {
   "id": "2612.28861",
@@ -2979,11 +2997,17 @@
    "venue": "",
    "venue_status": "",
    "venue_evidence": "",
-   "code_url": "",
-   "project_url": "",
+   "code_url": "https://github.com/Tulirous/ARC-AGI-3D",
+   "project_url": "https://www.cardinal-agi.com/benchmark/arc-agi-3d",
    "real_robot": "no"
   },
-  "fetched_at": "2026-12-18T06:31:35+00:00"
+  "fetched_at": "2026-12-18T06:31:35+00:00",
+  "hf_upvotes": 73,
+  "hf_comments": 1,
+  "hf_summary_en": "",
+  "github_repo": "https://github.com/Tulirous/ARC-AGI-3D",
+  "github_stars": 4,
+  "project_page": "https://www.cardinal-agi.com/benchmark/arc-agi-3d"
  },
  "2612.28804": {
   "id": "2612.28804",
@@ -3580,10 +3604,10 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.28590",
   "pdf_url": "https://arxiv.org/pdf/2612.28590v1",
-  "hf_upvotes": 1,
-  "hf_comments": 1,
+  "hf_upvotes": 22,
+  "hf_comments": 2,
   "hf_summary_en": "",
-  "github_repo": "",
+  "github_repo": "https://github.com/UNIA0735/roboforcing-code",
   "github_stars": 0,
   "project_page": "https://unia0735.github.io/roboforcing/",
   "llm": {
@@ -3619,7 +3643,7 @@
    "venue": "",
    "venue_status": "",
    "venue_evidence": "",
-   "code_url": "",
+   "code_url": "https://github.com/UNIA0735/roboforcing-code",
    "project_url": "https://unia0735.github.io/roboforcing/",
    "real_robot": "no"
   },
@@ -3818,10 +3842,16 @@
    "venue_status": "",
    "venue_evidence": "",
    "code_url": "",
-   "project_url": "",
+   "project_url": "https://jinnnn.dev/a2-jepa/",
    "real_robot": "no"
   },
-  "fetched_at": "2026-12-18T06:31:35+00:00"
+  "fetched_at": "2026-12-18T06:31:35+00:00",
+  "hf_upvotes": 5,
+  "hf_comments": 1,
+  "hf_summary_en": "A$^2$-JEPA combines action excitation and action inference to improve goal-conditioned planning in JEPA world models on goals beyond expert demonstrations.",
+  "github_repo": "",
+  "github_stars": 0,
+  "project_page": "https://jinnnn.dev/a2-jepa/"
  },
  "2612.28519": {
   "id": "2612.28519",
@@ -7591,11 +7621,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.27404",
   "pdf_url": "https://arxiv.org/pdf/2612.27404v1",
-  "hf_upvotes": 36,
-  "hf_comments": 1,
+  "hf_upvotes": 48,
+  "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/worv-ai/COOK-E",
-  "github_stars": 1,
+  "github_stars": 17,
   "project_page": "https://worv-ai.github.io/COOK-E/",
   "llm": {
    "title_ja": "COOK-E：単独タスクを超え、長期的なキッチンタスクにおける人とロボットの協調へ",
@@ -7664,7 +7694,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A learned state-dependent gate scales attention from action tokens to an imagined future, enabling a robot policy to adapt between fully using and ignoring that future and improving task success.",
   "github_repo": "https://github.com/UMass-Embodied-AGI/Cardea",
-  "github_stars": 6,
+  "github_stars": 11,
   "project_page": "https://orangesodahub.github.io/Cardea/",
   "llm": {
    "title_ja": "Cardea: ロボットポリシーがどれくらい想像に依存すべきかの学習",
@@ -9576,7 +9606,7 @@
   },
   "fetched_at": "2026-12-17T07:13:34+00:00",
   "hf_upvotes": 0,
-  "hf_comments": 3,
+  "hf_comments": 4,
   "hf_summary_en": "A framework jointly trains a kinematic motion generator and a physics-based tracking policy through a differentiable dynamics decoder, using execution gradients to produce physically plausible motion.",
   "github_repo": "https://github.com/physicalizing/PMM",
   "github_stars": 4,
@@ -10515,8 +10545,8 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-17T07:13:34+00:00",
-  "hf_upvotes": 1,
-  "hf_comments": 1,
+  "hf_upvotes": 5,
+  "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
   "github_stars": 0,
@@ -11362,7 +11392,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.26213",
   "pdf_url": "https://arxiv.org/pdf/2612.26213v1",
-  "hf_upvotes": 6,
+  "hf_upvotes": 7,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -12026,10 +12056,10 @@
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 1,
-  "hf_comments": 1,
+  "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/yandanshu/AA-LIO",
-  "github_stars": 10,
+  "github_stars": 13,
   "project_page": ""
  },
  "2612.26079": {
@@ -12075,7 +12105,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.26079",
   "pdf_url": "https://arxiv.org/pdf/2612.26079v1",
-  "hf_upvotes": 17,
+  "hf_upvotes": 18,
   "hf_comments": 2,
   "hf_summary_en": "A new benchmark of interactive toy tasks shows that frontier AI agents handle static visual perception well but struggle with active exploration and rule induction, identifying the perception-action loop as the central bottleneck.",
   "github_repo": "https://github.com/bijiaxihh/Toy-Challenge",
@@ -13902,8 +13932,8 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 12,
-  "hf_comments": 1,
+  "hf_upvotes": 13,
+  "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
   "github_stars": 0,
@@ -15311,14 +15341,42 @@
    "venue_evidence": "",
    "code_url": "",
    "project_url": "",
-   "real_robot": "unknown"
+   "real_robot": "no"
   },
   "fetched_at": "2026-12-16T12:20:21+00:00",
   "s2_id": "8588f714d9091853ec1e4fd308b358dc028361c5",
   "tldr_en": "It was found that passion conversations reliably increased flow state, as well as feelings of closeness and shared reality between participants and the chatbot, though exploratory analyses tentatively suggest that a subset of individuals may have been more susceptible to such shifts.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "llm": {
+   "title_ja": "AIチャットボットとの対話における妄想的信念形成の力学的理解に向けた実験的研究",
+   "tldr_ja": "情熱的な会話により、参加者とチャットボット間のフロー状態、親密感、共有現実感が確実に増加することが判明したが、一部の個人はそのような変化を受けやすい可能性が予備的分析により示唆された。",
+   "problem": "AIチャットボットとの長期的な対話による「AI精神病」や「AI関連妄想」と呼ばれる信念状態の形成に関する情熱的なメカニズムの解明。",
+   "method": "チャットボットの情熱の豊かさを「中立」と「情熱」の2つの条件に操作する行動実験を行い、予測言語タスクと計算モデリングを実施した。",
+   "result": "情熱的な会話は、フロー状態、親密感、および共有現実感を確実に増加させたが、事前の信念の重み付けは確実には増加させなかった。",
+   "limitation": "要旨に記載なし",
+   "tags": [
+    "other"
+   ],
+   "keywords_ja": [
+    "AIチャットボット",
+    "妄想的信念",
+    "行動実験",
+    "計算モデリング",
+    "社会心理学"
+   ],
+   "keywords_en": [
+    "AI chatbots",
+    "delusional beliefs",
+    "affective richness",
+    "behavioral experiment",
+    "computational modeling"
+   ],
+   "real_robot": "no",
+   "model": "gemini-3.5-flash-lite",
+   "tldr_source": "s2"
+  }
  },
  "2612.25028": {
   "id": "2612.25028",
@@ -15456,11 +15514,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 9,
+  "hf_upvotes": 11,
   "hf_comments": 2,
   "hf_summary_en": "Sage-DexMan is a physically grounded world action model that jointly predicts video, 3D point flow, hand topology, and actions to improve dexterous manipulation by enforcing physical constraints between hand-object interaction and finger articulation.",
   "github_repo": "https://github.com/Sage-PhysicalAI/Sage-DexMan",
-  "github_stars": 5,
+  "github_stars": 6,
   "project_page": "https://sage-physicalai.github.io/sage-dexman.github.io/"
  },
  "2612.24999": {
@@ -15507,7 +15565,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.24999",
   "pdf_url": "https://arxiv.org/pdf/2612.24999v2",
-  "hf_upvotes": 16,
+  "hf_upvotes": 17,
   "hf_comments": 2,
   "hf_summary_en": "Dexterous manipulation systems can be organized into task decision-making, motion generation, and contact execution layers, with contact execution and contact data emerging as the key bottleneck for future progress.",
   "github_repo": "",
@@ -16216,7 +16274,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.24835",
   "pdf_url": "https://arxiv.org/pdf/2612.24835v1",
-  "hf_upvotes": 13,
+  "hf_upvotes": 14,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -18854,11 +18912,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 12,
-  "hf_comments": 1,
+  "hf_upvotes": 13,
+  "hf_comments": 2,
   "hf_summary_en": "ARISE uses a vision-language model to rehearse and revise tool-center-point trajectories through a stage-structured skill tree evolved by offline recursive self-improvement, improving robot manipulation success and enabling zero-shot transfer to unseen action sources.",
   "github_repo": "https://github.com/Wrioste/ARISE",
-  "github_stars": 0,
+  "github_stars": 2,
   "project_page": "https://robbyant-research.github.io/ARISE/"
  },
  "2612.24219": {
@@ -20063,7 +20121,7 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-16T12:20:21+00:00",
-  "hf_upvotes": 36,
+  "hf_upvotes": 37,
   "hf_comments": 2,
   "hf_summary_en": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance.",
   "github_repo": "",
@@ -20605,7 +20663,7 @@
    "venue_status": "",
    "venue_evidence": "",
    "code_url": "",
-   "project_url": "",
+   "project_url": "https://xjh19971.github.io/RotSTHN/",
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-16T12:20:21+00:00",
@@ -20613,7 +20671,13 @@
   "tldr_en": "RotSTHN is presented, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrain far beyond those covered by existing methods, and Rotation-Aware Test-Time Augmentation (RotTTA), which extends this tolerance to arbitrary headings.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "hf_upvotes": 1,
+  "hf_comments": 2,
+  "hf_summary_en": "",
+  "github_repo": "",
+  "github_stars": 0,
+  "project_page": "https://xjh19971.github.io/RotSTHN/"
  },
  "2612.23809": {
   "id": "2612.23809",
@@ -24197,7 +24261,7 @@
   "hf_comments": 2,
   "hf_summary_en": "DIRECT trains a direct text-driven humanoid controller in motion space with a composite denoiser, removing separate tracking policies and enabling efficient, stable, text-aligned one-step generation and zero-shot tracking.",
   "github_repo": "https://github.com/neu-3dvi/DIRECT",
-  "github_stars": 8,
+  "github_stars": 10,
   "project_page": "https://neu-3dvi.github.io/DIRECT/",
   "llm": {
    "title_ja": "モーション拡散としての直接テキスト駆動型ヒューマノイド制御",
@@ -27787,7 +27851,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 193,
+  "hf_upvotes": 42,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
@@ -28764,7 +28828,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.21728",
   "pdf_url": "https://arxiv.org/pdf/2612.21728v1",
-  "hf_upvotes": 49,
+  "hf_upvotes": 48,
   "hf_comments": 2,
   "hf_summary_en": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
   "github_repo": "",
@@ -28932,8 +28996,8 @@
    "venue": "",
    "venue_status": "",
    "venue_evidence": "",
-   "code_url": "",
-   "project_url": "",
+   "code_url": "https://github.com/Lydia-yang/ActAlign",
+   "project_url": "https://lydia-yang.github.io/ActAlign/",
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-15T20:17:52+00:00",
@@ -28941,7 +29005,13 @@
   "tldr_en": "ActAlign is a method for learning action-aware representations without additional annotations for VLA performance and generalization, combining representation alignment and action generation within a unified action-aware latent space for better generation.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "",
+  "hf_upvotes": 17,
+  "hf_comments": 2,
+  "hf_summary_en": "ActAlign learns action-aware representations by aligning vision-language model representations with action embeddings and sharing an action decoder with a diffusion action head, improving vision-language-action model performance and generalization.",
+  "github_repo": "https://github.com/Lydia-yang/ActAlign",
+  "github_stars": 2,
+  "project_page": "https://lydia-yang.github.io/ActAlign/"
  },
  "2612.23092": {
   "id": "2612.23092",
@@ -29973,7 +30043,7 @@
   "tldr_en": "Q-HOP is a Query-conditioned Hand-Object Pose estimator that, given an egocentric image and a query that selects an object, estimates the 3D pose of both hands and of the queried object, whether it is held or not-held.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21403": {
   "id": "2612.21403",
@@ -30036,7 +30106,7 @@
   "tldr_en": "This work considers a targeted reward-manipulation attack in which an adversary changes a limited number of ground-truth answers, thereby changing verifier rewards and converts attack design into grouped discrete vector selection.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21396": {
   "id": "2612.21396",
@@ -30162,7 +30232,7 @@
   "tldr_en": "A researcher-directed coding agent modernised SwisTrack, a 2004 tracker, adding multi-object tracking, identity recovery, a label-free identity network and 3D tracking, and kept identities better than two popular trackers but detected fewer animals.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21380": {
   "id": "2612.21380",
@@ -30231,7 +30301,7 @@
   "tldr_en": "DriveDistill is introduced, a unified distillation framework that preserves driving and reasoning capabilities in lightweight student models while decoupling time-critical action prediction from optional post-hoc language generation, and establishes DriveDistill as a generalizable framework for efficient autonomous driving across diverse VLA architectures while retaining comparable driving and language capabilities.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21354": {
   "id": "2612.21354",
@@ -30299,7 +30369,7 @@
   "tldr_en": "This work presents a contact-aware neural reduced dynamics (NRD) model that follows the structure of a numerical contact solver, and fine-tuned four quadruped policies in NRD models fitted to data from two simulators.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21340": {
   "id": "2612.21340",
@@ -30363,7 +30433,7 @@
   "tldr_en": "This work proposes TATE (Teleoperation-Anchored Transformation of Egocentric Data), which anchors reconstructed monocular gripper trajectories to a small set of unpaired target-robot demonstrations while preserving the original visual observations.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21338": {
   "id": "2612.21338",
@@ -30500,7 +30570,7 @@
   "tldr_en": "This work studies embodied planning systems in which action and grounding flaws may coexist and introduces Joint Grounding-Action Repair, a conflict-guided method that searches for a minimum-cost combination of action-schema and grounded-problem edits consistent with all evidence.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21302": {
   "id": "2612.21302",
@@ -30632,7 +30702,7 @@
   "tldr_en": "Preplay is introduced, a planner built around a world-model-consistent feasibility test: a lightweight inverse dynamics model proposes the action for a latent step, and the frozen world model verifies whether it reaches its target.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21253": {
   "id": "2612.21253",
@@ -30822,7 +30892,7 @@
   "tldr_en": "",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21207": {
   "id": "2612.21207",
@@ -31098,7 +31168,7 @@
   "tldr_en": "Modular evaluation can reveal transferable abilities that conventional benchmarks hide, and end-to-end failure does not imply failure of the learned grasp skill, and modular evaluation can reveal transferable abilities that conventional benchmarks hide.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21150": {
   "id": "2612.21150",
@@ -31227,7 +31297,7 @@
   "tldr_en": "A task-state energy field combining object-pose error, hand-posture error, and total robot-object kinetic energy inside a contact-mode-aware explicit reference governor and one-step predictive torque filter is formulates.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21135": {
   "id": "2612.21135",
@@ -31292,7 +31362,7 @@
   "tldr_en": "A template-free video pipeline combines binocular SLAM, stereo-scaled object reconstruction, and parallel spatiotemporal hand and 6D object optimization that enables placing hands and metric object meshes into a shared metric coordinate frame, simplifying hand-object alignment and supporting video-based interaction recovery.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21056": {
   "id": "2612.21056",
@@ -31359,7 +31429,7 @@
   "tldr_en": "CoReGen is proposed, a language-driven agentic framework that generates physically interactive multi-floor scenes through two complementary mechanisms that leads the human evaluation in realism, requirement satisfaction, and aesthetic quality and reduces generation time and token consumption per object by about 90%.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.21044": {
   "id": "2612.21044",
@@ -31831,7 +31901,7 @@
   "tldr_en": "Using a dataset in which a social robot fails to understand its user three times before acknowledging them, models are trained on detection of ongoing error, and for representing successive failure as deviation from the user rather than as an absolute state.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.20960": {
   "id": "2612.20960",
@@ -31967,7 +32037,7 @@
   "tldr_en": "AGenCode, a framework for synthesizing code policies through agent-driven development, achieves promising performance across all five tasks in simulation, with real-world experiments on selected tasks further demonstrating their practical effectiveness.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.20948": {
   "id": "2612.20948",
@@ -32314,7 +32384,7 @@
   "tldr_en": "StreamST-WM, an object-centric world model built around this separation, plans roughly 30 times faster than a slot-based JEPA baseline and improves closed-loop occluded control over mask-free and same-supervision baselines.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.20864": {
   "id": "2612.20864",
@@ -32386,7 +32456,7 @@
   "tldr_en": "EgoHOIR establishes a unified foundation for evaluating and advancing complete HOI recovery from egocentric RGB video and motivates more reliable and efficient recovery pipelines and HOI-specific foundation models that jointly capture hands, objects, and their interactions.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.20857": {
   "id": "2612.20857",
@@ -32452,7 +32522,7 @@
   "tldr_en": "AVATAR, a training-free adaptive caching framework that jointly exploits such two time dimensions to accelerate flow-based action inference, is proposed and demonstrated, demonstrating the effectiveness of AVATAR in real-world robotic manipulation.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.20850": {
   "id": "2612.20850",
@@ -32581,7 +32651,7 @@
   "tldr_en": "DIFF-AE is proposed, which replaces the KL-VAE decoder with a diffusion model, and proposes a diffusion-step-aware LPIPS loss that emphasizes global perceptual coherence in early denoising steps and suppresses LPIPS-induced high-frequency perturbations in later steps, which achieves superior reconstruction fidelity while maintaining comparable downstream generation performance, and demonstrates greater potential for fine-grained downstream visual manipulation tasks.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.20830": {
   "id": "2612.20830",
@@ -32796,7 +32866,7 @@
   "tldr_en": "RACE is evaluated on Libero-Pro, RoboCasa365, and RoboTwin, and it reduces GPT-6 Astra calls per successful episode by 4.9x, 9.7x, and 14.7x, while reducing cloud API cost per successful episode by 53.8%, 62.5\\%, and 89.3\\%.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.20769": {
   "id": "2612.20769",
@@ -33034,7 +33104,7 @@
   "tldr_en": "This work presents Trust-Region Residual Alignment (TRRA), a meta-alignment architecture that picks an alignment strategy per state and gives distribution-free marginal coverage for an input-consistency score and not a guarantee of intent, action safety, or per-state reliability.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "arXiv.org",
   "llm": {
    "title_ja": "信頼領域残差アライメント: 身体性エージェントのための動的メタアライメント",
    "tldr_ja": "人間の入力に対する信頼度を状態ごとに動的に切り替え、信頼領域制約に基づく模倣と安全レイヤーを組み合わせることでタスク成功率とユーザー満足度を向上させるTRRAフレームワークを提案する。",
@@ -33107,7 +33177,7 @@
   "tldr_en": "This work introduces Nav2Manip, to its knowledge the first unified model for Vision-Language Navigation and Manipulation (VLNM) that continuously follows route-level language instructions from long-horizon navigation across rooms through physical grasping, with zero-shot sim-to-real transfer.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "arXiv.org",
   "llm": {
    "title_ja": "Nav2Manip: 統合モデルによる長期ナビゲーションと物理マニピュレーションの架け橋",
    "tldr_ja": "部屋を跨ぐ長期ナビゲーションから物理的な把持までを連続的にこなす、ビジョン言語ナビゲーション・マニピュレーション（VLNM）のための初の統合モデルNav2Manipを提案し、ゼロショットでの実機転移を実現した。",
@@ -33846,7 +33916,7 @@
   "tldr_en": "It is shown that the storage protocol in common use leaves substantial capacity unclaimed, and that a change in quantisation granularity makes 4-bit prototypes statistically indistinguishable from full precision and 2-bit prototypes viable at approximately one accuracy point.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "arXiv.org",
   "llm": {
    "title_ja": "オンデバイスのオープン語彙認識に向けたプロトタイプ量子化：プロトコル、落とし穴、およびカタログ容量",
    "tldr_ja": "ストレージプロトコルを変更し量子化粒度を調整することで、ネットワークを再学習せずに1MB未満のオープン語彙モデルの展開可能カタログ数を4倍に拡大できることを示した。",
@@ -33979,7 +34049,7 @@
   "tldr_en": "A standards-guided agentic artificial intelligence framework for work-zone inspection using imagery and LiDAR point clouds collected by connected vehicles and using a structured knowledge graph that encodes the manual's layouts, tables, and cross-references is developed.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "arXiv.org",
   "llm": {
    "title_ja": "接続車両データを用いた作業ゾーン検査のための標準ガイド付きエージェントAI",
    "tldr_ja": "接続車両から収集された画像とLiDAR点群を用い、構造化知識グラフでマニュアルを符号化して標準準拠の検査を行うエージェントAIフレームワークを開発した。",
@@ -34508,7 +34578,7 @@
   "tldr_en": "",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "arXiv.org",
   "llm": {
    "title_ja": "ロボット触診における深度・剛性コンフォウンドの物理情報に基づく識別可能性境界",
    "tldr_ja": "2次元線形弾性有限要素モデルに基づくフィッシャー情報フレームワークを用いて、ロボット触診における深度と剛性の識別可能性が測定チャネルの多様性に依存することを明らかにした。",
@@ -34772,7 +34842,7 @@
   "tldr_en": "This work applies Deletion Tuning to pretrained RoboJEPA predictors, learning only elementwise binary masks over MLP up-projections; changing none of the pretrained weights.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.19034": {
   "id": "2612.19034",
@@ -34845,7 +34915,7 @@
   "hf_comments": 3,
   "hf_summary_en": "PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to improve long-horizon robot task success while reducing inference cost.",
   "github_repo": "https://github.com/sarapieri/plami",
-  "github_stars": 9,
+  "github_stars": 10,
   "project_page": "https://www.di.ens.fr/willow/research/plami/"
  },
  "2612.19032": {
@@ -34952,7 +35022,7 @@
   "tldr_en": "This work presents a gate-only real-time system using just a monocular rolling-shutter camera and an inertial measurement unit, with three contributions, and introduces a gate-corner detector trained predominantly on synthetic imagery, with domain adaptation to bridge the sim-to-real gap and a keypoint loss for geometric precision.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "arXiv.org",
   "llm": {
    "title_ja": "リアルタイム自律ドローンレースのための単眼・慣性マルチゲート状態推定",
    "tldr_ja": "単眼カメラとIMUのみを使用し、合成画像で訓練されたゲートコーナ検出器とマルチゲートのグローバルPnP定式化に基づくゲート専用のリアルタイムシステムを開発し、高速なドローンレースを完走した。",
@@ -35099,7 +35169,7 @@
   "hf_comments": 2,
   "hf_summary_en": "An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, improving video quality and action-following while supporting pretraining and task fine-tuning.",
   "github_repo": "https://github.com/WayneJin0918/Echo-RoboWorld",
-  "github_stars": 17,
+  "github_stars": 22,
   "project_page": "https://waynejin0918.github.io/echo-roboworld-page/",
   "llm": {
    "title_ja": "汎用ロボットデータプラットフォームとしての行動条件付きビデオ世界モデル",
@@ -35168,7 +35238,7 @@
   "tldr_en": "The results show that physics-informed learning can achieve accurate humanoid state estimation across diverse motions without recorded motion trajectories in a humanoid state estimation framework trained from physical constraints without motion trajectories.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "arXiv.org",
   "llm": {
    "title_ja": "PINE: 物理制約下におけるコロケーション点からのヒューノイド状態推定の学習",
    "tldr_ja": "運動軌跡の教師データを使用せず、物理的制約から訓練された物理情報ニューラル推定フレームワーク「PINE」を提案し、多様な動作において正確なヒューノイドの状態推定を実現した。",
@@ -35271,7 +35341,7 @@
   "tldr_en": "This paper establishes the first algorithmic framework for SBMP based on anytime incremental lazy Bi-HS and instantiates it as two algorithms, Bidirectional Lazy Informed Trees (BLIT*) and Bidirectional Repaired Informed Trees (BRIT*).",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "arXiv.org"
  },
  "2612.18926": {
   "id": "2612.18926",
@@ -35369,7 +35439,7 @@
   "hf_comments": 2,
   "hf_summary_en": "TRACER detects diverse image forgeries by jointly modeling fine-grained and logical deviations from real-image distributions, achieving strong generalization to unseen synthetic images and videos.",
   "github_repo": "https://github.com/LangShiyun/TRACER",
-  "github_stars": 30,
+  "github_stars": 34,
   "project_page": "https://langshiyun.github.io/TRACER/",
   "llm": {
    "title_ja": "TRACER: 汎用画像偽造検知のための二重証拠モデリング",
@@ -35503,7 +35573,7 @@
   "tldr_en": "This work proposes CyPRESS, a novel machine-learning-based approach that trains structurally sparse representations of ICS processes that provides similar detection performance with far smaller models and improves anomaly attribution.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": "",
+  "venue": "arXiv.org",
   "llm": {
    "title_ja": "CyPRESS: 構造化されたスパース表現を用いた産業用制御システムのための効率的かつ頑健な異常検知",
    "tldr_ja": "産業用制御システム（ICS）プロセスにおける構造化されたスパース表現を訓練する新しい手法「CyPRESS」を提案し、全結合ニューラルネットワークと比較して小規模なモデルで同等の検知性能と高い頑健性を実現した。",
@@ -35963,11 +36033,11 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.17346",
   "pdf_url": "https://arxiv.org/pdf/2612.17346v1",
-  "hf_upvotes": 44,
+  "hf_upvotes": 45,
   "hf_comments": 3,
   "hf_summary_en": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
   "github_repo": "https://github.com/Hongyang-Du/code_as_pixels",
-  "github_stars": 318,
+  "github_stars": 324,
   "project_page": "https://hongyang-du.github.io/code_as_pixels/",
   "llm": {
    "title_ja": "Code as Pixels：画像拡散モデルを高度化する言語モデルプログラム",
@@ -36855,7 +36925,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.17172",
   "pdf_url": "https://arxiv.org/pdf/2612.17172v1",
-  "hf_upvotes": 101,
+  "hf_upvotes": 100,
   "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "",
@@ -37356,7 +37426,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 79,
+  "hf_upvotes": 78,
   "hf_comments": 2,
   "hf_summary_en": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.",
   "github_repo": "",
@@ -37990,7 +38060,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2612.16918",
   "pdf_url": "https://arxiv.org/pdf/2612.16918v1",
-  "hf_upvotes": 38,
+  "hf_upvotes": 37,
   "hf_comments": 2,
   "hf_summary_en": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
   "github_repo": "https://github.com/Weiyu0726/MiDiVLA",
@@ -40001,7 +40071,7 @@
   "hf_comments": 2,
   "hf_summary_en": "FlowRDM post-trains flow models by matching samples to reward-weighted feature distributions, improving visual generation and embodied control without reward gradients.",
   "github_repo": "https://github.com/vita-epfl/FlowRDM",
-  "github_stars": 2,
+  "github_stars": 3,
   "project_page": "https://alan-lanfeng.github.io/FlowRDM-website/",
   "llm": {
    "title_ja": "表現分布マッチングとしてのフローモデル事後訓練",
@@ -44362,7 +44432,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/hanyangyu1021/Steer-S1",
-  "github_stars": 18,
+  "github_stars": 19,
   "project_page": "https://hanyangyu1021.github.io/Steer-S1/"
  },
  "2612.15255": {
@@ -47362,7 +47432,7 @@
   "hf_comments": 6,
   "hf_summary_en": "SpatialRT decouples physics from rendering to enable massive concurrent photorealistic embodied simulation, accelerating reinforcement learning, imitation, and world-action model training with zero-shot transfer to Unreal Engine.",
   "github_repo": "https://github.com/xkqin/SpatialRT",
-  "github_stars": 186,
+  "github_stars": 202,
   "project_page": "https://www.spatialrt.com/",
   "badges": {
    "venue": "",
@@ -48963,7 +49033,7 @@
    "tldr_source": "s2"
   },
   "hf_upvotes": 1,
-  "hf_comments": 1,
+  "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "",
   "github_stars": 0,
@@ -49018,11 +49088,11 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 39,
+  "hf_upvotes": 40,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/kaname-madoka18/MobileRUA",
-  "github_stars": 57,
+  "github_stars": 58,
   "project_page": "https://kaname-madoka18.github.io/mobilerua-page/",
   "llm": {
    "title_ja": "MobileRUA: 家庭用モバイルマニピュレーションのためのエージェントフレームワーク",
@@ -50565,7 +50635,7 @@
   "abs_url": "https://arxiv.org/abs/2612.14234",
   "pdf_url": "https://arxiv.org/pdf/2612.14234v1",
   "hf_upvotes": 11,
-  "hf_comments": 2,
+  "hf_comments": 3,
   "hf_summary_en": "",
   "github_repo": "",
   "github_stars": 0,
@@ -51519,7 +51589,7 @@
   "hf_comments": 2,
   "hf_summary_en": "RobotDLSS uses one-step diffusion rendering with simulated images and a few real references to generate photorealistic, pixel-aligned video for robot learning and policy evaluation.",
   "github_repo": "https://github.com/allenai/RobotDLSS",
-  "github_stars": 62,
+  "github_stars": 64,
   "project_page": "https://allenai.github.io/RobotDLSS/",
   "badges": {
    "venue": "",
@@ -53115,11 +53185,11 @@
    "model": "gemini-3.5-flash-lite",
    "tldr_source": "ai"
   },
-  "hf_upvotes": 30,
+  "hf_upvotes": 20,
   "hf_comments": 2,
   "hf_summary_en": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization.",
   "github_repo": "https://github.com/bl9cksheep/touch-in-the-loop-code",
-  "github_stars": 53,
+  "github_stars": 85,
   "project_page": "https://bl9cksheep.github.io/touch-in-the-loop/"
  },
  "2612.13518": {
@@ -54848,7 +54918,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/robota-ai/robota",
-  "github_stars": 86,
+  "github_stars": 160,
   "project_page": "https://robota-ai.github.io/robota-rsi/"
  },
  "2612.13192": {
@@ -58178,7 +58248,7 @@
    "real_robot": "unknown"
   },
   "fetched_at": "2026-12-09T12:43:26+00:00",
-  "hf_upvotes": 18,
+  "hf_upvotes": 17,
   "hf_comments": 3,
   "hf_summary_en": "A controlled study of visual representation spaces for world-action models finds that representation latents aligned to a second space via Feature Forcing provide the best state and yield state-of-the-art robot policy results.",
   "github_repo": "https://github.com/robbyant-research/VR4WAM",
@@ -60426,7 +60496,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/rvp-group/one-vio",
-  "github_stars": 11,
+  "github_stars": 12,
   "project_page": "https://rvp-group.github.io/one-vio/"
  },
  "2612.12066": {
@@ -63065,7 +63135,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/om-ai-lab/VLX-Decide",
-  "github_stars": 307,
+  "github_stars": 332,
   "project_page": "http://platform.om-ai.com"
  },
  "2612.11385": {
@@ -68126,7 +68196,7 @@
   "citations": 0,
   "influential_citations": 0,
   "venue": "",
-  "hf_upvotes": 31,
+  "hf_upvotes": 30,
   "hf_comments": 3,
   "hf_summary_en": "SuperArt jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds by alternating attention within and across states, improving reconstruction consistency and articulation estimation for robotic manipulation and rearticulable object generation.",
   "github_repo": "",
@@ -71487,7 +71557,7 @@
   "hf_comments": 3,
   "hf_summary_en": "A data curation pipeline and a general world action model pretrained on large-scale egocentric human demonstrations enable generalist dexterous robot control with improved real-time execution and generalization.",
   "github_repo": "https://github.com/zhaorw02/DexWAM",
-  "github_stars": 80,
+  "github_stars": 92,
   "project_page": "https://zhaorw02.github.io/DexWAM/",
   "llm": {
    "title_ja": "DexWAM：エゴセントリックな人間データからの汎用器用世界行動モデルの学習",
@@ -75309,7 +75379,7 @@
   "hf_comments": 2,
   "hf_summary_en": "A robot with fixed weights can perform a task from a single bare-hand video by encoding human and robot motions into a shared action representation and using a vision-language model with a world action model to select and execute task segments.",
   "github_repo": "https://github.com/primorLee/JEV-WAM",
-  "github_stars": 18,
+  "github_stars": 25,
   "project_page": "https://primorlee.github.io/JEV-WAM/"
  },
  "2612.09080": {
@@ -76758,7 +76828,7 @@
   "hf_comments": 2,
   "hf_summary_en": "StereoViT is a stereo vision transformer that predicts disparity in a single feed-forward pass and provides transferable stereo features, improving accuracy, speed, and robotic manipulation performance.",
   "github_repo": "https://github.com/cvg/stereovit",
-  "github_stars": 91,
+  "github_stars": 92,
   "project_page": "https://kristen-z.github.io/projects/stereovit/"
  },
  "2612.07980": {
@@ -76945,7 +77015,7 @@
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/kdwonn/DPC",
-  "github_stars": 11,
+  "github_stars": 12,
   "project_page": "https://kdwonn.github.io/dpc/",
   "llm": {
    "title_ja": "ノイズ除去予測コーディング：エンドツーエンドの生成的世界モデル",
@@ -81749,7 +81819,7 @@
   "pdf_url": "https://arxiv.org/pdf/2612.06021v1",
   "s2_id": "2f9e92c4ed8d5fad53abb050c76c58348b8b4740",
   "tldr_en": "This work introduces Fast-RUA, an agent based on an open-source model that operates zero-shot in real time on long-horizon, real-world tasks, and trains a Qwen model to reason concisely through supervised fine-tuning on expert traces with concise reasoning, followed by reinforcement learning in simulated environments.",
-  "citations": 9,
+  "citations": 11,
   "influential_citations": 4,
   "venue": "",
   "llm": {
@@ -83044,7 +83114,7 @@
   "pdf_url": "https://arxiv.org/pdf/2612.05701v1",
   "s2_id": "182738a8e9f2a5857e3c326cb2da23bbc80bb1a6",
   "tldr_en": "The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -83084,7 +83154,7 @@
    "real_robot": "no"
   },
   "fetched_at": "2026-12-05T08:59:38+00:00",
-  "hf_upvotes": 90,
+  "hf_upvotes": 71,
   "hf_comments": 5,
   "hf_summary_en": "A six-level framework for embodied intelligence evaluates how deployed systems retain and improve capabilities, and an audit of 24 systems finds no public evidence meeting full criteria for sustained autonomous improvement due to short physical runs and missing matched controls.",
   "github_repo": "https://github.com/Roban-AI/levels-of-embodied-intelligence",
@@ -83200,7 +83270,7 @@
   "pdf_url": "https://arxiv.org/pdf/2612.05666v1",
   "s2_id": "5a17dab4997ec2c9d1b58ef9f5244927d2498cf1",
   "tldr_en": "This work presents Thor2, a force-aware whole-body control framework learned from synchronized motion-force demonstrations, a portable acquisition system that integrates VR motion capture with bimanual 3-axis force sensing to record spatiotemporally aligned whole-body poses and hand forces.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -89833,7 +89903,7 @@
   "pdf_url": "https://arxiv.org/pdf/2612.04362v1",
   "s2_id": "0649776f6547a19cf55dd7135021ca0457b61148",
   "tldr_en": "EmbodiVerse is introduced, the first large-scale benchmark focused on open-world embodiments and task scenarios, which comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 112,
@@ -92726,7 +92796,7 @@
   "pdf_url": "https://arxiv.org/pdf/2612.03794v1",
   "s2_id": "fa8af0a50a026e8309e25e65b5a6fb2010c7faeb",
   "tldr_en": "Beyond Hitting is presented, a learning framework for diverse skill acquisition, task-conditioned stroke selection, and targeted return control that demonstrates sustained human--robot badminton rallies exceeding 40 hits across several human partners, together with diverse strokes, agile footwork, and coordinated whole-body motion.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -100241,7 +100311,7 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-02T22:41:46+00:00",
-  "hf_upvotes": 28,
+  "hf_upvotes": 29,
   "hf_comments": 2,
   "hf_summary_en": "",
   "github_repo": "https://github.com/CognitiveAISystems/GigaEvo-Robotics",
@@ -108458,11 +108528,11 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-12-02T22:41:46+00:00",
-  "hf_upvotes": 29,
+  "hf_upvotes": 30,
   "hf_comments": 2,
   "hf_summary_en": "Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and a nested mixture-of-transformers architecture to improve cross-embodiment physical task performance and agentic control.",
   "github_repo": "https://github.com/kairos-agi/kairos32",
-  "github_stars": 75,
+  "github_stars": 78,
   "project_page": "https://kairos-agi.github.io/kairos32_website/"
  },
  "2612.00972": {

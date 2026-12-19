@@ -328,7 +328,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "2d4a94a9958e508cc7682c5f43033ac29a8672de",
   "tldr_en": "JADE is introduced, a Joint Action DEnoiser that enables the VLM and action expert to jointly refine actions and enables JADE to generate actions with fewer sampling steps, helping offset the additional cost of VLM participation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -4068,7 +4068,7 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "af98bfadce94a372d84f4d0b461b9907bf078990",
   "tldr_en": "It is shown that exact gradients of the simulator itself do better, once two obstacles are removed: they contain rare unbounded samples, because contact dynamics is not differentiable everywhere, and they are expensive, because the adjoint has to replay the contact solve.",
-  "citations": 11,
+  "citations": 12,
   "influential_citations": 4,
   "venue": "arXiv.org"
  },
@@ -9458,7 +9458,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.39367v1",
   "s2_id": "defa7b30542811a78c5444149613934c3250c83d",
   "tldr_en": "Utility-WAM is introduced, a residual adapter that repairs future-induced velocity deltas under a frozen shared WAM by aligning them with ground-truth dynamic guidance and penalizing excess error beyond the future-free baseline.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -11574,7 +11574,7 @@
   "abs_url": "https://arxiv.org/abs/2610.38793",
   "pdf_url": "https://arxiv.org/pdf/2610.38793v1",
   "s2_id": "5bac03eff9a1412c501809994f0e87c4192ae849",
-  "tldr_en": "This survey presents a security-centered, heterogeneity-aware roadmap for trustworthy DML, with FL treated as a prominent high-risk case and how statistical, system, and trust heterogeneity, including non-IID data, resource asymmetry, intermittent participation, and cross-silo/cross-device trust differences, affect convergence, fairness, attack detectability, and defense reliability.",
+  "tldr_en": "This survey presents a security-centered, heterogeneity-aware roadmap for trustworthy DML, with FL treated as a prominent high-risk case and how statistical, system, and trust heterogeneity, including non-independent and identically distributed data, resource asymmetry, intermittent participation, and cross-silo/cross-device trust differences, affect convergence, fairness, attack detectability, and defense reliability.",
   "citations": 0,
   "influential_citations": 0,
   "venue": "IEEE Internet of Things Journal",
@@ -16976,7 +16976,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.37326v1",
   "s2_id": "622ad7834776e504dacb56518dc87f2de7cb1f82",
   "tldr_en": "An interaction-aware coding-agent method is proposed that leverages physical interaction feedback to iteratively improve generated scenes, achieving greater interaction success and physical reliability.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -17594,7 +17594,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.37196v1",
   "s2_id": "b2b63ececa861b29d8b9ccfd0447de49ef005119",
   "tldr_en": "A denoised counterfactual protocol is introduced that uses reproducible branching and held-out continuations to measure selectable headroom in world action models, finding that linear probes recover candidate-ranking information from imagined futures, whereas the Cosmos Policy value head captures little of this signal.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -17718,7 +17718,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.37170v1",
   "s2_id": "9920d7e88d152c35e4a87030307c9c8a2ac3380c",
   "tldr_en": "Four widely used imitation-learning policies are trained on nested subsets of 12, 25, 50, 100 and 200 teleoperated demonstrations of one pick-and-place task with distractor objects using one fixed training recipe per policy, which states which conclusions survive that confound and which do not.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -19085,7 +19085,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.36791v1",
   "s2_id": "917758178c8c2b1443ddcb8e2c6f2a3f674ca0ba",
   "tldr_en": "RynnWorld-Latent is presented, a cross-embodiment video world model that uses the 3D-grounded latent actions introduced by RynnLAM as a shared conditioning interface that enables joint pretraining on human interaction videos, robot demonstrations, and simulation rollouts without requiring a common native action space.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "hf_upvotes": 10,
@@ -20322,7 +20322,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.36592v1",
   "s2_id": "aec3990f2fe41f68746e1c314b662a230cbee201",
   "tldr_en": "LabWorld, an agent-driven Real2Sim framework for reconstructing interactive 4D laboratory worlds from monocular RGB video, is introduced, an agent-driven Real2Sim framework for reconstructing interactive 4D laboratory worlds from monocular RGB video that recovers reusable 3D assets, a metric scene, time-varying object states, and procedure events.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -22171,7 +22171,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35862v1",
   "s2_id": "be7241f8511656c233271ec37010ac53bf371ffa",
   "tldr_en": "FLORE is presented, a framework for learning force-reactive humanoid loco-manipulation, and across three contact-rich tasks on the robot, the force-reactive policy succeeds in 80% of rollouts, compared with 26.7% for a position-only policy trained on the same demonstrations and executed by the same controller.",
-  "citations": 11,
+  "citations": 12,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -23576,7 +23576,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35615v1",
   "s2_id": "c9ddc997ee7cdc0ba2d0b8d58f8cc24bce084aba",
   "tldr_en": "A novel approach to automatically generate and modulate complex, expressive full-body gesture sequences from a multimodal (text, audio, video) context description based on a unified mathematical implementation of the Principles of Animation using Dynamic Movement Primitives.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "IEEE/ACM International Conference on Human-Robot Interaction",
   "llm": {
@@ -23711,7 +23711,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35604v1",
   "s2_id": "70a22ae04e66a8b60f6ddd586e34a4c3585634b6",
   "tldr_en": "This work introduces RoboDoctor, a training-free framework that connects diagnosis, grounded action, and persistent experience across three revision targets, and characterize execution-time adaptation in the evaluated system.",
-  "citations": 9,
+  "citations": 10,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -37172,9 +37172,37 @@
    "venue_evidence": "",
    "code_url": "",
    "project_url": "",
-   "real_robot": "unknown"
+   "real_robot": "no"
   },
-  "fetched_at": "2026-11-01T06:22:14+00:00"
+  "fetched_at": "2026-11-01T06:22:14+00:00",
+  "llm": {
+   "title_ja": "CEMIR vs. FISER: プラグマティックな意図認識における推論ベース手法と拡張ベース手法の比較研究",
+   "tldr_ja": "テキスト由来のマルチモーダル拡張の境界条件を示し、タスク制約がテキスト指示に既に含まれている場合、合成拡張は構造化推論に対して測定可能な利点をもたらさない可能性があることを明らかにした。",
+   "problem": "テキスト指示に含まれる曖昧な人間の意図を解決する際、マルチモーダル拡張が実際に有益か不明であった。",
+   "method": "構造化社会的・身体的推論を利用するFISERと、マルチモーダル拡張を行うCEMIRを4つのLLMとHandMeThat v2ベンチマークで比較した。",
+   "result": "モデルや難易度、アブレーションを問わず、FISERとCEMIRの間に統計的に有意な性能差は見られなかった。",
+   "limitation": "テキスト指示にすでにタスク制約が存在する状況での比較に限定されている。",
+   "tags": [
+    "vla",
+    "planning"
+   ],
+   "keywords_ja": [
+    "意図認識",
+    "言語指示",
+    "マルチモーダル",
+    "大規模言語モデル",
+    "ヒューマンロボットインタラクション"
+   ],
+   "keywords_en": [
+    "intent recognition",
+    "multimodal enrichment",
+    "symbolic reasoning",
+    "pragmatic ambiguity"
+   ],
+   "real_robot": "no",
+   "model": "gemini-3.5-flash-lite",
+   "tldr_source": "s2"
+  }
  },
  "2610.31979": {
   "id": "2610.31979",
@@ -54967,8 +54995,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27865v1",
   "s2_id": "1fd8bc769981856e8186d097687bcb7560102ffc",
   "tldr_en": "A multidimensional comparative evaluation on RoboColiseum across four tracks reveals complementary strengths across models and a persistent gap between task understanding and reliable physical execution.",
-  "citations": 9,
-  "influential_citations": 0,
+  "citations": 10,
+  "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
    "venue": "",
@@ -55929,7 +55957,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27690v1",
   "s2_id": "3f225a31e5aeda022f6b861e5e831adaf75e2ad4",
   "tldr_en": "A structured, editable scene representation based on a hierarchical scene program tree, enabling planner-guided decomposition and parallel reconstruction of composed scenes and articulated objects, and develops **NeoSDK**, a physics-in-the-loop optimization workflow that couples parallel GPU fitting of program parameters and object poses with automated geometric and physical repair.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -60351,7 +60379,7 @@
   },
   "s2_id": "f010d7accfdda87cc982dd3d36a12a8bcbcc1da1",
   "tldr_en": "This work introduces RoboValue, a fine-grained sim-and-real benchmark for unified evaluation of robotic value models, and identifies concrete targets for value supervision, while the dataset and public leaderboard support continued assessment of feedback reliability.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org"
  },
@@ -63142,7 +63170,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.25874v1",
   "s2_id": "d5886faeb7d696bb3d9f502c528763e2b182b9a9",
   "tldr_en": "Experiments show that VLDA improves long-horizon consistency, robustness, and generalization, validating actionable Delta as an alternative to direct action prediction and full future-state modeling.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 4,

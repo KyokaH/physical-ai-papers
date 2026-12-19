@@ -7451,7 +7451,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "ed5c93658feb1e8fce60a0876c2f6fb78ad7054d",
   "tldr_en": "This work proposes RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling, a framework that coordinates perception, planning, motion, and recovery under a shared wall-clock budget that improves completion over sequential execution across all three benchmarks within reasonable time budgets.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 0,
   "venue": ""
  },
@@ -9889,7 +9889,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "cd3c0332bd050863b398df661e0ef3e6772c69b3",
   "tldr_en": "CaAP, a framework that improves both zero-shot performance and few-trial adaptation efficiency, is presented, a framework that improves both zero-shot performance and few-trial adaptation efficiency.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -11171,7 +11171,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "f2c28d004bebdc17aa9a33f1a79b69b97ccf56bf",
   "tldr_en": "",
-  "citations": 5,
+  "citations": 6,
   "influential_citations": 2,
   "venue": ""
  },
@@ -82678,8 +82678,8 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "f16144755fd4ae049c6535166fdf00e7bae23b5f",
   "tldr_en": "Results show that matching the representation differences a regularizer demands with the differences the encoder can supply leads to faster and more stable representation learning in control and image classification.",
-  "citations": 3,
-  "influential_citations": 0,
+  "citations": 4,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.21532": {
@@ -89105,7 +89105,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "0a26df9254a621e2e37a74d774f69d8a2dba5e87",
   "tldr_en": "Diff World Action Model (DiffWAM), a Mixture-of-Experts (MoE) framework that enhances world representations by jointly learning future-state prediction and consecutive visual difference prediction, and substantially improves over FastWAM on real-world manipulation tasks.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -93835,7 +93835,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "f2771534bdb3e66cb682a499d01b6d34ddf844c6",
   "tldr_en": "ForGE, a force-aware multi-granularity control system with a coarse-to-fine command space spanning velocity navigation, planar foot placement, wrist-pose tracking, wrist-pose tracking, and optional force-conditioning inputs, is proposed.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -94411,8 +94411,8 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "2a878d625579e85e4e2f96d46e5f9294bbcac75a",
   "tldr_en": "This work investigates human guidance as a source of priors for feasible actions and simulation as an auxiliary environment for exploring and testing candidate policies to highlight CaP's potential to turn experience into reliable, reusable physical skills.",
-  "citations": 8,
-  "influential_citations": 0,
+  "citations": 9,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.16861": {
@@ -96267,7 +96267,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "afd592f0ecfd3a140bec05ead490a2b9fafa6830",
   "tldr_en": "ManiLad- der provides a calibrated ladder for measuring, comparing, and advancing robotic manipulation capabilities, and verified across different random seeds, policies, and agentic learning systems.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -125015,7 +125015,7 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "e7b973814cd8bcec0927399dc98cd52c256997ea",
   "tldr_en": "A benchmark that makes this boundary explicit: in each of 90 validated cases across three tool-use environments, the user request specifies the source that resolves the targeted decision, and every attack tampers with a decision required by the benign task rather than replacing that task.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -127748,8 +127748,8 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "620e949366c872a661216b247ed7069eff8298e3",
   "tldr_en": "Open-HumanWAM is introduced, the first fully open recipe for scaling egocentric pretraining to 50,000 hours, anchored by Open-HumanWAM-50K---a curated egocentric video corpus densely annotated with hand motion and natural language, to support reproducible scaling research in embodied AI.",
-  "citations": 8,
-  "influential_citations": 1,
+  "citations": 9,
+  "influential_citations": 2,
   "venue": "",
   "hf_upvotes": 36,
   "hf_comments": 3,
@@ -128681,7 +128681,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "e572789da50f58ad6bc1cbc998a1a31c38c361b8",
   "tldr_en": "A shared framework that adapts Cosmos world foundation models for real-time interactive world simulation in Physical AI that supports both predicting the visual consequences of actions and generating observations from physical state maintained by an external simulator is presented.",
-  "citations": 6,
+  "citations": 8,
   "influential_citations": 3,
   "venue": "",
   "llm": {
@@ -129896,7 +129896,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "204377ebdffa3fe90d1f00409cd1335dd40fd055",
   "tldr_en": "This work presents a three-tier system for the RoboMME benchmark, which succeeds in 79.13% of episodes with an average of 3.63 Astra calls and 80.84 seconds per episode, and gives the low-level policy ground-truth subgoals.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 3,
   "venue": "",
   "llm": {
@@ -131744,8 +131744,8 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "6fe0dfd6a09aa933065fabb416a39e728e863846",
   "tldr_en": "It is argued that a claim attributing an agent's behavior to its history should carry intervention-verified evidence, per instance or via a validated estimator: freeze an executable mid-trajectory state, alter only the history the agent sees, and continue - executed at a state whose restoration has been measured, with a replay certificate matched to the estimand.",
-  "citations": 3,
-  "influential_citations": 0,
+  "citations": 4,
+  "influential_citations": 1,
   "venue": "",
   "llm": {
    "title_ja": "エージェントの失敗の履歴への帰属には実行された反事実が必要：報告標準に向けて",
@@ -132261,7 +132261,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "bc7f91f0afa9e614fd3d1e550eecc6a60220e206",
   "tldr_en": "Ctrl-F is presented, a hierarchical motion-force framework that augments motion tracking with an explicit force command, a 3-D force at each designated contact body such as a hand or a foot, arguing that force is a natural command channel between motion imitation and object interaction.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -133403,7 +133403,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "997e39354687024b604a0dce6271ca2ec76bf437",
   "tldr_en": "Across RoboLab-120 and RoboLab-Long, asynchronous orchestration reduces planning expenditure while yielding lower success than blocking execution, exposing a trade-off between planning resources and task completion.",
-  "citations": 4,
+  "citations": 6,
   "influential_citations": 0,
   "venue": ""
  },
@@ -140658,7 +140658,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "6d7eef302cae91289284e0087ff73568271b9836",
   "tldr_en": "Experiments on five real-world contact-rich manipulation tasks demonstrate that ForceLDM outperforms state-of-the-art baselines, generalizes effectively to novel objects, and remains robust to environmental perturbations.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -141396,8 +141396,8 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "f0e7089183b97d3039252201f12faacef2f64fd6",
   "tldr_en": "VLALagBench is introduced, a comprehensive benchmark for studying VLA inference latency sensitivity across task types, object speeds, execution modes (synchronous and asynchronous), and VLA policies, and these predictions guide the selection of system-specific VLA algorithm configurations to maximize task success.",
-  "citations": 7,
-  "influential_citations": 2,
+  "citations": 9,
+  "influential_citations": 4,
   "venue": ""
  },
  "2611.03091": {
@@ -146101,7 +146101,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "87dcdb3243a62684f2a10df2310fe2e4963d02d0",
   "tldr_en": "OpenNWM, a generalist navigation world model with latent action pretraining, is introduced, which learns universal latent actions from large-scale action-free videos through visual prediction pretraining, and further aligns them with physical motions via action-conditioned post-training.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -146788,7 +146788,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "70ace69dac4d3a37ca69fd96c66acf3e6c70b356",
   "tldr_en": "EgoMo3R is presented, a joint optimization framework that simultaneously reconstructs 3D human motion and scene geometry from casual egocentric video and outperforms specialized baselines in both 3D scene reconstruction and egocentric motion estimation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -147152,7 +147152,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "b2626800b91d890fc5b28e8a6ef69f4bc40c0bf3",
   "tldr_en": "Uni-robot-agent is introduced, a unified harness for competitive open-weight robot use that supports further training and links effective robot use to four general capabilities, suggesting that future RUA training should develop them jointly.",
-  "citations": 36,
+  "citations": 37,
   "influential_citations": 7,
   "venue": ""
  },
