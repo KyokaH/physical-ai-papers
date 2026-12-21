@@ -11171,7 +11171,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "f2c28d004bebdc17aa9a33f1a79b69b97ccf56bf",
   "tldr_en": "",
-  "citations": 7,
+  "citations": 8,
   "influential_citations": 2,
   "venue": ""
  },
@@ -22151,9 +22151,9 @@
    "tldr_source": "ai"
   },
   "badges": {
-   "venue": "",
-   "venue_status": "",
-   "venue_evidence": "",
+   "venue": "2026 24th International Conference on Re",
+   "venue_status": "accepted",
+   "venue_evidence": "semantic_scholar",
    "code_url": "",
    "project_url": "",
    "real_robot": "no"
@@ -22163,7 +22163,7 @@
   "tldr_en": "A modular framework that integrates visual and textual embeddings with temporal and geospatial metadata through individual scoring functions, enabling customizable keyframe extraction and visual summarization of localized recordings is introduced.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "2026 24th International Conference on Research and Education in Mechatronics (REM)"
  },
  "2611.37275": {
   "id": "2611.37275",
@@ -35799,9 +35799,9 @@
    "tldr_source": "ai"
   },
   "badges": {
-   "venue": "",
-   "venue_status": "",
-   "venue_evidence": "",
+   "venue": "IEEE International Conference on High Pe 2026",
+   "venue_status": "accepted",
+   "venue_evidence": "semantic_scholar",
    "code_url": "",
    "project_url": "",
    "real_robot": "no"
@@ -35811,7 +35811,7 @@
   "tldr_en": "This work proposes DiffAnchor, a few-step anchor-space diffusion framework that diffuses anchors rather than joints, and reduces the precision burden of the diffusion process and enables accurate prediction using only a few denoising steps and a single hypothesis.",
   "citations": 0,
   "influential_citations": 0,
-  "venue": ""
+  "venue": "IEEE International Conference on High Performance Computing and Communications"
  },
  "2611.32510": {
   "id": "2611.32510",
@@ -70993,7 +70993,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "c8f41b719f946dd3643ee9c27225215c7ec6ee70",
   "tldr_en": "An algebraic derivation of DeMenthon and Davis' method is given and it is shown that it belongs to a larger class of methods where the perspective camera model is approximated either at zero order (weak perspective) or first order (paraperspective).",
-  "citations": 146,
+  "citations": 147,
   "influential_citations": 7,
   "venue": "International Journal of Computer Vision"
  },
@@ -82678,7 +82678,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "f16144755fd4ae049c6535166fdf00e7bae23b5f",
   "tldr_en": "Results show that matching the representation differences a regularizer demands with the differences the encoder can supply leads to faster and more stable representation learning in control and image classification.",
-  "citations": 7,
+  "citations": 8,
   "influential_citations": 1,
   "venue": ""
  },
@@ -113261,7 +113261,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "8c64c7bad34374fdf11e921ceafb73054e720bb6",
   "tldr_en": "This work designs a unified framework for surgical 3D point tracking that converts uncalibrated monocular surgical videos into structured 4D annotations through contact-region prompting, active-tool segmentation, dynamic bundle adjustment, and global 4D refinement, and establishes a comprehensive benchmark on SurgPose, SurgT, and STIR, covering both instrument and tissue tracking.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "IEEE Transactions on robotics"
  },
@@ -113327,7 +113327,7 @@
   "fetched_at": "2026-11-10T08:23:42+00:00",
   "s2_id": "5a9452a789d48eff7201f35adbff8575554b276e",
   "tldr_en": "A physical testbed is developed that assembles and integrates commercially available laboratory automation instruments and demonstrates continuous, closed-loop, autonomous operation over 24 cumulative hours of unattended experimentation, demonstrating a reference physical platform for SDLs that can evaluate both established and emerging AI strategies, including large language model (LLM)-directed optimization.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -126169,8 +126169,8 @@
   "fetched_at": "2026-11-06T07:54:44+00:00",
   "s2_id": "cdcc98bf996685dbc2b8dd201751f3295c2ec61d",
   "tldr_en": "",
-  "citations": 0,
-  "influential_citations": 0,
+  "citations": 1,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.07417": {
@@ -127292,7 +127292,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "823a885b89a73a0f980bc98a6e74c5971249f941",
   "tldr_en": "HALO is presented, a humanoid autonomy system powered by a pipeline that synthesizes vision-language-motion data across a thousand procedurally generated homes and orchestrates these skills to solve composite, long-horizon tasks.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 2,
   "venue": "",
   "llm": {
@@ -127748,7 +127748,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "620e949366c872a661216b247ed7069eff8298e3",
   "tldr_en": "Open-HumanWAM is introduced, the first fully open recipe for scaling egocentric pretraining to 50,000 hours, anchored by Open-HumanWAM-50K---a curated egocentric video corpus densely annotated with hand motion and natural language, to support reproducible scaling research in embodied AI.",
-  "citations": 9,
+  "citations": 11,
   "influential_citations": 2,
   "venue": "",
   "hf_upvotes": 36,
@@ -127894,7 +127894,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "3aceea8bec22ee7bd89fabc75b66c9fe6981edb2",
   "tldr_en": "This work studies embodied recursive self-improvement through real-world exploration, code refinement, and deployment using PyRUA-REAL, a framework in which coding agents retain interaction experience as persistent memory and reusable executable skills that inform subsequent exploration and improvement.",
-  "citations": 12,
+  "citations": 14,
   "influential_citations": 2,
   "venue": "",
   "hf_upvotes": 11,
@@ -128681,7 +128681,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "e572789da50f58ad6bc1cbc998a1a31c38c361b8",
   "tldr_en": "A shared framework that adapts Cosmos world foundation models for real-time interactive world simulation in Physical AI that supports both predicting the visual consequences of actions and generating observations from physical state maintained by an external simulator is presented.",
-  "citations": 8,
+  "citations": 9,
   "influential_citations": 3,
   "venue": "",
   "llm": {
@@ -128882,8 +128882,8 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "250bc409a7f37a26820559e39bad0527c780ba7e",
   "tldr_en": "Augmented by robustness-oriented simulation design, soccerbot transfers zero-shot to the Unitree G1 humanoid robot, demonstrating agile, natural, and robust execution of the full soccer skill repertoire under real-world conditions.",
-  "citations": 2,
-  "influential_citations": 1,
+  "citations": 3,
+  "influential_citations": 2,
   "venue": "",
   "llm": {
    "title_ja": "人間のよう サッカーをプレイする：潜在的モーションプライアを通じた多様で俊敏なヒューマノイドサッカーの学習",
@@ -129156,7 +129156,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "221a1822b531d1bf92bd09efdde921c516754781",
   "tldr_en": "Failure-boundary profiles are proposed, an evaluation in which each scenario family varies one measured factor, such as corridor width or the time gap in oncoming traffic, and each variant is certified from measurement as one where the agent should proceed or one where it should stop.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -134288,7 +134288,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "1f44e757e3324bc0e50b2da2ac2848c73f49e600",
   "tldr_en": "HiLo-WAM is proposed, which decouples long-horizon task evolution from local visual dynamics while jointly modeling their interaction with robot actions, and achieves a 2.93x speedup while improving performance.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 1,
   "venue": ""
  },
@@ -134804,7 +134804,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "f4958bc8460c0139db3b2efa444a107c6dd07574",
   "tldr_en": "This work introduces a fast-video, slow-memory posttraining framework that transforms the bidirectional video generator into an efficient autoregressive simulator that mitigates error accumulation from self-generated histories and supports coherent long-horizon simulation.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -135091,7 +135091,7 @@
   "fetched_at": "2026-11-04T07:28:25+00:00",
   "s2_id": "3b82f9feac6ec466be4d5cdf6ede95f9cf2ee0a7",
   "tldr_en": "iMED establishes a new evaluation protocol for geometric generalization in surgical vision, and benchmarks 23 state-of-the-art methods across rigid and deformable novel view synthesis, pose estimation, feature matching, and monocular depth estimation.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "European Conference on Computer Vision"
  },
@@ -146437,7 +146437,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "c518a8e336d736de1cfa06384eccaf35715f820c",
   "tldr_en": "The ordinary differential equation (ODE) policy, which learns how actions change over time rather than the actions themselves, is introduced, which offers a path toward efficient and scalable robot learning.",
-  "citations": 9,
+  "citations": 10,
   "influential_citations": 1,
   "venue": "",
   "hf_upvotes": 1,
@@ -147152,8 +147152,8 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "b2626800b91d890fc5b28e8a6ef69f4bc40c0bf3",
   "tldr_en": "Uni-robot-agent is introduced, a unified harness for competitive open-weight robot use that supports further training and links effective robot use to four general capabilities, suggesting that future RUA training should develop them jointly.",
-  "citations": 37,
-  "influential_citations": 7,
+  "citations": 40,
+  "influential_citations": 8,
   "venue": ""
  },
  "2611.01483": {
