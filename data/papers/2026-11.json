@@ -901,7 +901,7 @@
    "real_robot": "no"
   },
   "fetched_at": "2026-12-02T22:41:46+00:00",
-  "hf_upvotes": 1,
+  "hf_upvotes": 2,
   "hf_comments": 3,
   "hf_summary_en": "A 157 KB distilled speech model estimates vocal affect on mobile devices with far fewer operations and faster inference than WavLM/Wav2Small, while revised training targets and loss weights improve happy-versus-angry ranking at no extra inference cost.",
   "github_repo": "",
@@ -8611,7 +8611,7 @@
   "hf_comments": 2,
   "hf_summary_en": "Code2RSI is an agentic framework that structures world construction around task-specific agent harnesses and enables recursive self-improvement, improving dynamic scene reconstruction, robotic interaction, and other generation tasks.",
   "github_repo": "https://github.com/AIGeeksGroup/Code2RSI",
-  "github_stars": 12,
+  "github_stars": 13,
   "project_page": "https://aigeeksgroup.github.io/Code2RSI/"
  },
  "2611.40739": {
@@ -15135,7 +15135,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "7a22098f9060bc6e003d3a73020743708e7a5a09",
   "tldr_en": "NablaPO, a first-order policy optimization framework built on three pillars: per-sample gradient clipping relative to the batch median, multi-step action-target regression that forms an automatic action-space trust region, and ultrafast exact adjoints in NablaEngine, the authors' GPU physics engine that computes exact MuJoCo contact adjoints 8-12x faster and forward dynamics 5x faster than MuJoCo Warp on current GPUs.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": ""
  },
@@ -16935,7 +16935,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "355a9aeedc2a77833e0c65c4fcd30df42a9e3a21",
   "tldr_en": "This work presents DexMimicAnything (DMA), to their knowledge the first hand-object co-tracking controller that learns in-hand skills from human demonstrations and generalizes these skills to new objects and motions without per-object or per-reference training.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -17953,7 +17953,7 @@
   "fetched_at": "2026-12-01T17:21:28+00:00",
   "s2_id": "906d321ce13fab0a3836aa9bc1c9492326034ead",
   "tldr_en": "This work introduces Robot Random-Access Memory (RoboRAM), a two-stage framework that lets a memory policy jump to any point of its own timeline instead of advancing step by step, and is robust to shifts in both directions and competitive with state-of-the-art memory policies on unperturbed episodes.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -20178,8 +20178,8 @@
   "fetched_at": "2026-11-30T09:49:55+00:00",
   "s2_id": "266052fad8559a384e9e8d82866f2f96c7c0a7f9",
   "tldr_en": "RoboHome is presented, a whole-home simulation scene and data generation framework for embodied long-horizon loco-manipulation and large-scale pretraining and its functional completeness and layout plausibility exceed the strongest baseline.",
-  "citations": 1,
-  "influential_citations": 0,
+  "citations": 2,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.37689": {
@@ -23612,8 +23612,8 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "b91e333fa258c1a889234322f31492b10b7d0a0a",
   "tldr_en": "Seven controlled studies show effective harnesses must adapt to both VLM and VLA/WAM capabilities, and the findings specify what structure the VLM's policy code needs, where VLA manipulation needs help from tools and policy code, and when to involve the VLM at test time.",
-  "citations": 14,
-  "influential_citations": 1,
+  "citations": 17,
+  "influential_citations": 2,
   "venue": "",
   "hf_upvotes": 12,
   "hf_comments": 3,
@@ -24017,7 +24017,7 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "66fa13fc867a021d4afc98c7305338d6f044d6a7",
   "tldr_en": "A failure-driven data flywheel for post-trainingpretrained vision-language-action models that constructs target scenarios absent from the available data by inserting task-relevant entities into reconstructed real-world scenes, and evaluates the model against each behavioral requirement of the target task.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -27536,7 +27536,7 @@
   "fetched_at": "2026-11-26T09:29:33+00:00",
   "s2_id": "b2068a3793ae318ea5259920600a062b093414d5",
   "tldr_en": "SimpleUAV is introduced, an agent built around a frozen, off-the-shelf vision-language model (VLM) that separates current-view target assessment from history-conditioned action selection, combining fresh candidate evidence with lightweight search context, establishing a strong baseline for evaluating when additional architectural complexity benefits aerial search.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 25,
@@ -33113,7 +33113,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "892c9b786e8d7cd514ca076978f72c681efa922a",
   "tldr_en": "DynaMimic is a differentiable world model that explicitly incorporates shared physics into state prediction and uses a contact wrench at each candidate support link and a residual generalized force to compute the next state through closed-form Lagrangian forward dynamics.",
-  "citations": 4,
+  "citations": 7,
   "influential_citations": 0,
   "venue": ""
  },
@@ -38604,7 +38604,7 @@
   "fetched_at": "2026-11-25T09:49:11+00:00",
   "s2_id": "671b3256c484819dfc91ac43e66c4bccbe0fdd66",
   "tldr_en": "The results highlight the value of coupling sparse key memory with online progress inference for history-dependent control and introduce KMBench to evaluate active memory retention for decisions across subtasks.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -40424,7 +40424,7 @@
    "real_robot": "no"
   },
   "fetched_at": "2026-11-25T09:49:11+00:00",
-  "s2_id": "70cad6841d84f0dcb2a0dde57b42067b185476ce",
+  "s2_id": "b6334d2262b484e02bd2419795db45f6e11d87cf",
   "tldr_en": "TACT-Bench is introduced, a stateful benchmark built around scenario-specific stories, personas, manipulation tactics, and response-adaptive escalation and Paired Selective Trustworthiness (PST), which combines explicit safe refusal with demonstrated capability on matched benign tasks, to analyze an agent's overcautiousness and practicality.",
   "citations": 0,
   "influential_citations": 0,
@@ -70993,7 +70993,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "c8f41b719f946dd3643ee9c27225215c7ec6ee70",
   "tldr_en": "An algebraic derivation of DeMenthon and Davis' method is given and it is shown that it belongs to a larger class of methods where the perspective camera model is approximated either at zero order (weak perspective) or first order (paraperspective).",
-  "citations": 147,
+  "citations": 148,
   "influential_citations": 7,
   "venue": "International Journal of Computer Vision"
  },
@@ -71129,7 +71129,7 @@
   "fetched_at": "2026-11-19T08:45:10+00:00",
   "s2_id": "35181d0e377e8407d936808316cff85b0b1c4d62",
   "tldr_en": "AeroRSI is presented, a recursive self-improvement framework in which an aerial navigation policy iteratively learns from its own failures, and its key insight is that a failing policy should judge its own repairs by flying on from them.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "",
   "hf_upvotes": 8,
@@ -75289,7 +75289,7 @@
   "fetched_at": "2026-11-18T08:30:44+00:00",
   "s2_id": "12b833698ab4f058aa79c7431cec7799beb1042c",
   "tldr_en": "It is argued that coding agents carrying out empirical research introduce a new type of post-selection inference that combines human-like, open-ended search over an implicit space of estimators with programmatic replayability of both the selection and the estimation process.",
-  "citations": 0,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -82678,7 +82678,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "f16144755fd4ae049c6535166fdf00e7bae23b5f",
   "tldr_en": "Results show that matching the representation differences a regularizer demands with the differences the encoder can supply leads to faster and more stable representation learning in control and image classification.",
-  "citations": 8,
+  "citations": 10,
   "influential_citations": 1,
   "venue": ""
  },
@@ -85541,7 +85541,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "e9f32dff426213f3907455ee47078115d7593869",
   "tldr_en": "This survey organizes 114 methods into five semantic families by the question their native outputs answer: Outcome, Absolute Progress, Relative, Temporal Value, and Hybrid, and reviews how model design determines what an evaluator can judge, how raw experience becomes supervision, and how existing evaluation practice tests the result.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": ""
  },
@@ -86730,7 +86730,7 @@
   "fetched_at": "2026-11-17T09:10:57+00:00",
   "s2_id": "1dff2b61868b45c458bdf409cc46066bf4c5f068",
   "tldr_en": "AsymEEF is presented, a framework for executable cross-end-effector demonstration generation and unified bimanual policy learning that improves replay success over adapted transfer baselines, achieves a mean replay-valid expansion gain of 16.6 times in simulation, and is evaluated through downstream policy training on real robots.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -91594,8 +91594,8 @@
   "fetched_at": "2026-11-16T07:57:30+00:00",
   "s2_id": "70d0feae86b84027c2975e73ed66b38854f5a424",
   "tldr_en": "It is shown that an open-weight 27B reasoning model can be trained to use real robots natively through reinforcement learning, entirely in simulation and without demonstrations, and finds that the skills acquired in simulation generalize well beyond the training tasks.",
-  "citations": 31,
-  "influential_citations": 8,
+  "citations": 33,
+  "influential_citations": 10,
   "venue": ""
  },
  "2611.18546": {
@@ -92815,7 +92815,7 @@
   "s2_id": "2a02f90c8985046b0cdb4ade173197769bf0020e",
   "tldr_en": "This work introduces ESI (Embodied Self-Improvement), an automated flywheel that uses environmental interaction to align reasoning and action and outperforms the published reference results of all hybrid embodied agents.",
   "citations": 5,
-  "influential_citations": 0,
+  "influential_citations": 1,
   "venue": ""
  },
  "2611.18123": {
@@ -94411,7 +94411,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "2a878d625579e85e4e2f96d46e5f9294bbcac75a",
   "tldr_en": "This work investigates human guidance as a source of priors for feasible actions and simulation as an auxiliary environment for exploring and testing candidate policies to highlight CaP's potential to turn experience into reliable, reusable physical skills.",
-  "citations": 10,
+  "citations": 11,
   "influential_citations": 1,
   "venue": ""
  },
@@ -96053,7 +96053,7 @@
   "fetched_at": "2026-11-13T07:53:42+00:00",
   "s2_id": "8e27358f8e40888f6caa9eaa12c741ece8c81ee2",
   "tldr_en": "BlinkMimic, a recipe that makes training a tracking policy for a library of motions for whole-body motion tracking faster, and splits training time into the cost of an iteration, the iterations needed to fit the motions, and the iterations needed to remove the last failures.",
-  "citations": 7,
+  "citations": 8,
   "influential_citations": 0,
   "venue": ""
  },
@@ -127219,7 +127219,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "81c07cab91de8d88934f38cf407479e068cbcd81",
   "tldr_en": "BEAKER reveals a clear gap between coarse procedural understanding and the precise, action-grounded perception required for laboratory execution, providing a diagnostic benchmark for future MLLMs in SDCLs.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -127895,7 +127895,7 @@
   "s2_id": "3aceea8bec22ee7bd89fabc75b66c9fe6981edb2",
   "tldr_en": "This work studies embodied recursive self-improvement through real-world exploration, code refinement, and deployment using PyRUA-REAL, a framework in which coding agents retain interaction experience as persistent memory and reusable executable skills that inform subsequent exploration and improvement.",
   "citations": 14,
-  "influential_citations": 2,
+  "influential_citations": 3,
   "venue": "",
   "hf_upvotes": 11,
   "hf_comments": 4,
@@ -129089,7 +129089,7 @@
   "fetched_at": "2026-11-05T07:53:40+00:00",
   "s2_id": "34f11e356165e20b8cb47e1271ceae6fe4cf051d",
   "tldr_en": "RoboCasa-Mem is introduced, a new benchmark comprising nine mobile manipulation tasks that require agents to use interaction history at key decision points and a baseline on this benchmark, namely Hierarchical Memory-Augmented Policy (HMAP), which supports systematic evaluation of memory-dependent behavior and the development of memory-aware mobile manipulation policies.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -137243,8 +137243,8 @@
    "real_robot": "yes"
   },
   "fetched_at": "2026-11-04T07:28:25+00:00",
-  "s2_id": "79e35ecefd8156aba7d2271c6f62cbd80b2cac5f",
-  "tldr_en": "DiMuRe (diagnosis-guided multilevel recovery), a framework for robot-use agents that uses phase-specific evidence and method preconditions to select program reuse or predefined recovery skills, including bounded vision-language-action (VLA) grasping, is presented.",
+  "s2_id": "02a5011c431fd1c22ede2f5aa802ba8a09377554",
+  "tldr_en": "diagnosis-guided adaptive recovery, a method that comprises online diagnosis and adaptive recovery that selects and combines original program reuse, recovery skill invocation, and multimodal large language model (MLLM)-assisted replanning, is proposed.",
   "citations": 1,
   "influential_citations": 0,
   "venue": ""
@@ -147152,8 +147152,8 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "b2626800b91d890fc5b28e8a6ef69f4bc40c0bf3",
   "tldr_en": "Uni-robot-agent is introduced, a unified harness for competitive open-weight robot use that supports further training and links effective robot use to four general capabilities, suggesting that future RUA training should develop them jointly.",
-  "citations": 40,
-  "influential_citations": 8,
+  "citations": 42,
+  "influential_citations": 9,
   "venue": ""
  },
  "2611.01483": {
