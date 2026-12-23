@@ -394,7 +394,7 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "c3d50f14f841336f82f2439cb9df503afd552e03",
   "tldr_en": "A system that integrates onboard monocular perception, temporal ball-state and threat-flag estimation, and learned whole-body control is developed, demonstrating an integrated onboard-monocular-vision system under highly dynamic motions.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": ""
  },
@@ -515,8 +515,8 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "7a4636a9c4d89b5162f3958d4e0748be75b4f685",
   "tldr_en": "Developed across 13 cross-task capability iterations and frozen for evaluation, Auriga ranks first on the RoboDojo leaderboard with a 57.7% success rate (64.0 Score), more than doubling the reference harness on the same model, and remains first under scene randomization while learned policies drop by up to 33.9%.",
-  "citations": 20,
-  "influential_citations": 3,
+  "citations": 21,
+  "influential_citations": 4,
   "venue": "",
   "hf_upvotes": 9,
   "hf_comments": 4,
@@ -2387,7 +2387,7 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "fc746f0d76615bef2020aaea094d16ae832eb0f5",
   "tldr_en": "Nexus-VLA is proposed, a hybrid policy learning framework that enables cross-embodiment knowledge transfer through end-to-end human-robot joint training, allowing human manipulation experience to directly contribute to robot policy learning.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org"
  },
@@ -3004,7 +3004,7 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "73d22bf32f02e7c2765755469a6321e840db1c70",
   "tldr_en": "This work introduces Movens-Zero, a scalable understanding-generation-execution architecture that supports joint learning across modalities and real-time closed-loop execution, and introduces Movens-Intent, a four-track benchmark with 8,192 expert-verified condition-motion pairs across text, speech, music, and video.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 0,
   "venue": "arXiv.org"
  },
@@ -4242,7 +4242,7 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "1d6c1f10981f489512aecab7940e6b2b0fb30703",
   "tldr_en": "A paired protocol with empty, neutral, nonsense, infeasible, and wrong-task instructions is applied to six model checkpoints in LIBERO-Goal simulation and three methods for suppressing the start are tested.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 1,
   "venue": "arXiv.org"
  },
@@ -4574,7 +4574,7 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "a2512fd88342bb5e8a697ebcb9b8308e51672468",
   "tldr_en": "VoxLution is introduced, a coarse-to-fine transformer-based approach that generates high-fidelity indoor scenes with rich details, overcoming the overly smooth geometry typical of existing generative models.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org"
  },
@@ -5213,7 +5213,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.40565v1",
   "s2_id": "005a04ba4c307d52051a3d19352197d8aab80812",
   "tldr_en": "Gym-Anything for Robotics is introduced, a framework in which coding agents create realistic robotics simulations and introduces several new ways for frontier models to improve, including in-context learning across repeated attempts, a privileged teacher that reads the simulator state and teaches a student in context, and self-assisted learning from the model's own privileged experience.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -6465,7 +6465,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.40356v1",
   "s2_id": "534e4f304bd2834cee746983c1604e643306b7c1",
   "tldr_en": "JEDI, which compresses demonstrations into latent slots trained to predict the query episode's next-stage keyframe in a frozen video-JEPA space, supports query-future prediction as a training objective for preserving execution-relevant information in compressed demonstrations.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -6621,7 +6621,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.40333v1",
   "s2_id": "5578f4c272bc6586b2f4366583db4f6323cc884c",
   "tldr_en": "RFW-A is presented, which combines the two in a new articulated-asset generation paradigm, starting from existing articulated programs and organizes reusable components and their dependencies into category-level generators that produce diverse assets through procedural execution with no further model calls or token charges.",
-  "citations": 9,
+  "citations": 10,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -7029,7 +7029,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.40207v1",
   "s2_id": "949e52a0694f68ec74c18c0508dfadd13dfccd48",
   "tldr_en": "This work proposes RoboAtom-Data, which adds unified, time-aligned atomic-action annotations to existing data from multiple sources, covering 1.45 million trajectories, 6.88 million skill-labeled segments, and 16,882.1 hours of data, and achieves better automatic annotation performance than all evaluated open- and closed-source models on both RoboAtom-Bench and the external WGO-Bench.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -7630,7 +7630,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.40003v1",
   "s2_id": "6dc79d24e055872f141fc4fe3da1a75907053f8c",
   "tldr_en": "This work presents Humanoid Dodgeball, a reinforcement learning (RL) framework for agile dynamic obstacle avoidance in humanoids that enables highly dynamic whole-body evasive maneuvers against incoming projectiles through threat-aware reward shaping, while multiple direction-specific adversarial motion priors regularize the learned behaviors toward stable and diverse human-like motions.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -8226,7 +8226,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.39775v1",
   "s2_id": "1c73c23dc8add36dda576e739775b1754ee2a802",
   "tldr_en": "Online distillation of a large language model (LLM) supervisor online into a decision tree is a promising remedy: the tree handles familiar cases, and the LLM is consulted only for new ones, whose validated recoveries become new rules.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -9458,7 +9458,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.39367v1",
   "s2_id": "defa7b30542811a78c5444149613934c3250c83d",
   "tldr_en": "Utility-WAM is introduced, a residual adapter that repairs future-induced velocity deltas under a frozen shared WAM by aligning them with ground-truth dynamic guidance and penalizing excess error beyond the future-free baseline.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -9869,7 +9869,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.39280v1",
   "s2_id": "460a978223947d4061c436c591c7ede3e00dd9dc",
   "tldr_en": "This work proposes a framework that encodes behavioral interaction under a controller through examples of commanded actions and the resulting robot motions, allowing a single policy to adapt in context and provides a path toward generalist robot policies that can leverage data collected across diverse action interpretations.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -11507,7 +11507,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.38867v1",
   "s2_id": "a33868576ad7e62e20dd0f1845f3e44afbb5d241",
   "tldr_en": "This work provides the first systematic characterization for the effectiveness of different injection placements, spanning both coarse-grained environmental surfaces and fine-grained positions, and develops learning-based attackers that generate injection content and select better injection placements.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -14167,7 +14167,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.38027v1",
   "s2_id": "a73a81c0cef500770213de2cac0c377ff1b12372",
   "tldr_en": "Met Metatron, a promptable whole-body execution layer combining a generative base policy with a programmable skill layer, enables coding agents to turn learned motor capabilities into new skills through code, without further policy training.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 2,
   "venue": "arXiv.org",
   "llm": {
@@ -17391,7 +17391,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.37215v1",
   "s2_id": "4d08fb538faed3c8c04581f3403c471ee5c8da9f",
   "tldr_en": "Retrieve to Act is introduced, a test-time scaling framework that formulates OOD robustness purely as a geometric motion primitive retrieval problem that achieves absolute success rate improvements in simulation benchmarks and in real-world deployments, without requiring any finetuning of the base policies.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -18126,7 +18126,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.37037v1",
   "s2_id": "559e14a870a93efba58ae961806174486a64719c",
   "tldr_en": "EvidenceConnect, an easy-to-implement data synthesis framework that uses zoomed views of related regions within a single image to generate questions requiring comparison, aggregation, or chaining of visual evidence, is established.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 27,
@@ -18602,7 +18602,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.36848v1",
   "s2_id": "1639722492ef3f5ecb792f60ecbcc609edc7086b",
   "tldr_en": "Evolving Agent Teams is introduced, a multi-agent framework that features a central supervisor that diagnoses each local optimum and restructures a team of agents; and a persistent file system that comprises a learning document, an evolution history, and per-team artifacts, grounding restructuring with accumulated experience.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -22171,7 +22171,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35862v1",
   "s2_id": "be7241f8511656c233271ec37010ac53bf371ffa",
   "tldr_en": "FLORE is presented, a framework for learning force-reactive humanoid loco-manipulation, and across three contact-rich tasks on the robot, the force-reactive policy succeeds in 80% of rollouts, compared with 26.7% for a position-only policy trained on the same demonstrations and executed by the same controller.",
-  "citations": 13,
+  "citations": 14,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -22452,7 +22452,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35832v1",
   "s2_id": "9de40a2d64762a550172006d6b9a340aa565863f",
   "tldr_en": "This study characterizes the capability boundary of a frontier MLLM agent and suggests directions for improving future agent harness design.",
-  "citations": 9,
+  "citations": 10,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -23711,7 +23711,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35604v1",
   "s2_id": "70a22ae04e66a8b60f6ddd586e34a4c3585634b6",
   "tldr_en": "This work introduces RoboDoctor, a training-free framework that connects diagnosis, grounded action, and persistent experience across three revision targets, and characterize execution-time adaptation in the evaluated system.",
-  "citations": 10,
+  "citations": 11,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "llm": {
@@ -25096,7 +25096,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35075v1",
   "s2_id": "c24d73df8d1d6ddc185813f15310bab2d733e27b",
   "tldr_en": "Zero-HLM is presented, a real-to-sim-to-real framework that transforms smartphone captures and simulated source demonstrations into scalable training data for humanoid loco-manipulation and raises pooled success from 23% for base-trained real-data policies to 69%, without additional real demonstrations.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -25356,7 +25356,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35051v1",
   "s2_id": "d51cba2213de0ec6e70d0f299f49af90d3c50a45",
   "tldr_en": "Experimental results demonstrate that VISTA progressively improves task success and is more rollout-efficient than static reflection, achieving higher success rates with fewer simulator rollouts and is more rollout-efficient than static reflection.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
