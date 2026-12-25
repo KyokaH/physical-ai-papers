@@ -27346,7 +27346,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.34527v1",
   "s2_id": "4ffaae61aedfbf2367b83f32931d79742c3a4aff",
   "tldr_en": "LLM4Robot-Bench is introduced, a hierarchical, paired Sim-Real benchmark for evaluating physical interaction capabilities in contact-rich manipulation, and GPT-6 Astra's observed capability boundary is characterized across increasing interaction demands.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -27542,7 +27542,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.34466v1",
   "s2_id": "0f7af97b3f186f81f1086659ea099ad61e067eea",
   "tldr_en": "IntNet is presented, a novel MARL framework that enhances safety by incorporating the transmission of vehicle intent and adaptive communication scheduling into a unified end-to-end learning paradigm, jointly optimising all components for safe coordination.",
-  "citations": 10,
+  "citations": 11,
   "influential_citations": 0,
   "venue": "IEEE Robotics and Automation Letters",
   "llm": {
@@ -27738,7 +27738,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.34453v1",
   "s2_id": "6c998f9afaf9256ad72f11149fe15789491266eb",
   "tldr_en": "The proposed ARPG (Action Representation Pretraining and Generation), which explicitly separates action representation learning from action generation, achieves state-of-the-art performance on the DexJoCo benchmark and improves the average success rate on bimanual dexterous manipulation.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "llm": {
@@ -28790,7 +28790,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.34126v1",
   "s2_id": "425ed9450803b07222558c3aee3a4407220c69e9",
   "tldr_en": "Through physical validation on the Unitree G1 robot, it is demonstrated that HumanoidNDM enables rapid real-world adaptation to various perturbations, representing the first online, MoCap-free fine-tuning framework for humanoid tracking policies.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -28856,7 +28856,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.34108v1",
   "s2_id": "c996f81af85b6938dbb4a1c875e83e16b13c0661",
   "tldr_en": "RoboDuo, a closed-loop dual-system framework that uses code as the interface between a coding agent and two VLAs, consistently improves X-VLA and $\\pi_{0.5}$ on LIBERO and LIBERO-PRO, and recovers failed rollouts of a frozen full-task VLA on a real robot.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -29809,7 +29809,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.33959v1",
   "s2_id": "cb11ae51dfc17412d4dece8df36ae172767e09b9",
   "tldr_en": "A task and motion planning (TAMP) framework that integrates task-directed interactive information-gathering with interleaved planning and execution and demonstrates how interaction-driven state updates and recovery replanning support continued execution under uncertain outcomes and external disturbances.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -31225,7 +31225,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.33685v1",
   "s2_id": "2aed806ac469568f89a8b5084dadd3889e8f10e1",
   "tldr_en": "ExE, an Egocentric Cross(X)-Embodiment pretraining framework that learns a factorized latent action representation from egocentric human videos, separating shared manipulation priors from embodiment-specific signals, and yields consistent gains over baseline without pretraining on RoboTwin 2.0, RoboCasa GR1, and real-world manipulation tasks.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -32097,7 +32097,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.33487v1",
   "s2_id": "bc1306df633b8067cea2f628202d8bbf58af2fdf",
   "tldr_en": "This work introduces ReSight, a task-driven self-improving memory system for embodied agents that expands the capabilities for processing and accessing historical observations as task demands arise, and develops Explore-Distill-Mount (EDM), which identifies capability gaps from execution and exploration records without task reference answers.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -32415,7 +32415,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.33446v1",
   "s2_id": "bec58f4013e84822a4f1cc49fe6c611bb47bf28f",
   "tldr_en": "MOTIO is presented, an agentic skill-engineering system that turns ordinary human-action videos, reality-grounded 3D assets, motion references, and reusable robot skills into executable humanoid loco-manipulation programs without task-specific teleoperation or robot demonstration collection.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -33526,7 +33526,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.32977v1",
   "s2_id": "b31166786ef483d3805688227419c41cf956102f",
   "tldr_en": "UniAction is introduced, a unified action-conditioning framework that represents any action as a sparse set of action elements, each with a discrete semantic identity and a continuous spatiotemporal grounding coordinate, that allows heterogeneous actions to condition a shared world model within the same spatiotemporal structure.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -33800,7 +33800,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.32966v1",
   "s2_id": "f386021f6793f1f0d20833b87d85682fbead6361",
   "tldr_en": "ViT-H is presented, a video-to-humanoid control framework following a generation-and-tracking paradigm that outperforms state-of-the-art reconstruction-retargeting-tracking pipelines in both motion quality and executability and introduces an autoregressive variant that enables real-time humanoid video teleoperation with sub-400 ms latency.",
-  "citations": 2,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -33947,7 +33947,7 @@
   "abs_url": "https://arxiv.org/abs/2610.32961",
   "pdf_url": "https://arxiv.org/pdf/2610.32961v1",
   "s2_id": "802f8c89e7d9475813be88dbb09867985fe03588",
-  "tldr_en": "This work introduces an OCT-guided data-driven framework for tissue shape control, learned from user-guided demonstrations and executed with closed-loop OCT feedback, and establishes volumetric OCT as current and goal representations for learned closed-loop tissue shape control across deterministic and generative action models.",
+  "tldr_en": "This work introduces an OCT-guided data-driven framework for tissue shape control, learned from user-guided demonstrations and executed with closed-loop OCT feedback, and establishes volumetric OCT as a representation of both current and goal tissue states for learned closed-loop tissue shape control across deterministic and generative action models.",
   "citations": 0,
   "influential_citations": 0,
   "venue": "arXiv.org",
@@ -34629,7 +34629,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.32676v1",
   "s2_id": "f42d65f5794acf8180791aa24a105394ff1d5ddf",
   "tldr_en": "This work fits a speed prior on both robot teleoperation data and handheld demonstrations in which a human arm, rather than a robot arm, moves the gripper, and uses it to retime robot demonstrations to the handheld pace before fine-tuning a vision-language-action policy.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -35332,7 +35332,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.32525v1",
   "s2_id": "63b005b12f034e080c93553e3c08d456976b174e",
   "tldr_en": "An anatomy-anchored imitation-learning framework that combines anatomy-guided probe placement with learned ultrasound navigation is proposed, which avoids continuous reliance on third-person vision and reduces dependence on the robot-patient configuration.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -36465,7 +36465,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.32208v1",
   "s2_id": "aa6dba8f4556f478e5cb216f22cd78bf1f342ef2",
   "tldr_en": "It is shown that sparse autoencoder representations of OpenVLA activations contain outcome-predictive information and can be used to predict task failure before the robot reaches an unrecoverable state.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -36735,8 +36735,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.32130v1",
   "s2_id": "8a9a9e0f362d7e8fcb3814bef96e987515f819cc",
   "tldr_en": "A thorough ablation study and comparison to state-of-the-art approaches are performed, and the results indicate that cost learning and auxiliary inpainting each contribute significantly to planning quality, and their combination is critical for achieving state-of-the-art performance in off-road path planning.",
-  "citations": 4,
-  "influential_citations": 0,
+  "citations": 5,
+  "influential_citations": 1,
   "venue": "Robotics",
   "badges": {
    "venue": "RSS 2026",
@@ -38028,7 +38028,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31841v1",
   "s2_id": "70c38875cdfe5ccfd4b0270dc12aace61f2cd7a5",
   "tldr_en": "ForCA, a coding agent that takes visual observations and wrist force/torque measurements as input to write Python programs for contact probing and force-responsive motion, improves grasp accuracy and task success and reduces contact loss in wiping and peeling.",
-  "citations": 5,
+  "citations": 6,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -38174,7 +38174,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31834v1",
   "s2_id": "c077cb68fa922c1a07d92e29b8d10a34f8e3de23",
   "tldr_en": "WorldMirror is introduced, an agentic real-to-sim framework that constructs interactive digital twins from in-the-wild robot demonstrations that can reconstruct visually faithful and geometrically consistent interactive worlds while preserving the physical validity of recorded robot trajectories.",
-  "citations": 7,
+  "citations": 9,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -38735,7 +38735,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31670v2",
   "s2_id": "3d7363015d87ddda5d0e3b3ce9b7ea4f6f37d7ed",
   "tldr_en": "Sensorimotor Alignment is proposed, a training-free offline metric that measures how well a model's sensory representation aligns with the geometry of physical motion, offering a low-cost, representation-level view of robot foundation models that closed-loop success rates alone cannot reveal.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 7,
@@ -38819,7 +38819,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31661v1",
   "s2_id": "f58004d683e57cdb21fb5d2f0da58ccd0f00e2f4",
   "tldr_en": "A scalable resistive tactile skin with a structured deformable overlay that converts tangential loading into spatially varying pressure and the broad applicability of 3D tactile sensing across contact-rich feedback control and manipulation policy learning on four real-world robot embodiments is demonstrated.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 2,
   "venue": "arXiv.org",
   "badges": {
@@ -38950,7 +38950,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31623v1",
   "s2_id": "0153fbec2c7aa54834bd8c645eef33a6106157cc",
   "tldr_en": "F2G-Pose is a real-time direct, single-pass framework that predicts category-level pose, metric size, and camera-frame completed shape from a single RGB-D observation in one feed-forward pass and achieves state-of-the-art accuracy on SOPE and ROPE while running at 28 FPS for pose-only inference.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "hf_upvotes": 8,
@@ -39992,7 +39992,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31427v1",
   "s2_id": "25f8a357a904e1ae8651c0e2ae6326843e8682f6",
   "tldr_en": "FastHarness, an experience-driven execution harness that adaptively schedules GPT-6 Astra supervision of a {\\pi}0.5 policy, is introduced, highlighting adaptive supervision as a practical route to more efficient agentic robotics without additional model training.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -40727,7 +40727,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31166v1",
   "s2_id": "e2fd7c296a85a6e14d8f2c4ce01a1ef4fee88d30",
   "tldr_en": "W WholeBodyMem is presented, an object-guided perceptual memory that keeps the pre-history of object events seen before the robot acts on its goal, which surpasses memoryless and uniform-memory baselines and raises its base policy's success.",
-  "citations": 2,
+  "citations": 5,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -41403,7 +41403,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.31028v2",
   "s2_id": "4b9f57e785cb4e7ac5657b2439ea476879531256",
   "tldr_en": "This work introduces Multimodal Progress-Residual Fusion (MPRF), a causal model that anticipates operator retreat from commands, electromagnetic (EM) tracking, and endoscopic video, and establishes a basis for behavioral assistance during operator-controlled navigation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -42231,8 +42231,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30876v4",
   "s2_id": "86abab68501999a370084bb7da7f0778c27d7f62",
   "tldr_en": "LocoManiLab provides an integrated testbed spanning data collection and generation, policy training, evaluation, and physical deployment, and a humanoid motion generation model is fine-tuned for loco-manipulation to study the alignment of its outputs with task execution requirements and its integration into the data generation pipeline.",
-  "citations": 8,
-  "influential_citations": 1,
+  "citations": 10,
+  "influential_citations": 2,
   "venue": "arXiv.org",
   "badges": {
    "venue": "",
@@ -42574,7 +42574,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30814v1",
   "s2_id": "c42bcba7b4335689f2b68e5fa82f843cf945eff7",
   "tldr_en": "This work proposes the Downstream-Return Imagination Learning Loop (DRILL), a bilevel framework that updates the world model to maximize the policy's return after an inner GRPO update on imagined rollouts, and believes video world models for VLA reinforcement learning can be productively trained by the policy gradients they produce, not only by pixel-level prediction.",
-  "citations": 7,
+  "citations": 9,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -42716,7 +42716,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30786v1",
   "s2_id": "26d77ca63c054640b372274f7658163d9828ee22",
   "tldr_en": "This work presents external bird's-eye-view contact-aided navigation (EBV-CAN), a vision-language policy that combines one initial global static bird's-eye image with evolving endoscopic observations and motor state, and introduces the Vision-Language Contact-Aided dataset.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -42914,7 +42914,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30735v1",
   "s2_id": "123b80707027150d9b065ddc07c9bc2358d51523",
   "tldr_en": "It is found that across six flow matching VLAs, one-step action generation largely matches multi-step sampling at scale: multi-step integration confers little to no consistent advantage at inference.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -44197,7 +44197,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30319v1",
   "s2_id": "3ed53adf93951c74ffc2668a69e357ecfd5b072a",
   "tldr_en": "This work pretrain a single policy by self-play, distill its rollouts into a flow-matching trajectory teacher that also plans, and train lightweight adapters on a frozen pretrained vision backbone to reproduce the latent space of either teacher through the action KL divergence, a batch-relational low-rank structural loss, and, for the planner, a trajectory-matching loss.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 2,
   "venue": "arXiv.org",
   "badges": {
@@ -44277,7 +44277,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30136v1",
   "s2_id": "c5aea71bfc2dc284b8446df5c276f2deff37dbc8",
   "tldr_en": "AW-0, an agentic world action model framework that integrates code-based planning with joint video and action prediction, is introduced and an automated curation pipeline that labels robot and human video trajectories with aligned programs and consolidates recurring routines into reusable skill libraries is introduced.",
-  "citations": 13,
+  "citations": 16,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 10,
@@ -44420,7 +44420,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.30125v1",
   "s2_id": "af5278b3b11d0acd38a12e4d01139825ac5f278d",
   "tldr_en": "PhysiCalWorld is proposed, which calibrates action-conditioned world models to the instance-specific dynamics via in-context prompting, without fine-tuning or analytical physics modeling, and substantially improves rollout prediction accuracy and visual planning success rate.",
-  "citations": 7,
+  "citations": 8,
   "influential_citations": 3,
   "venue": "arXiv.org",
   "badges": {
@@ -45430,7 +45430,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29932v1",
   "s2_id": "1d458fa78c30e7b6e9f932a485ebc2e594f71d2d",
   "tldr_en": "FrontierCS 2, a benchmark of 48 open-ended tasks, is introduced, a benchmark of 48 open-ended tasks that takes a paper and the code its authors released and delete the paper's contribution, which becomes the human reference that sets the bar.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 4,
@@ -45577,7 +45577,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29903v1",
   "s2_id": "b6408930be4c55288245282295bd35ce945d9ed0",
   "tldr_en": "HuMiT is presented, a whole-body teleoperation system built on a unified tracking policy that requires only a compact reference target, consisting of root height, root velocity, and the SE(3) poses of four sparse keypoints at the current frame, yet achieves competitive tracking fidelity compared to methods relying on more diverse reference states.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -47015,7 +47015,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29568v1",
   "s2_id": "6a2deaacd36ac7fffb2a3957ca2267f02c8c4a0d",
   "tldr_en": "A novel approach for contact estimation that determines the number of active contacts, their locations, and the associated force vectors using a generative model into the PF framework, which achieves the lowest dissimilarity from the target distribution.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "IEEE Transactions on robotics",
   "badges": {
@@ -47596,7 +47596,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.33079v1",
   "s2_id": "1d01f87ed99bae41d0a1552f2ff6c61fe402321d",
   "tldr_en": "This paper identifies two sources of decode amplification: sequential reconstruction of unrelated frames and reconstruction of the reference chains required by sampled targets by co-designing the decoding schedule and video reference structure and co-designing the decoding schedule and video reference structure.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 10,
@@ -47846,7 +47846,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29432v1",
   "s2_id": "553e86ccf257aa26f76cab17f584b11045893c43",
   "tldr_en": "This work introduces a physics-grounded paradigm that disentangles monolithic noise into two complementary modalities: sensing invalidation and measurement inaccuracy, enabling a tailored treatment of noise sources based on their physical origins.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -47918,7 +47918,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29408v1",
   "s2_id": "b2fee3512cd21c80e4503b16bbf1359a95cc88df",
   "tldr_en": "This work introduces LiveAct, a Heterogeneous Action Interface centered on a Heterogeneous Action Interface whose two components mirror this decomposition, and instantiates the formulation on six multi-agent sources spanning games and multi-robot manipulation, and evaluates visual quality, action following, agent attribution, and latency.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -48250,7 +48250,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29329v1",
   "s2_id": "a6dc5e5f53517f0e05b5870ea20f4bab51e1948f",
   "tldr_en": "Results show that proactively writing future-relevant subtasks into hierarchical memory improves long-horizon visual reasoning and robot control.",
-  "citations": 5,
+  "citations": 6,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -48519,7 +48519,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.33074v1",
   "s2_id": "c860afc198a7d39256b417155de09e0ca6fcaf83",
   "tldr_en": "Action-Guided Quantization is proposed, which combines action sensitivity with a measured proxy for weight recovery cost to allocate matrix bitwidths under storage budgets to allocate matrix bitwidths under storage budgets.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -48852,7 +48852,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29200v1",
   "s2_id": "07052846ffad35045bb86b7ef06d997ac4055154",
   "tldr_en": "NeuralSRender is a sim-to-real video translation framework that enhances the photorealism of synthetic videos while maintaining geometric consistency with the source scenes, and GenReal, a large-scale driving video dataset comprising synthetic and real-world videos with corresponding G-buffers is introduced.",
-  "citations": 1,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -49051,7 +49051,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.29161v1",
   "s2_id": "c12cd35812bc6fcde351da5bdec1e091fed726f1",
   "tldr_en": "SimPT (Simulation-based Post-Training), a simulation framework that automates intervention-based VLA post-training by integrating policy rollouts, corrective data collection, policy training, and standalone evaluation, is introduced.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -50405,7 +50405,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28880v1",
   "s2_id": "61a161f34a1c8a5b0d05e5062058b5c445a2eecc",
   "tldr_en": "Real2Sem2Real (R2Sem2R), a real-to-semantic-to-real pipeline that turns one monocular RGB video of a human demonstration into thousands of robot demonstrations across the semantic object instances of a category.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -51039,7 +51039,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28626v1",
   "s2_id": "49bf933f58900231192a27eecb70f4e515c18944",
   "tldr_en": "UniWALM is introduced, a unified world-action-language model that learns video, action, and language in a single shared representation, where each modality is both a conditioning signal and a supervision target and can jointly generating language enrich this shared representation, improving manipulation and supporting memory-dependent behavior.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -51245,7 +51245,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28613v1",
   "s2_id": "3d5c7b9606b11c228a60fa3820b995a09539a778",
   "tldr_en": "PhysCanvas is introduced, a state-consistent visuo-tactile world model for contact-rich robot manipulation that supports closed-loop policy rollouts for evaluation and provides imagined interactions and rewards for GRPO policy updates.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -51319,7 +51319,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28594v1",
   "s2_id": "2723f74ef2eeeed909fd442e26837ec772cfbb68",
   "tldr_en": "Video-Point Model (VPM) is introduced, a world model that conditions on multi-view video histories and a language instruction to jointly forecast future videos from arbitrary viewpoints and the 3D trajectories of persistent scene points that extends a pretrained world model with camera-conditioned multi-view processing.",
-  "citations": 11,
+  "citations": 12,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 49,
@@ -51458,7 +51458,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28589v2",
   "s2_id": "4f134af0ffe4e497aeb210c0ccef761ff5b391a8",
   "tldr_en": "Post-training as an effective approach for improving robot planners is demonstrated by introducing AgenticRoboRL, a framework for post-training robot planners across different harnesses, which combines supervised fine-tuning with multi-turn reinforcement learning.",
-  "citations": 24,
+  "citations": 25,
   "influential_citations": 4,
   "venue": "arXiv.org",
   "hf_upvotes": 23,
@@ -51534,7 +51534,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28585v1",
   "s2_id": "03db75535aa026583d48762ee02e3ac7f5789da5",
   "tldr_en": "SceneRig is an agentic system that turns a single image into an editable, simulation-ready scene, and its scenes predict real-robot policy outcomes more accurately than the baseline method and more reliably support replay of recorded manipulations without trajectory adaptation.",
-  "citations": 8,
+  "citations": 9,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -52058,8 +52058,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28480v1",
   "s2_id": "251172bb9753a85caaffee850f2c1281848f9606",
   "tldr_en": "SuperMimic removes compute as the bottleneck to scaling humanoid whole-body control, making it practical to measure motion-tracking scaling laws, and transfers to a physical Unitree G1 across diverse and acrobatic motions.",
-  "citations": 106,
-  "influential_citations": 36,
+  "citations": 130,
+  "influential_citations": 42,
   "venue": "arXiv.org",
   "badges": {
    "venue": "CoRL 2026",
@@ -52193,7 +52193,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28470v1",
   "s2_id": "c90f7933eeaceacc803b2c739f31f126479dfb02",
   "tldr_en": "FRDV (Fast Retargeting with Dynamics Validation), a scalable framework consisting of rapid constrained kinematic retargeting and an additional dynamics validation pipeline, and sim-to-real transfer is demonstrated on a Unitree G1 humanoid.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -52325,8 +52325,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28457v1",
   "s2_id": "9ade1c19d3b1c26706558bd07b7260ad4745249a",
   "tldr_en": "This work examines tactile understanding as a concrete instance of this broader capability of general-purpose multimodal models, using contact-rich manipulation as a representative testbed and presents GPT-as-Tactile-Policy, which summarizes expert demonstrations into task guidance and tactile references for contact assessment and corrective action.",
-  "citations": 3,
-  "influential_citations": 0,
+  "citations": 5,
+  "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
    "venue": "",
@@ -53014,7 +53014,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28259v1",
   "s2_id": "0eba465d7e74ca55a896a2c476198221a640aef1",
   "tldr_en": "This paper systematically evaluates GPT-6 Astra for closed-loop robotic manipulation using a lightweight agent execution framework and characterize the emerging embodied capabilities of general-purpose multimodal models and delineate the key challenges toward safe, efficient, and reliable robotic manipulation.",
-  "citations": 20,
+  "citations": 23,
   "influential_citations": 3,
   "venue": "arXiv.org",
   "badges": {
@@ -53560,7 +53560,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28109v1",
   "s2_id": "547c5b1a6a5809b3fc367e89c7a52cb8303cc948",
   "tldr_en": "FIT-MAC is proposed, a failure-aware, closed-loop multi-agent control framework for improving the robustness of VLA policies at inference time, and it is demonstrated that FIT-MAC improves robustness across multiple VLA backbones, consistently increasing success rates and achieving state-of-the-art performance under diverse perturbations.",
-  "citations": 0,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -54106,8 +54106,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.28011v1",
   "s2_id": "9a4f0d56daea9440a20bd06d91fd7fe6a3a92fc7",
   "tldr_en": "This work studies when expected free energy (EFE) can help decide how much computation to spend on a plan, and an EFE-inspired objective combines goal distance with disagreement among stochastic predictions.",
-  "citations": 3,
-  "influential_citations": 1,
+  "citations": 4,
+  "influential_citations": 2,
   "venue": "arXiv.org",
   "badges": {
    "venue": "",
@@ -60379,7 +60379,7 @@
   },
   "s2_id": "f010d7accfdda87cc982dd3d36a12a8bcbcc1da1",
   "tldr_en": "This work introduces RoboValue, a fine-grained sim-and-real benchmark for unified evaluation of robotic value models, and identifies concrete targets for value supervision, while the dataset and public leaderboard support continued assessment of feedback reliability.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 1,
   "venue": "arXiv.org"
  },
@@ -60891,7 +60891,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.26564v1",
   "s2_id": "4fad655c13ebb5ec55046c928cd9040cd00520b9",
   "tldr_en": "PrismWAM is proposed, which decouples physics from semantics while jointly modeling state and action, and reframe World Action Models from modeling how the world looks to how it responds to action, paving the way for action-centric world models grounded in occupancy, flow, tactile sensing, proprioception, and beyond.",
-  "citations": 15,
+  "citations": 16,
   "influential_citations": 3,
   "venue": "arXiv.org",
   "badges": {
@@ -65123,7 +65123,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.25459v2",
   "s2_id": "f82da9fecbec596bd2e91ec029000cdea0b0d768",
   "tldr_en": "This paper presents BiDex-100, a simulation benchmark for bimanual dexterous manipulation that combines broad task coverage, multi-dimensional evaluation, and high-DoF hand embodiments, and evaluates seven recent Vision-Language-Action models under a unified protocol.",
-  "citations": 5,
+  "citations": 6,
   "influential_citations": 2,
   "venue": "arXiv.org",
   "hf_upvotes": 1,
@@ -65984,7 +65984,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.25287v2",
   "s2_id": "cb14056a74d2284fc27a97595aabde0473d43adf",
   "tldr_en": "It is found that current frontier models can directly control real robotic arms to perform a variety of manipulation tasks but are not yet precise or efficient enough to complete them within a practical action budget.",
-  "citations": 6,
+  "citations": 7,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
