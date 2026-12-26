@@ -515,8 +515,8 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "7a4636a9c4d89b5162f3958d4e0748be75b4f685",
   "tldr_en": "Developed across 13 cross-task capability iterations and frozen for evaluation, Auriga ranks first on the RoboDojo leaderboard with a 57.7% success rate (64.0 Score), more than doubling the reference harness on the same model, and remains first under scene randomization while learned policies drop by up to 33.9%.",
-  "citations": 22,
-  "influential_citations": 4,
+  "citations": 25,
+  "influential_citations": 3,
   "venue": "",
   "hf_upvotes": 9,
   "hf_comments": 4,
@@ -1666,8 +1666,8 @@
   "fetched_at": "2026-11-03T07:54:27+00:00",
   "s2_id": "bddb8ee086e19e98108d762603701b51e838e89c",
   "tldr_en": "Memory of Object States and Task Progress (MOST), a policy-internal memory framework that compresses multi-view observations into temporal tokens, is proposed, and RoboCasa-Long, a benchmark of multi-minute, multi-stage mobile manipulation tasks, is introduced, showing that effective long-horizon memory depends not only on how much experience is retained, but on whether it preserves decision-relevant progress and world-state changes.",
-  "citations": 5,
-  "influential_citations": 0,
+  "citations": 6,
+  "influential_citations": 1,
   "venue": "",
   "llm": {
    "title_ja": "MOST：長期モバイルマニピュレーションのためのオブジェクト状態とタスク進捗の記憶",
@@ -2917,7 +2917,7 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "301244194bd2cd542f2bd70ac3628110c900bd08",
   "tldr_en": "An online method to learn the closed-loop dynamics under a frozen locomotion policy with consistent and unbiased dynamics estimates is proposed, and model predictive control (MPC) predicts floating-base motion accurately and enables precise loco-manipulation.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org"
  },
@@ -3211,7 +3211,7 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "4712c0147a0d3d57c938b6711921462b4a35f7eb",
   "tldr_en": "This work proposes to let a VLM build a sketch model of the task, i.e., a few geometric primitives and two mate frames, which a VLM agent measures with geometric tools in multi-view depth and which a standard planner and compliant controller execute.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org"
  },
@@ -4068,8 +4068,8 @@
   "fetched_at": "2026-11-02T07:38:43+00:00",
   "s2_id": "af98bfadce94a372d84f4d0b461b9907bf078990",
   "tldr_en": "It is shown that exact gradients of the simulator itself do better, once two obstacles are removed: they contain rare unbounded samples, because contact dynamics is not differentiable everywhere, and they are expensive, because the adjoint has to replay the contact solve.",
-  "citations": 15,
-  "influential_citations": 6,
+  "citations": 18,
+  "influential_citations": 9,
   "venue": "arXiv.org"
  },
  "2610.41643": {
@@ -6621,8 +6621,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.40333v1",
   "s2_id": "5578f4c272bc6586b2f4366583db4f6323cc884c",
   "tldr_en": "RFW-A is presented, which combines the two in a new articulated-asset generation paradigm, starting from existing articulated programs and organizes reusable components and their dependencies into category-level generators that produce diverse assets through procedural execution with no further model calls or token charges.",
-  "citations": 10,
-  "influential_citations": 1,
+  "citations": 12,
+  "influential_citations": 2,
   "venue": "arXiv.org",
   "badges": {
    "venue": "",
@@ -8433,7 +8433,7 @@
   "journal_ref": "",
   "abs_url": "https://arxiv.org/abs/2610.39691",
   "pdf_url": "https://arxiv.org/pdf/2610.39691v1",
-  "s2_id": "669f3ab1031f7dd480a8c6c7c22c466f7bfc2b5b",
+  "s2_id": "d91e61f7e789b609b628addda9cc011d80c9634a",
   "tldr_en": "Experiments show that the proposed framework outperforms PDR and representative learned inertial odometry baselines, demonstrating that hierarchical semantics provide reliable, localization-specific correction cues.",
   "citations": 0,
   "influential_citations": 0,
@@ -12702,7 +12702,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.38388v1",
   "s2_id": "0728c606ad622ff91eab1ab3b5dada48bac68658",
   "tldr_en": "ELEVATE is a framework that uses persistent failures during task-program refinement to identify and acquire missing whole-body control capabilities in quadrupedal manipulators, achieving mean success rates of 98.4%-100% across five independent runs.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "llm": {
@@ -14167,7 +14167,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.38027v1",
   "s2_id": "a73a81c0cef500770213de2cac0c377ff1b12372",
   "tldr_en": "Met Metatron, a promptable whole-body execution layer combining a generative base policy with a programmable skill layer, enables coding agents to turn learned motor capabilities into new skills through code, without further policy training.",
-  "citations": 8,
+  "citations": 10,
   "influential_citations": 2,
   "venue": "arXiv.org",
   "llm": {
@@ -16699,7 +16699,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.37381v1",
   "s2_id": "6b1b96630a22f25ac43213a2b23b0da9a9743912",
   "tldr_en": "PDRVLA is introduced, whose lightweight Physical Dynamics Module extracts physical tokens from vision--language features to condition action generation without online video generation, andlations show improved future prediction with world-model supervision and evaluate how subtask conditioning, future object-pose supervision, and ECoT training affect action success.",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 154,
@@ -17594,7 +17594,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.37196v1",
   "s2_id": "b2b63ececa861b29d8b9ccfd0447de49ef005119",
   "tldr_en": "A denoised counterfactual protocol is introduced that uses reproducible branching and held-out continuations to measure selectable headroom in world action models, finding that linear probes recover candidate-ranking information from imagined futures, whereas the Cosmos Policy value head captures little of this signal.",
-  "citations": 3,
+  "citations": 4,
   "influential_citations": 0,
   "venue": "",
   "llm": {
@@ -18602,8 +18602,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.36848v1",
   "s2_id": "1639722492ef3f5ecb792f60ecbcc609edc7086b",
   "tldr_en": "Evolving Agent Teams is introduced, a multi-agent framework that features a central supervisor that diagnoses each local optimum and restructures a team of agents; and a persistent file system that comprises a learning document, an evolution history, and per-team artifacts, grounding restructuring with accumulated experience.",
-  "citations": 3,
-  "influential_citations": 1,
+  "citations": 4,
+  "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
    "venue": "",
@@ -19085,7 +19085,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.36791v1",
   "s2_id": "917758178c8c2b1443ddcb8e2c6f2a3f674ca0ba",
   "tldr_en": "RynnWorld-Latent is presented, a cross-embodiment video world model that uses the 3D-grounded latent actions introduced by RynnLAM as a shared conditioning interface that enables joint pretraining on human interaction videos, robot demonstrations, and simulation rollouts without requiring a common native action space.",
-  "citations": 5,
+  "citations": 6,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "hf_upvotes": 10,
@@ -19767,7 +19767,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.36662v1",
   "s2_id": "6026787b39932e192f308792b15a1cbc151e5efa",
   "tldr_en": "SWIM (State Weighting with Inverse-Dynamics Model), which learns state weights from offline trajectories by predicting recorded actions from current states and observed future displacements and consistently improves planning success over uniform state weighting.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -22171,7 +22171,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35862v1",
   "s2_id": "be7241f8511656c233271ec37010ac53bf371ffa",
   "tldr_en": "FLORE is presented, a framework for learning force-reactive humanoid loco-manipulation, and across three contact-rich tasks on the robot, the force-reactive policy succeeds in 80% of rollouts, compared with 26.7% for a position-only policy trained on the same demonstrations and executed by the same controller.",
-  "citations": 14,
+  "citations": 15,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -22236,8 +22236,8 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35852v1",
   "s2_id": "d0ecb78187a5d9fe7085285adc1c2d8dd824c23b",
   "tldr_en": "This paper proposes DiffContact, a smooth analytic gradient for frictional contact, and applies it to policy learning and contact-implicit trajectory optimization for legged locomotion and reaches contact-rich solutions missed by exact and Signorini-relaxed gradients.",
-  "citations": 1,
-  "influential_citations": 0,
+  "citations": 3,
+  "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
    "venue": "T-RO",
@@ -22452,7 +22452,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35832v1",
   "s2_id": "9de40a2d64762a550172006d6b9a340aa565863f",
   "tldr_en": "This study characterizes the capability boundary of a frontier MLLM agent and suggests directions for improving future agent harness design.",
-  "citations": 10,
+  "citations": 12,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -22529,7 +22529,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35817v2",
   "s2_id": "ce0da30900611260a674451830e545393221d53c",
   "tldr_en": "This work introduces Zero-real Agent Policy (ZAP), a recipe that teaches this missing motion skill, entirely in simulation on simple primitive tasks and from the model's own successes, with no frontier teacher or distillation and no real-world robot data.",
-  "citations": 10,
+  "citations": 12,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -23576,7 +23576,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35615v1",
   "s2_id": "c9ddc997ee7cdc0ba2d0b8d58f8cc24bce084aba",
   "tldr_en": "A novel approach to automatically generate and modulate complex, expressive full-body gesture sequences from a multimodal (text, audio, video) context description based on a unified mathematical implementation of the Principles of Animation using Dynamic Movement Primitives.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 0,
   "venue": "IEEE/ACM International Conference on Human-Robot Interaction",
   "llm": {
@@ -23711,7 +23711,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35604v1",
   "s2_id": "70a22ae04e66a8b60f6ddd586e34a4c3585634b6",
   "tldr_en": "This work introduces RoboDoctor, a training-free framework that connects diagnosis, grounded action, and persistent experience across three revision targets, and characterize execution-time adaptation in the evaluated system.",
-  "citations": 12,
+  "citations": 13,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "llm": {
@@ -25096,7 +25096,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35075v1",
   "s2_id": "c24d73df8d1d6ddc185813f15310bab2d733e27b",
   "tldr_en": "Zero-HLM is presented, a real-to-sim-to-real framework that transforms smartphone captures and simulated source demonstrations into scalable training data for humanoid loco-manipulation and raises pooled success from 23% for base-trained real-data policies to 69%, without additional real demonstrations.",
-  "citations": 5,
+  "citations": 6,
   "influential_citations": 1,
   "venue": "arXiv.org",
   "badges": {
@@ -25161,7 +25161,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.35066v2",
   "s2_id": "a743002fc38e4463698607bf6acb608fb4ea7cc0",
   "tldr_en": "MEMVLN is presented, a streaming episodic memory framework that maintains a bounded bank of compressed perceptual features annotated with timesteps and action-derived relative poses, and produces compact memory tokens via cross-attention.",
-  "citations": 2,
+  "citations": 3,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -26863,7 +26863,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.34649v1",
   "s2_id": "b5222ce3bfc8753d235e9feefbbd19c6e0ddace5",
   "tldr_en": "This work introduces RobotAgentBench (RAB), a comprehensive benchmark for evaluating robot agents in realistic, open-world household environments and enables systematic comparisons of standalone VLA/WAM models and diverse robot agent architectures under a unified planning-execution-verification framework.",
-  "citations": 11,
+  "citations": 12,
   "influential_citations": 2,
   "venue": "arXiv.org",
   "llm": {
@@ -54995,7 +54995,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27865v1",
   "s2_id": "1fd8bc769981856e8186d097687bcb7560102ffc",
   "tldr_en": "A multidimensional comparative evaluation on RoboColiseum across four tracks reveals complementary strengths across models and a persistent gap between task understanding and reliable physical execution.",
-  "citations": 12,
+  "citations": 13,
   "influential_citations": 2,
   "venue": "arXiv.org",
   "badges": {
@@ -55141,7 +55141,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27851v2",
   "s2_id": "19591bb8117dc4ad3c98bb21dde7b09111163eda",
   "tldr_en": "This paper shows that JEPA-style latent world models (LWMs) can learn across diverse domains and data sources by adopting the language-conditioned interface of video generation models by introducing LaLa-World, a Language-conditioned Latent World model that learns from simulation and robot trajectories together with broader image and video data.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "hf_upvotes": 40,
@@ -55277,7 +55277,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27794v1",
   "s2_id": "6bef3fbe9f9662acd061405b5d1ff6c04734287f",
   "tldr_en": "It is shown that video and robot data are complementary, and that benefits of learning from video are task-dependent, and that video and robot data are complementary, and that benefits of learning from video are task-dependent.",
-  "citations": 0,
+  "citations": 1,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -56256,7 +56256,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27629v1",
   "s2_id": "daba2f5b79c387677133d1641a633120052571c9",
   "tldr_en": "",
-  "citations": 1,
+  "citations": 2,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -56525,7 +56525,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.27613v1",
   "s2_id": "6cb7c0c9e25dd98e3a39b21650ddd1f12e25e62f",
   "tldr_en": "The feasibility of using tactile experience in context for fine manipulation is demonstrated and a path toward extending embodied task agents to additional sensory inputs is suggested.",
-  "citations": 4,
+  "citations": 5,
   "influential_citations": 0,
   "venue": "arXiv.org",
   "badges": {
@@ -60891,7 +60891,7 @@
   "pdf_url": "https://arxiv.org/pdf/2610.26564v1",
   "s2_id": "4fad655c13ebb5ec55046c928cd9040cd00520b9",
   "tldr_en": "PrismWAM is proposed, which decouples physics from semantics while jointly modeling state and action, and reframe World Action Models from modeling how the world looks to how it responds to action, paving the way for action-centric world models grounded in occupancy, flow, tactile sensing, proprioception, and beyond.",
-  "citations": 16,
+  "citations": 17,
   "influential_citations": 3,
   "venue": "arXiv.org",
   "badges": {
